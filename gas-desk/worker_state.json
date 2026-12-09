@@ -1,30 +1,6 @@
 {
   "last_ok": {
-    "normals": "2026-12-09T20:33:27Z",
-    "weather": "2026-12-09T20:33:27Z",
-    "storage": "2026-12-09T20:33:27Z",
-    "positioning": "2026-12-09T20:33:27Z",
-    "storage_forecast": "2026-12-09T20:33:27Z",
-    "news": "2026-12-09T20:33:27Z",
-    "brief": "2026-12-09T20:33:27Z",
-    "icc": "2026-12-09T20:33:27Z",
-    "paper_bot": "2026-12-09T20:33:27Z",
-    "backtest": "2026-12-09T20:33:27Z",
-    "warroom": "2026-12-09T20:33:27Z"
+    "scan": "2026-12-09T20:40:19Z"
   },
-  "errors": {},
-  "last_run_utc": "2026-12-09T20:33:27Z",
-  "log": [
-    "normals          ok (262.0s)",
-    "weather          ok (0.5s)",
-    "storage          ok (0.3s)",
-    "positioning      ok (3.2s)",
-    "storage_forecast ok (128.0s)",
-    "news             ok (6.1s)",
-    "brief            ok (0.0s)",
-    "icc              ok (0.4s)",
-    "paper_bot        ok (0.2s)",
-    "backtest         ok (0.3s)",
-    "warroom          ok (0.0s)"
-  ]
+  "errors": {}
 }
