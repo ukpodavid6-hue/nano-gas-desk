@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796853570,
+  "symbol": "HO=F",
+  "interval": "5m",
+  "market": "HO",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 3.3914999961853027,
+    "last_candle_utc": "2026-12-09T21:59:30Z",
+    "long": "indication at 3.383 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T21:59:30Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

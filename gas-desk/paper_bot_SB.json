@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796839196,
+  "symbol": "SB=F",
+  "interval": "5m",
+  "market": "SB",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 17.690000534057617,
+    "last_candle_utc": "2026-12-09T17:59:56Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 17.780) - continuation if a candle closes below 17.670",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T17:59:56Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

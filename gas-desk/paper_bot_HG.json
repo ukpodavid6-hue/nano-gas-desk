@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796853597,
+  "symbol": "HG=F",
+  "interval": "5m",
+  "market": "HG",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 5.690499782562256,
+    "last_candle_utc": "2026-12-09T21:59:57Z",
+    "long": "pullback reached (extreme 5.628) - continuation if a candle closes above 5.696",
+    "short": "pullback reached (extreme 5.704) - continuation if a candle closes below 5.628",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T21:59:57Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

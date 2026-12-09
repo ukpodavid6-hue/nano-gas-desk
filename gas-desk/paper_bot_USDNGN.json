@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796854130,
+  "symbol": "USDNGN=X",
+  "interval": "5m",
+  "market": "USDNGN",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 1363.6300048828125,
+    "last_candle_utc": "2026-12-09T22:08:50Z",
+    "long": "pullback reached (extreme 1363.630) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T22:08:50Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

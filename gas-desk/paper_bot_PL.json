@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796853599,
+  "symbol": "PL=F",
+  "interval": "5m",
+  "market": "PL",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 1377.300048828125,
+    "last_candle_utc": "2026-12-09T21:59:59Z",
+    "long": "pullback reached (extreme 1359.200) - continuation if a candle closes above 1383.500",
+    "short": "waiting for a bearish indication",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T21:59:59Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

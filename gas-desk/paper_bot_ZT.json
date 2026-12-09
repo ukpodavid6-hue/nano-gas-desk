@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796853590,
+  "symbol": "ZT=F",
+  "interval": "5m",
+  "market": "ZT",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 101.8515625,
+    "last_candle_utc": "2026-12-09T21:59:50Z",
+    "long": "pullback reached (extreme 101.832) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T21:59:50Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

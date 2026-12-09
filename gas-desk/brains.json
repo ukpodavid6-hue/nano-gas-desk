@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-09T22:32:47Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
   "markets": {
     "CL": {
       "name": "Crude oil (WTI)",
       "symbol": "CL=F",
-      "bias": "none",
-      "score": -1,
+      "sector": "Energy",
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Stocks",
-          "score": 0,
-          "text": "no data (HTTP 404 from https://www.eia.gov/dnav/pet/hist/wcestus1w.htm)",
-          "error": true
+          "score": -1,
+          "text": "US crude stocks (week to 2026-12-04): rose 2.7M barrels more than usual for the week; near the 5-year average (-0.8%)"
         },
         {
           "name": "Trend",
@@ -21,7 +21,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme (index 17/100, net +11962 contracts as of 2026-12-01)",
+          "text": "managed money not extreme, index 17/100 (net +11962 contracts) as of 2026-12-01",
           "cot_index": 17.2
         }
       ],
@@ -32,11 +32,13 @@
       },
       "unit": "$/barrel",
       "decimals": 2,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
     },
     "GC": {
       "name": "Gold",
       "symbol": "GC=F",
+      "sector": "Metals",
       "bias": "none",
       "score": -1,
       "drivers": [
@@ -58,7 +60,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme (index 31/100, net +92294 contracts as of 2026-12-01)",
+          "text": "managed money not extreme, index 31/100 (net +92294 contracts) as of 2026-12-01",
           "cot_index": 31.4
         }
       ],
@@ -69,18 +71,20 @@
       },
       "unit": "$/oz",
       "decimals": 1,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
     },
     "EURUSD": {
       "name": "EUR/USD",
       "symbol": "EURUSD=X",
+      "sector": "Forex",
       "bias": "short",
       "score": -2,
       "drivers": [
         {
           "name": "Rate gap",
           "score": -1,
-          "text": "US-vs-euro 2-year rate gap widened 26 bp in a month: favours the dollar"
+          "text": "EUR 2-year rates fell 26 bp vs USD in a month: favours the USD"
         },
         {
           "name": "Trend",
@@ -90,7 +94,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds crowded short (index 12/100, net -62701 contracts as of 2026-12-01)",
+          "text": "funds crowded short, index 12/100 (currency futures: EUR 12/100) as of 2026-12-01",
           "cot_index": 11.8
         }
       ],
@@ -101,13 +105,16 @@
         "name": "micro lot (1,000 EUR)",
         "usd_per_point": 1000.0
       },
-      "unit": "dollars per euro",
+      "unit": "USD per EUR",
       "decimals": 5,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 3,
+      "usd_per_point": 1000.0,
+      "updated_utc": "2026-12-09T22:49:52Z"
     },
     "NQ": {
       "name": "Nasdaq 100",
       "symbol": "NQ=F",
+      "sector": "Indices",
       "bias": "none",
       "score": -1,
       "drivers": [
@@ -129,7 +136,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds not extreme (index 67/100, net -18061 contracts as of 2026-12-01)",
+          "text": "leveraged funds not extreme, index 67/100 (net -18061 contracts) as of 2026-12-01",
           "cot_index": 66.6
         }
       ],
@@ -140,16 +147,18 @@
       },
       "unit": "index points",
       "decimals": 2,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
     },
     "ZC": {
       "name": "Corn",
       "symbol": "ZC=F",
+      "sector": "Grains",
       "bias": "none",
       "score": -1,
       "drivers": [
         {
-          "name": "Crop weather",
+          "name": "Weather",
           "score": 0,
           "text": "Argentina pampas next 2 weeks: rain 72% of normal, -0.7 C"
         },
@@ -161,7 +170,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme (index 35/100, net -85425 contracts as of 2026-12-01)",
+          "text": "managed money not extreme, index 35/100 (net -85425 contracts) as of 2026-12-01",
           "cot_index": 35.2
         }
       ],
@@ -172,16 +181,18 @@
       },
       "unit": "cents/bushel",
       "decimals": 2,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
     },
     "ZS": {
       "name": "Soybeans",
       "symbol": "ZS=F",
+      "sector": "Grains",
       "bias": "none",
       "score": -1,
       "drivers": [
         {
-          "name": "Crop weather",
+          "name": "Weather",
           "score": -1,
           "text": "Brazil soy belt next 2 weeks: rain 151% of normal, +0.2 C (wet: good for crops); Argentina pampas next 2 weeks: rain 72% of normal, -0.7 C"
         },
@@ -193,7 +204,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme (index 74/100, net +146347 contracts as of 2026-12-01)",
+          "text": "managed money not extreme, index 74/100 (net +146347 contracts) as of 2026-12-01",
           "cot_index": 73.5
         }
       ],
@@ -204,16 +215,18 @@
       },
       "unit": "cents/bushel",
       "decimals": 2,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
     },
     "ZW": {
-      "name": "Wheat",
+      "name": "Wheat (Chicago)",
       "symbol": "ZW=F",
+      "sector": "Grains",
       "bias": "none",
       "score": -1,
       "drivers": [
         {
-          "name": "Crop weather",
+          "name": "Weather",
           "score": 0,
           "text": "no big wheat region is in its weather-sensitive months right now"
         },
@@ -225,7 +238,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme (index 27/100, net -83919 contracts as of 2026-12-01)",
+          "text": "managed money not extreme, index 27/100 (net -83919 contracts) as of 2026-12-01",
           "cot_index": 27.0
         }
       ],
@@ -236,7 +249,1557 @@
       },
       "unit": "cents/bushel",
       "decimals": 2,
-      "updated_utc": "2026-12-09T22:32:47Z"
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "BZ": {
+      "name": "Brent crude",
+      "symbol": "BZ=F",
+      "sector": "Energy",
+      "bias": "short",
+      "score": -2,
+      "drivers": [
+        {
+          "name": "Stocks",
+          "score": -1,
+          "text": "US crude stocks (week to 2026-12-04): rose 2.7M barrels more than usual for the week; near the 5-year average (-0.8%)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 10.0% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 41/100 (net +3475 contracts) as of 2026-12-01",
+          "cot_index": 41.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "BZ (1,000 bbl)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "$/barrel",
+      "decimals": 2,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "HO": {
+      "name": "Heating oil (diesel)",
+      "symbol": "HO=F",
+      "sector": "Energy",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Stocks",
+          "score": 0,
+          "text": "US diesel/heating oil stocks (week to 2026-12-04): rose 4.7M barrels more than usual for the week; 5.4% below the 5-year average"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 21.9% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 61/100 (net +7570 contracts) as of 2026-12-01",
+          "cot_index": 61.3
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "HO (42,000 gal)",
+        "usd_per_point": 42000.0
+      },
+      "unit": "$/gallon",
+      "decimals": 4,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "RB": {
+      "name": "Gasoline (RBOB)",
+      "symbol": "RB=F",
+      "sector": "Energy",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Stocks",
+          "score": 0,
+          "text": "US gasoline stocks (week to 2026-12-04): weekly change about normal (+1.3M bbl vs usual); near the 5-year average (+0.9%)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 14.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 73/100 (net +73707 contracts) as of 2026-12-01",
+          "cot_index": 72.7
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "RB (42,000 gal)",
+        "usd_per_point": 42000.0
+      },
+      "unit": "$/gallon",
+      "decimals": 4,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "SI": {
+      "name": "Silver",
+      "symbol": "SI=F",
+      "sector": "Metals",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Real rates",
+          "score": 0,
+          "text": "real interest rates steady (+9 bp in 2 weeks, now 2.88%)"
+        },
+        {
+          "name": "Dollar",
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 13.2% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money crowded short, index 13/100 (net -1137 contracts) as of 2026-12-01",
+          "cot_index": 13.4
+        }
+      ],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
+      "micro": {
+        "name": "SIL micro (1,000 oz)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "$/oz",
+      "decimals": 3,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "HG": {
+      "name": "Copper",
+      "symbol": "HG=F",
+      "sector": "Metals",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Dollar",
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
+        },
+        {
+          "name": "Fear",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8 (+13% in a week)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 11.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 49/100 (net +18341 contracts) as of 2026-12-01",
+          "cot_index": 49.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MHG micro (2,500 lb)",
+        "usd_per_point": 2500.0
+      },
+      "unit": "$/lb",
+      "decimals": 4,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "PL": {
+      "name": "Platinum",
+      "symbol": "PL=F",
+      "sector": "Metals",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Real rates",
+          "score": 0,
+          "text": "real interest rates steady (+9 bp in 2 weeks, now 2.88%)"
+        },
+        {
+          "name": "Dollar",
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 11.7% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 29/100 (net -6011 contracts) as of 2026-12-01",
+          "cot_index": 29.0
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "PL (50 oz)",
+        "usd_per_point": 50.0
+      },
+      "unit": "$/oz",
+      "decimals": 1,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "PA": {
+      "name": "Palladium",
+      "symbol": "PA=F",
+      "sector": "Metals",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Dollar",
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 9.7% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money crowded short, index 0/100 (net -17458 contracts) as of 2026-12-01",
+          "cot_index": 0.0
+        }
+      ],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
+      "micro": {
+        "name": "PA (100 oz)",
+        "usd_per_point": 100.0
+      },
+      "unit": "$/oz",
+      "decimals": 1,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "KE": {
+      "name": "Wheat (Kansas City)",
+      "symbol": "KE=F",
+      "sector": "Grains",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": 0,
+          "text": "no big wheat region is in its weather-sensitive months right now"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 7.5% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 36/100 (net -31420 contracts) as of 2026-12-01",
+          "cot_index": 36.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "KE (5,000 bu)",
+        "usd_per_point": 50.0
+      },
+      "unit": "cents/bushel",
+      "decimals": 2,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ZM": {
+      "name": "Soybean meal",
+      "symbol": "ZM=F",
+      "sector": "Grains",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": -1,
+          "text": "Brazil soy belt next 2 weeks: rain 151% of normal, +0.2 C (wet: good for crops); Argentina pampas next 2 weeks: rain 72% of normal, -0.7 C"
+        },
+        {
+          "name": "Trend",
+          "score": 0,
+          "text": "no clear trend (price +3.3% vs its 50-day average)"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 83/100 (net +149044 contracts) as of 2026-12-01",
+          "cot_index": 82.7
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "ZM (100 tons)",
+        "usd_per_point": 100.0
+      },
+      "unit": "$/short ton",
+      "decimals": 1,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ZL": {
+      "name": "Soybean oil",
+      "symbol": "ZL=F",
+      "sector": "Grains",
+      "bias": "short",
+      "score": -2,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": -1,
+          "text": "Brazil soy belt next 2 weeks: rain 151% of normal, +0.2 C (wet: good for crops); Argentina pampas next 2 weeks: rain 72% of normal, -0.7 C"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 9.5% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 38/100 (net -1329 contracts) as of 2026-12-01",
+          "cot_index": 38.5
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "ZL (60,000 lb)",
+        "usd_per_point": 600.0
+      },
+      "unit": "cents/lb",
+      "decimals": 2,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "KC": {
+      "name": "Coffee",
+      "symbol": "KC=F",
+      "sector": "Softs",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": 0,
+          "text": "Brazil coffee belt next 2 weeks: rain 69% of normal, +0.9 C"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 4.4% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money crowded short, index 0/100 (net +4358 contracts) as of 2026-12-01",
+          "cot_index": 0.0
+        }
+      ],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
+      "micro": {
+        "name": "KC (37,500 lb)",
+        "usd_per_point": 375.0
+      },
+      "unit": "cents/lb",
+      "decimals": 2,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "SB": {
+      "name": "Sugar",
+      "symbol": "SB=F",
+      "sector": "Softs",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": 0,
+          "text": "Brazil cane belt next 2 weeks: rain 101% of normal, +0.3 C"
+        },
+        {
+          "name": "Trend",
+          "score": 0,
+          "text": "no clear trend (price -7.6% vs its 50-day average)"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 80/100 (net +162051 contracts) as of 2026-12-01",
+          "cot_index": 79.6
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "SB (112,000 lb)",
+        "usd_per_point": 1120.0
+      },
+      "unit": "cents/lb",
+      "decimals": 2,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "CC": {
+      "name": "Cocoa",
+      "symbol": "CC=F",
+      "sector": "Softs",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": 0,
+          "text": "no big cocoa region is in its weather-sensitive months right now"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 0.0% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money crowded short, index 6/100 (net -16431 contracts) as of 2026-12-01",
+          "cot_index": 6.3
+        }
+      ],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
+      "micro": {
+        "name": "CC (10 tonnes)",
+        "usd_per_point": 10.0
+      },
+      "unit": "$/tonne",
+      "decimals": 0,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "CT": {
+      "name": "Cotton",
+      "symbol": "CT=F",
+      "sector": "Softs",
+      "bias": "none",
+      "score": 1,
+      "drivers": [
+        {
+          "name": "Weather",
+          "score": 0,
+          "text": "no big cotton region is in its weather-sensitive months right now"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 10.5% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 76/100 (net +57314 contracts) as of 2026-12-01",
+          "cot_index": 76.1
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "CT (50,000 lb)",
+        "usd_per_point": 500.0
+      },
+      "unit": "cents/lb",
+      "decimals": 2,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "LE": {
+      "name": "Live cattle",
+      "symbol": "LE=F",
+      "sector": "Livestock",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Trend",
+          "score": 0,
+          "text": "no clear trend (price -2.3% vs its 50-day average)"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 22/100 (net +45282 contracts) as of 2026-12-01",
+          "cot_index": 22.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "LE (40,000 lb)",
+        "usd_per_point": 400.0
+      },
+      "unit": "cents/lb",
+      "decimals": 3,
+      "clues": 2,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "GF": {
+      "name": "Feeder cattle",
+      "symbol": "GF=F",
+      "sector": "Livestock",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Feed cost",
+          "score": 0,
+          "text": "corn (feed) steady (-0.5% in a month)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 3.6% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme, index 33/100 (net +8874 contracts) as of 2026-12-01",
+          "cot_index": 32.6
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "GF (50,000 lb)",
+        "usd_per_point": 500.0
+      },
+      "unit": "cents/lb",
+      "decimals": 3,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "HE": {
+      "name": "Lean hogs",
+      "symbol": "HE=F",
+      "sector": "Livestock",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Feed cost",
+          "score": 0,
+          "text": "corn (feed) steady (-0.5% in a month)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 13.0% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money crowded short, index 1/100 (net -66255 contracts) as of 2026-12-01",
+          "cot_index": 0.6
+        }
+      ],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
+      "micro": {
+        "name": "HE (40,000 lb)",
+        "usd_per_point": 400.0
+      },
+      "unit": "cents/lb",
+      "decimals": 3,
+      "clues": 3,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ES": {
+      "name": "S&P 500",
+      "symbol": "ES=F",
+      "sector": "Indices",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Fear",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8 (+13% in a week)"
+        },
+        {
+          "name": "Yields",
+          "score": 0,
+          "text": "US 10-year yield steady (+9 bp in 2 weeks, now 5.01%)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 4.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds not extreme, index 82/100 (net -248360 contracts) as of 2026-12-01",
+          "cot_index": 81.7
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MES micro ($5 a point)",
+        "usd_per_point": 5.0
+      },
+      "unit": "index points",
+      "decimals": 2,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "YM": {
+      "name": "Dow Jones",
+      "symbol": "YM=F",
+      "sector": "Indices",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Fear",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8 (+13% in a week)"
+        },
+        {
+          "name": "Yields",
+          "score": 0,
+          "text": "US 10-year yield steady (+9 bp in 2 weeks, now 5.01%)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 1.6% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds not extreme, index 58/100 (net +1290 contracts) as of 2026-12-01",
+          "cot_index": 58.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MYM micro ($0.50 a point)",
+        "usd_per_point": 0.5
+      },
+      "unit": "index points",
+      "decimals": 0,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "RTY": {
+      "name": "Russell 2000",
+      "symbol": "RTY=F",
+      "sector": "Indices",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Fear",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8 (+13% in a week)"
+        },
+        {
+          "name": "Yields",
+          "score": 0,
+          "text": "US 10-year yield steady (+9 bp in 2 weeks, now 5.01%)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 2.3% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds not extreme, index 64/100 (net -31168 contracts) as of 2026-12-01",
+          "cot_index": 63.5
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "M2K micro ($5 a point)",
+        "usd_per_point": 5.0
+      },
+      "unit": "index points",
+      "decimals": 1,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ZB": {
+      "name": "30-year T-bond",
+      "symbol": "ZB=F",
+      "sector": "Bonds",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Fed path",
+          "score": -1,
+          "text": "2-year yield up 20 bp in 2 weeks: markets expect higher Fed rates"
+        },
+        {
+          "name": "Inflation",
+          "score": 0,
+          "text": "expected inflation steady (-1 bp in 2 weeks, now 2.11%)"
+        },
+        {
+          "name": "Safe haven",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8: no rush into safe bonds"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 0.9% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds crowded long, index 98/100 (net -102561 contracts) as of 2026-12-01",
+          "cot_index": 97.6
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "ZB ($1,000 a point)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "points",
+      "decimals": 3,
+      "clues": 5,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ZN": {
+      "name": "10-year T-note",
+      "symbol": "ZN=F",
+      "sector": "Bonds",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Fed path",
+          "score": -1,
+          "text": "2-year yield up 20 bp in 2 weeks: markets expect higher Fed rates"
+        },
+        {
+          "name": "Inflation",
+          "score": 0,
+          "text": "expected inflation steady (-1 bp in 2 weeks, now 2.11%)"
+        },
+        {
+          "name": "Safe haven",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8: no rush into safe bonds"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 0.3% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds crowded short, index 7/100 (net -2468464 contracts) as of 2026-12-01",
+          "cot_index": 6.6
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "ZN ($1,000 a point)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "points",
+      "decimals": 3,
+      "clues": 5,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ZF": {
+      "name": "5-year T-note",
+      "symbol": "ZF=F",
+      "sector": "Bonds",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Fed path",
+          "score": -1,
+          "text": "2-year yield up 20 bp in 2 weeks: markets expect higher Fed rates"
+        },
+        {
+          "name": "Inflation",
+          "score": 0,
+          "text": "expected inflation steady (-1 bp in 2 weeks, now 2.11%)"
+        },
+        {
+          "name": "Safe haven",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8: no rush into safe bonds"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 0.1% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds not extreme, index 79/100 (net -2208538 contracts) as of 2026-12-01",
+          "cot_index": 78.8
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "ZF ($1,000 a point)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "points",
+      "decimals": 3,
+      "clues": 5,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "ZT": {
+      "name": "2-year T-note",
+      "symbol": "ZT=F",
+      "sector": "Bonds",
+      "bias": "short",
+      "score": -3,
+      "drivers": [
+        {
+          "name": "Fed path",
+          "score": -1,
+          "text": "2-year yield up 20 bp in 2 weeks: markets expect higher Fed rates"
+        },
+        {
+          "name": "Inflation",
+          "score": 0,
+          "text": "expected inflation steady (-1 bp in 2 weeks, now 2.11%)"
+        },
+        {
+          "name": "Safe haven",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8: no rush into safe bonds"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 0.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": -1,
+          "text": "leveraged funds crowded long, index 98/100 (net -1174419 contracts) as of 2026-12-01: bearish clues + crowded longs = selling fuel",
+          "cot_index": 98.1
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "ZT ($2,000 a point)",
+        "usd_per_point": 2000.0
+      },
+      "unit": "points",
+      "decimals": 3,
+      "clues": 5,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "BTC": {
+      "name": "Bitcoin (CME)",
+      "symbol": "BTC=F",
+      "sector": "Crypto",
+      "bias": "short",
+      "score": -2,
+      "drivers": [
+        {
+          "name": "Fear",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8 (+13% in a week)"
+        },
+        {
+          "name": "Dollar",
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 35.0% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": -1,
+          "text": "leveraged funds crowded long, index 100/100 (net -868 contracts) as of 2026-12-01: bearish clues + crowded longs = selling fuel",
+          "cot_index": 100.0
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MBT micro (0.1 BTC)",
+        "usd_per_point": 0.1
+      },
+      "unit": "$",
+      "decimals": 0,
+      "clues": 4,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "GBPUSD": {
+      "name": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 1.8% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 34/100 (currency futures: GBP 34/100) as of 2026-12-01",
+          "cot_index": 34.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 GBP)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "USD per GBP",
+      "decimals": 5,
+      "clues": 2,
+      "usd_per_point": 1000.0,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "USDJPY": {
+      "name": "USD/JPY",
+      "symbol": "USDJPY=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": 1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the JPY"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 1.1% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 42/100 (currency futures: JPY 58/100) as of 2026-12-01",
+          "cot_index": 41.6
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 USD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "JPY per USD",
+      "decimals": 3,
+      "clues": 3,
+      "usd_per_point": 6.2371,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "AUDUSD": {
+      "name": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "sector": "Forex",
+      "bias": "short",
+      "score": -2,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the USD"
+        },
+        {
+          "name": "Commodities",
+          "score": -1,
+          "text": "copper -13.1% in a month (hurts the AUD)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 4.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 47/100 (currency futures: AUD 47/100) as of 2026-12-01",
+          "cot_index": 47.1
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 AUD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "USD per AUD",
+      "decimals": 5,
+      "clues": 4,
+      "usd_per_point": 1000.0,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "USDCAD": {
+      "name": "USD/CAD",
+      "symbol": "USDCAD=X",
+      "sector": "Forex",
+      "bias": "long",
+      "score": 2,
+      "drivers": [
+        {
+          "name": "Rate gap",
+          "score": 0,
+          "text": "USD-vs-CAD 2-year rate gap about steady (+9 bp in a month, now +1.48 pts)"
+        },
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the USD"
+        },
+        {
+          "name": "Commodities",
+          "score": 1,
+          "text": "crude oil -5.3% in a month (hurts the CAD)"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 0.5% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 57/100 (currency futures: CAD 43/100) as of 2026-12-01",
+          "cot_index": 57.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 USD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "CAD per USD",
+      "decimals": 5,
+      "clues": 5,
+      "usd_per_point": 701.715,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "USDCHF": {
+      "name": "USD/CHF",
+      "symbol": "USDCHF=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": 1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the CHF"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 2.4% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 60/100 (currency futures: CHF 40/100) as of 2026-12-01",
+          "cot_index": 60.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 USD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "CHF per USD",
+      "decimals": 5,
+      "clues": 3,
+      "usd_per_point": 1173.2407,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "NZDUSD": {
+      "name": "NZD/USD",
+      "symbol": "NZDUSD=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the USD"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 3.0% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 28/100 (currency futures: NZD 28/100) as of 2026-12-01",
+          "cot_index": 28.0
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 NZD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "USD per NZD",
+      "decimals": 5,
+      "clues": 3,
+      "usd_per_point": 1000.0,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "EURGBP": {
+      "name": "EUR/GBP",
+      "symbol": "EURGBP=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 0.3% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 39/100 (currency futures: EUR 12/100, GBP 34/100) as of 2026-12-01",
+          "cot_index": 38.7
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 EUR)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "GBP per EUR",
+      "decimals": 5,
+      "clues": 2,
+      "usd_per_point": 1299.8322,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "EURJPY": {
+      "name": "EUR/JPY",
+      "symbol": "EURJPY=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the JPY"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 1.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 27/100 (currency futures: EUR 12/100, JPY 58/100) as of 2026-12-01",
+          "cot_index": 26.7
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 EUR)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "JPY per EUR",
+      "decimals": 3,
+      "clues": 3,
+      "usd_per_point": 6.2371,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "GBPJPY": {
+      "name": "GBP/JPY",
+      "symbol": "GBPJPY=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the JPY"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 0.8% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 38/100 (currency futures: GBP 34/100, JPY 58/100) as of 2026-12-01",
+          "cot_index": 38.0
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 GBP)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "JPY per GBP",
+      "decimals": 3,
+      "clues": 3,
+      "usd_per_point": 6.2371,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "AUDJPY": {
+      "name": "AUD/JPY",
+      "symbol": "AUDJPY=X",
+      "sector": "Forex",
+      "bias": "short",
+      "score": -2,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the JPY"
+        },
+        {
+          "name": "Commodities",
+          "score": -1,
+          "text": "copper -13.1% in a month (hurts the AUD)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 3.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 44/100 (currency futures: AUD 47/100, JPY 58/100) as of 2026-12-01",
+          "cot_index": 44.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 AUD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "JPY per AUD",
+      "decimals": 3,
+      "clues": 4,
+      "usd_per_point": 6.2371,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "EURCHF": {
+      "name": "EUR/CHF",
+      "symbol": "EURCHF=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the CHF"
+        },
+        {
+          "name": "Trend",
+          "score": 0,
+          "text": "no clear trend (price +0.2% vs its 50-day average)"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 36/100 (currency futures: EUR 12/100, CHF 40/100) as of 2026-12-01",
+          "cot_index": 36.1
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 EUR)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "CHF per EUR",
+      "decimals": 5,
+      "clues": 3,
+      "usd_per_point": 1173.2407,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "EURAUD": {
+      "name": "EUR/AUD",
+      "symbol": "EURAUD=X",
+      "sector": "Forex",
+      "bias": "long",
+      "score": 2,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the EUR"
+        },
+        {
+          "name": "Commodities",
+          "score": 1,
+          "text": "copper -13.1% in a month (hurts the AUD)"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 2.0% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 32/100 (currency futures: EUR 12/100, AUD 47/100) as of 2026-12-01",
+          "cot_index": 32.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 EUR)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "AUD per EUR",
+      "decimals": 5,
+      "clues": 4,
+      "usd_per_point": 657.9999,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "GBPCHF": {
+      "name": "GBP/CHF",
+      "symbol": "GBPCHF=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": 1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the CHF"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 0.6% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 47/100 (currency futures: GBP 34/100, CHF 40/100) as of 2026-12-01",
+          "cot_index": 47.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 GBP)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "CHF per GBP",
+      "decimals": 5,
+      "clues": 3,
+      "usd_per_point": 1173.2407,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "CADJPY": {
+      "name": "CAD/JPY",
+      "symbol": "CADJPY=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": 0,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the JPY"
+        },
+        {
+          "name": "Commodities",
+          "score": -1,
+          "text": "crude oil -5.3% in a month (hurts the CAD)"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 0.6% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 42/100 (currency futures: CAD 43/100, JPY 58/100) as of 2026-12-01",
+          "cot_index": 42.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 CAD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "JPY per CAD",
+      "decimals": 3,
+      "clues": 4,
+      "usd_per_point": 6.2371,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "USDZAR": {
+      "name": "USD/ZAR",
+      "symbol": "USDZAR=X",
+      "sector": "Forex",
+      "bias": "long",
+      "score": 3,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the USD"
+        },
+        {
+          "name": "Commodities",
+          "score": 1,
+          "text": "gold -7.7% in a month (hurts the ZAR)"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 3.4% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 1,
+          "text": "funds crowded short, index 5/100 (currency futures: ZAR 95/100) as of 2026-12-01: bullish clues + crowded shorts = squeeze fuel",
+          "cot_index": 4.8
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 USD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "ZAR per USD",
+      "decimals": 4,
+      "clues": 4,
+      "usd_per_point": 57.5192,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "USDMXN": {
+      "name": "USD/MXN",
+      "symbol": "USDMXN=X",
+      "sector": "Forex",
+      "bias": "none",
+      "score": 1,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the USD"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 5.8% above its 50-day average, which is rising"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "funds not extreme, index 29/100 (currency futures: MXN 71/100) as of 2026-12-01",
+          "cot_index": 28.9
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 USD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "MXN per USD",
+      "decimals": 4,
+      "clues": 3,
+      "usd_per_point": 50.4243,
+      "updated_utc": "2026-12-09T22:49:52Z"
+    },
+    "USDNGN": {
+      "name": "USD/NGN",
+      "symbol": "USDNGN=X",
+      "sector": "Forex",
+      "bias": "long",
+      "score": 2,
+      "drivers": [
+        {
+          "name": "Risk mood",
+          "score": 0,
+          "text": "risk mood neutral (VIX 21.8): no pull toward or away from the USD"
+        },
+        {
+          "name": "Commodities",
+          "score": 1,
+          "text": "crude oil -5.3% in a month (hurts the NGN)"
+        },
+        {
+          "name": "Trend",
+          "score": 1,
+          "text": "uptrend: price 1.0% above its 50-day average, which is rising"
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "micro lot (1,000 USD)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "NGN per USD",
+      "decimals": 2,
+      "clues": 3,
+      "usd_per_point": 0.7378,
+      "updated_utc": "2026-12-09T22:49:52Z"
     }
   }
 }

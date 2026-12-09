@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796843997,
+  "symbol": "CT=F",
+  "interval": "5m",
+  "market": "CT",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 91.20999908447266,
+    "last_candle_utc": "2026-12-09T19:19:57Z",
+    "long": "indication at 90.340 - waiting for the pullback",
+    "short": "pullback reached (extreme 91.370) - waiting for a small swing to form",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T19:19:57Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

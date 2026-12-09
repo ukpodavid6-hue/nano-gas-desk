@@ -7219,7 +7219,7 @@
       "forecast": true
     },
     "2026-12-10": {
-      "hdd": 19.72,
+      "hdd": 19.71,
       "cdd": 0.04,
       "tdd": 19.76,
       "forecast": true
@@ -7273,5 +7273,5 @@
       "forecast": true
     }
   },
-  "updated_utc": "2026-12-09T22:32:47Z"
+  "updated_utc": "2026-12-09T22:49:52Z"
 }

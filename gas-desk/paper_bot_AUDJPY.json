@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796856300,
+  "symbol": "AUDJPY=X",
+  "interval": "5m",
+  "market": "AUDJPY",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 106.19499969482422,
+    "last_candle_utc": "2026-12-09T22:45:00Z",
+    "long": "pullback reached (extreme 105.902) - continuation if a candle closes above 106.349",
+    "short": "pullback reached (extreme 106.380) - continuation if a candle closes below 105.902",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T22:45:00Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

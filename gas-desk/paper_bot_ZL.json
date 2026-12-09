@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:49:52Z",
+  "last_bar_ts": 1796843997,
+  "symbol": "ZL=F",
+  "interval": "5m",
+  "market": "ZL",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 57.790000915527344,
+    "last_candle_utc": "2026-12-09T19:19:57Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 58.300 - waiting for the pullback",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T19:19:57Z",
+  "updated_utc": "2026-12-09T22:49:52Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}
