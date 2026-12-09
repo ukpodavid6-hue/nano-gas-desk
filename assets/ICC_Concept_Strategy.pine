@@ -1,0 +1,256 @@
+//@version=6
+// ICC Concept - Indication, Correction, Continuation
+// Based on the method popularised by Trades by Sci (@sci.mindset).
+//
+// How the script reads the chart:
+//   1. INDICATION   - a candle CLOSES through a key swing low (bearish) or swing high (bullish).
+//   2. CORRECTION   - price pulls back toward the broken level (or a chosen Fib of the move). No trade yet.
+//   3. CONTINUATION - price CLOSES through the latest small swing inside the pullback -> entry.
+//      Stop goes beyond the correction's extreme, target is a fixed reward:risk.
+//
+// Suggested use: 5m / 15m chart with the higher-timeframe filter on 1H or 4H.
+// Set realistic commission / spread in the strategy's Properties tab before trusting any backtest.
+strategy("ICC Concept - Indication, Correction, Continuation", shorttitle = "ICC", overlay = true,
+     initial_capital = 10000, default_qty_type = strategy.fixed, default_qty_value = 1, slippage = 1,
+     max_labels_count = 500, max_lines_count = 500, max_boxes_count = 500)
+
+// ─── Inputs ──────────────────────────────────────────────────────────────────────
+grpS      = "Structure"
+swingLen  = input.int(10, "Swing length (key highs/lows)", minval = 2, group = grpS,
+     tooltip = "Bars on each side a high/low needs to count as a key level. A close through one of these is the INDICATION.")
+minorLen  = input.int(3, "Correction swing length", minval = 1, group = grpS,
+     tooltip = "Smaller swings inside the pullback. A close through the latest one is the CONTINUATION entry.")
+corrMode  = input.string("Retest indication level", "Correction must reach",
+     options = ["Retest indication level", "Fib 0.236", "Fib 0.382", "Fib 0.5"], group = grpS)
+retestTol = input.float(0.5, "Retest tolerance (x ATR)", minval = 0.0, step = 0.1, group = grpS)
+maxBars   = input.int(150, "Cancel setup after (bars)", minval = 10, group = grpS)
+
+grpF      = "Filters"
+useHtf    = input.bool(true, "Only trade with higher-timeframe structure", group = grpF)
+htfTf     = input.timeframe("60", "Higher timeframe", group = grpF)
+htfLen    = input.int(5, "HTF swing length", minval = 2, group = grpF)
+useSess   = input.bool(false, "Only trade inside session", group = grpF)
+sessStr   = input.session("0930-1130", "Session", group = grpF)
+sessTz    = input.string("America/New_York", "Session timezone", group = grpF)
+
+grpR       = "Risk"
+riskPct    = input.float(1.0, "Risk per trade (% of equity)", minval = 0.1, step = 0.1, group = grpR)
+slBuf      = input.float(0.2, "Stop buffer beyond correction (x ATR)", minval = 0.0, step = 0.05, group = grpR)
+rr         = input.float(2.0, "Reward : risk", minval = 0.5, step = 0.25, group = grpR)
+tradeLong  = input.bool(true, "Take long setups", group = grpR)
+tradeShort = input.bool(true, "Take short setups", group = grpR)
+
+grpV      = "Display"
+showInd   = input.bool(true, "Show indication levels", group = grpV)
+showBoxes = input.bool(true, "Show trade boxes", group = grpV)
+showDash  = input.bool(true, "Show status panel", group = grpV)
+
+// ─── Helpers ─────────────────────────────────────────────────────────────────────
+fibOf(string m) =>
+    m == "Fib 0.236" ? 0.236 : m == "Fib 0.382" ? 0.382 : 0.5
+
+// Position size from risk %. Futures -> whole contracts (min 1). Forex -> whole units.
+qtyFor(float riskPerUnit) =>
+    float cashRisk = strategy.equity * riskPct / 100.0
+    float raw      = cashRisk / (riskPerUnit * syminfo.pointvalue)
+    float q        = syminfo.type == "futures" ? math.max(1.0, math.floor(raw)) : syminfo.type == "forex" ? math.max(1.0, math.round(raw)) : raw
+    q
+
+drawTrade(float entry, float sl, float tp, bool isLong) =>
+    if showBoxes
+        box.new(bar_index, isLong ? entry : sl, bar_index + 20, isLong ? sl : entry,
+             border_color = color.new(color.red, 60), bgcolor = color.new(color.red, 85))
+        box.new(bar_index, isLong ? tp : entry, bar_index + 20, isLong ? entry : tp,
+             border_color = color.new(color.teal, 60), bgcolor = color.new(color.teal, 85))
+
+stateText(int s) =>
+    s == 0 ? "Waiting for indication" : s == 1 ? "Indication - waiting for correction" : "Correction - waiting for continuation"
+
+// Higher-timeframe structure: +1 after a close above the last HTF swing high, -1 after a close below the last swing low.
+htfBias(int len) =>
+    var int   bias  = 0
+    var float hiLvl = na
+    var float loLvl = na
+    float hp = ta.pivothigh(high, len, len)
+    float lp = ta.pivotlow(low, len, len)
+    if not na(hp)
+        hiLvl := hp
+    if not na(lp)
+        loLvl := lp
+    if not na(hiLvl) and close > hiLvl
+        bias  := 1
+        hiLvl := na
+    if not na(loLvl) and close < loLvl
+        bias  := -1
+        loLvl := na
+    bias
+
+// [1] + lookahead_on = uses only completed HTF bars (no repainting).
+htfRaw = request.security(syminfo.tickerid, htfTf, htfBias(htfLen)[1], lookahead = barmerge.lookahead_on)
+htfDir = useHtf ? nz(htfRaw) : 0
+
+// ─── Series used every bar ───────────────────────────────────────────────────────
+atr      = ta.atr(14)
+ph       = ta.pivothigh(high, swingLen, swingLen)
+pl       = ta.pivotlow(low, swingLen, swingLen)
+mph      = ta.pivothigh(high, minorLen, minorLen)
+mpl      = ta.pivotlow(low, minorLen, minorLen)
+hiBack   = ta.highest(high, swingLen * 2)
+loBack   = ta.lowest(low, swingLen * 2)
+sessTime = time(timeframe.period, sessStr, sessTz)
+inSess   = not useSess or not na(sessTime)
+flat     = strategy.position_size == 0
+
+// ─── Key swing levels ────────────────────────────────────────────────────────────
+var float swingHi    = na
+var int   swingHiBar = na
+var float swingLo    = na
+var int   swingLoBar = na
+if not na(ph)
+    swingHi    := ph
+    swingHiBar := bar_index - swingLen
+if not na(pl)
+    swingLo    := pl
+    swingLoBar := bar_index - swingLen
+
+// ─── Setup state (0 = idle, 1 = indication, 2 = correction reached) ─────────────
+var int   bearState   = 0
+var float bearLevel   = na   // broken key low
+var int   bearIndBar  = na
+var float bearInval   = na   // close above this kills the short setup
+var float bearLeg     = na   // lowest low of the indication leg
+var int   bearLegBar  = na
+var float bearCorr    = na   // highest high of the correction (stop goes above)
+var float bearTrig    = na   // latest small swing low inside the correction
+var int   bearTrigBar = na
+
+var int   bullState   = 0
+var float bullLevel   = na
+var int   bullIndBar  = na
+var float bullInval   = na
+var float bullLeg     = na
+var int   bullLegBar  = na
+var float bullCorr    = na
+var float bullTrig    = na
+var int   bullTrigBar = na
+
+bool tradedNow = false
+
+// ─── Short side: correction -> continuation ──────────────────────────────────────
+if bearState > 0
+    if close > bearInval or bar_index - bearIndBar > maxBars
+        bearState := 0
+    else if bearState == 2 and not na(bearTrig) and close < bearTrig
+        float sSl   = bearCorr + slBuf * atr
+        float sRisk = sSl - close
+        bool  sOk   = tradeShort and flat and not tradedNow and inSess and (not useHtf or htfDir == -1) and sRisk > 0
+        if sOk
+            float sTp = close - rr * sRisk
+            strategy.entry("ICC Short", strategy.short, qty = qtyFor(sRisk))
+            strategy.exit("ICC Short exit", "ICC Short", stop = sSl, limit = sTp)
+            tradedNow := true
+            drawTrade(close, sSl, sTp, false)
+            alert("ICC " + syminfo.ticker + ": SHORT continuation at " + str.tostring(close, format.mintick) + "  SL " + str.tostring(sSl, format.mintick) + "  TP " + str.tostring(sTp, format.mintick), alert.freq_once_per_bar_close)
+        label.new(bar_index, high, sOk ? "Continuation ▼" : "Continuation (skipped)", style = label.style_label_down,
+             color = sOk ? color.red : color.gray, textcolor = color.white, size = size.small)
+        line.new(bearLegBar, bearCorr, bar_index, bearCorr, color = color.new(color.red, 30), style = line.style_dotted)
+        line.new(bearTrigBar, bearTrig, bar_index, bearTrig, color = chart.fg_color)
+        bearState := 0
+    else
+        if low < bearLeg
+            bearLeg    := low
+            bearLegBar := bar_index
+            bearCorr   := na
+            bearTrig   := na
+            bearState  := 1
+        else
+            bearCorr := na(bearCorr) ? high : math.max(bearCorr, high)
+        if not na(mpl) and bar_index - minorLen > bearLegBar
+            bearTrig    := mpl
+            bearTrigBar := bar_index - minorLen
+        if bearState == 1 and not na(bearCorr)
+            float sTarget = corrMode == "Retest indication level" ? bearLevel - retestTol * atr : bearLeg + fibOf(corrMode) * (bearInval - bearLeg)
+            if bearCorr >= sTarget
+                bearState := 2
+
+// ─── Long side: correction -> continuation ───────────────────────────────────────
+if bullState > 0
+    if close < bullInval or bar_index - bullIndBar > maxBars
+        bullState := 0
+    else if bullState == 2 and not na(bullTrig) and close > bullTrig
+        float lSl   = bullCorr - slBuf * atr
+        float lRisk = close - lSl
+        bool  lOk   = tradeLong and flat and not tradedNow and inSess and (not useHtf or htfDir == 1) and lRisk > 0
+        if lOk
+            float lTp = close + rr * lRisk
+            strategy.entry("ICC Long", strategy.long, qty = qtyFor(lRisk))
+            strategy.exit("ICC Long exit", "ICC Long", stop = lSl, limit = lTp)
+            tradedNow := true
+            drawTrade(close, lSl, lTp, true)
+            alert("ICC " + syminfo.ticker + ": LONG continuation at " + str.tostring(close, format.mintick) + "  SL " + str.tostring(lSl, format.mintick) + "  TP " + str.tostring(lTp, format.mintick), alert.freq_once_per_bar_close)
+        label.new(bar_index, low, lOk ? "Continuation ▲" : "Continuation (skipped)", style = label.style_label_up,
+             color = lOk ? color.teal : color.gray, textcolor = color.white, size = size.small)
+        line.new(bullLegBar, bullCorr, bar_index, bullCorr, color = color.new(color.teal, 30), style = line.style_dotted)
+        line.new(bullTrigBar, bullTrig, bar_index, bullTrig, color = chart.fg_color)
+        bullState := 0
+    else
+        if high > bullLeg
+            bullLeg    := high
+            bullLegBar := bar_index
+            bullCorr   := na
+            bullTrig   := na
+            bullState  := 1
+        else
+            bullCorr := na(bullCorr) ? low : math.min(bullCorr, low)
+        if not na(mph) and bar_index - minorLen > bullLegBar
+            bullTrig    := mph
+            bullTrigBar := bar_index - minorLen
+        if bullState == 1 and not na(bullCorr)
+            float lTarget = corrMode == "Retest indication level" ? bullLevel + retestTol * atr : bullLeg - fibOf(corrMode) * (bullLeg - bullInval)
+            if bullCorr <= lTarget
+                bullState := 2
+
+// ─── New indications (a close through a key swing) ───────────────────────────────
+if not na(swingLo) and close < swingLo
+    if showInd
+        line.new(swingLoBar, swingLo, bar_index, swingLo, color = chart.fg_color, width = 2)
+        label.new(bar_index, swingLo, "Bearish indication", style = label.style_label_up,
+             color = color.new(color.red, 100), textcolor = color.red, size = size.small)
+    bearState  := 1
+    bearLevel  := swingLo
+    bearIndBar := bar_index
+    bearInval  := na(swingHi) ? hiBack : swingHi
+    bearLeg    := low
+    bearLegBar := bar_index
+    bearCorr   := na
+    bearTrig   := na
+    swingLo    := na
+    alert("ICC " + syminfo.ticker + ": bearish indication", alert.freq_once_per_bar_close)
+
+if not na(swingHi) and close > swingHi
+    if showInd
+        line.new(swingHiBar, swingHi, bar_index, swingHi, color = chart.fg_color, width = 2)
+        label.new(bar_index, swingHi, "Bullish indication", style = label.style_label_down,
+             color = color.new(color.teal, 100), textcolor = color.teal, size = size.small)
+    bullState  := 1
+    bullLevel  := swingHi
+    bullIndBar := bar_index
+    bullInval  := na(swingLo) ? loBack : swingLo
+    bullLeg    := high
+    bullLegBar := bar_index
+    bullCorr   := na
+    bullTrig   := na
+    swingHi    := na
+    alert("ICC " + syminfo.ticker + ": bullish indication", alert.freq_once_per_bar_close)
+
+// ─── Status panel ────────────────────────────────────────────────────────────────
+var table dash = table.new(position.top_right, 2, 3, border_width = 1, frame_color = color.gray, frame_width = 1)
+if showDash and barstate.islast
+    string biasTxt = not useHtf ? "Filter off" : htfDir == 1 ? "Bullish" : htfDir == -1 ? "Bearish" : "Unclear"
+    color  biasCol = htfDir == 1 ? color.teal : htfDir == -1 ? color.red : color.gray
+    table.cell(dash, 0, 0, "HTF " + htfTf, text_color = chart.fg_color, text_size = size.small)
+    table.cell(dash, 1, 0, biasTxt, text_color = color.white, bgcolor = biasCol, text_size = size.small)
+    table.cell(dash, 0, 1, "Long setup", text_color = chart.fg_color, text_size = size.small)
+    table.cell(dash, 1, 1, stateText(bullState), text_color = chart.fg_color, text_size = size.small)
+    table.cell(dash, 0, 2, "Short setup", text_color = chart.fg_color, text_size = size.small)
+    table.cell(dash, 1, 2, stateText(bearState), text_color = chart.fg_color, text_size = size.small)

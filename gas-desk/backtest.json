@@ -1,0 +1,51 @@
+{
+  "run_utc": "2026-12-09T17:04:39Z",
+  "symbol": "NG=F",
+  "interval": "5m",
+  "params": {
+    "swing": 10,
+    "minor": 3,
+    "corr": "retest",
+    "retest_tol": 0.5,
+    "max_bars": 150,
+    "sl_buf": 0.2,
+    "rr": 2.0,
+    "max_hold": 288,
+    "fib": 0.5
+  },
+  "results": {
+    "Both sides": {
+      "trades": 96,
+      "win_rate": 37.5,
+      "avg_r": 0.096,
+      "total_r": 9.23,
+      "profit_factor": 1.15,
+      "max_drawdown_r": 10.06,
+      "targets": 35,
+      "stops": 59,
+      "timeouts": 2
+    },
+    "Longs only": {
+      "trades": 56,
+      "win_rate": 39.3,
+      "avg_r": 0.128,
+      "total_r": 7.15,
+      "profit_factor": 1.19,
+      "max_drawdown_r": 8.57,
+      "targets": 21,
+      "stops": 33,
+      "timeouts": 2
+    },
+    "Shorts only": {
+      "trades": 59,
+      "win_rate": 39.0,
+      "avg_r": 0.154,
+      "total_r": 9.11,
+      "profit_factor": 1.25,
+      "max_drawdown_r": 8.0,
+      "targets": 22,
+      "stops": 36,
+      "timeouts": 1
+    }
+  }
+}

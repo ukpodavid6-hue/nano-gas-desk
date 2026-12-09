@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-09T20:10:20Z",
+  "symbol": "NG=F",
+  "interval": "5m",
+  "side": "long",
+  "signal_time_utc": "2026-12-09T20:00:00Z",
+  "entry": 3.692,
+  "stop": 3.6354,
+  "target": 3.8051,
+  "rr": 2.0,
+  "indication_level": 3.669,
+  "source": "icc",
+  "desk_bias": "long",
+  "bias_agrees": true
+}

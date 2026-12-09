@@ -1,0 +1,37 @@
+# The gas desk worker: every 30 minutes it refreshes whatever is due (weather, storage,
+# fund positioning, storage forecast, news), writes the daily call, scans NG for ICC
+# setups, runs the paper robot and rebuilds the war room page (docs/index.html).
+# Results are committed back to this repo, so the desk remembers between runs.
+#
+# Free minutes: public repos are free without limit. A PRIVATE repo gets 2,000 free
+# minutes a month: change the schedule below to "7 * * * *" (hourly) to stay inside it.
+name: gas desk
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: gas-desk
+  cancel-in-progress: false
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - name: Run the desk
+        env:
+          NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+        run: python3 scripts/worker.py desk
+      - name: Save results to the repo
+        run: |
+          git config user.name "gas-desk-worker"
+          git config user.email "gas-desk-worker@users.noreply.github.com"
+          git add gas-desk docs
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "desk update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull -q --rebase -X theirs || true
+          git push -q

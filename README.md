@@ -1,0 +1,62 @@
+# Nano gas desk — run it 24/7 on GitHub (free)
+
+GitHub Actions runs the desk on GitHub's computers, so it keeps working with your
+laptop closed:
+
+- **every 30 minutes** (`.github/workflows/desk.yml`): weather, EIA storage, fund
+  positioning, our own storage forecast, news, the daily call, the NG ICC scan, the
+  paper robot, and the war room page;
+- **every night at 04:23 Lagos time** (`.github/workflows/scan.yml`): ICC across ~550
+  markets, each checked on data it never saw and against a coin-flip luck baseline.
+
+Results are saved back into the repo (`gas-desk/`), and the war room is published as a
+web page (`docs/index.html`) you can open on your phone.
+
+## Set it up (about 10 minutes, once)
+
+1. **Make the repo.** On github.com: **New repository**, name it `nano-gas-desk`.
+   - **Public** = unlimited free minutes and a free web page. Anyone with the link can
+     see your paper trades and `gas-desk/config.json` (account size, risk limits).
+   - **Private** = 2,000 free minutes a month and no free web page. Change the schedule
+     in `.github/workflows/desk.yml` from `*/30 * * * *` to `7 * * * *` (hourly).
+   Don't add a README or .gitignore on GitHub: this folder already has them.
+
+2. **Push this folder.** In Terminal, inside the `nano-gas-desk` folder:
+   ```
+   git init -b main
+   git add .
+   git commit -m "nano gas desk"
+   git remote add origin https://github.com/YOUR-USERNAME/nano-gas-desk.git
+   git push -u origin main
+   ```
+
+3. **Let the worker save its results.** Repo → **Settings → Actions → General →
+   Workflow permissions** → **Read and write permissions** → Save.
+
+4. **Start it.** Repo → **Actions** tab (click "I understand… enable" if asked) →
+   **gas desk** → **Run workflow**. Then do the same for **market scan**. After that
+   they run on their own schedule.
+
+5. **The war room on your phone** (public repo). Repo → **Settings → Pages** → Source:
+   **Deploy from a branch** → Branch **main**, folder **/docs** → Save. In a minute or two it's
+   live at `https://YOUR-USERNAME.github.io/nano-gas-desk/` and refreshes itself.
+
+6. **Optional: official EIA data.** Get a free key at https://www.eia.gov/opendata/
+   (email only), then repo → **Settings → Secrets and variables → Actions → New
+   repository secret**: name `EIA_API_KEY`, value your key. Without it the storage
+   forecast reads EIA's public history table instead.
+
+## Good to know
+
+- Once the worker runs on GitHub, use the web page. If you also want the Terminal
+  war room on your Mac, run `git pull` first and don't commit `gas-desk/` from the Mac,
+  or the two will fight over the same files.
+- GitHub can start scheduled runs a few minutes late when it's busy. The paper robot
+  catches up on every candle it missed, so nothing is lost.
+- Free data sites sometimes throttle GitHub's servers. A desk that fails shows a ⚠ line
+  under **Desk status** and simply tries again next run.
+- GitHub pauses schedules in public repos after 60 days with no activity. The worker
+  commits every run, which counts as activity. If it ever pauses, re-enable it in the
+  **Actions** tab.
+
+Paper trading only. Nothing here places an order. Not financial advice.

@@ -1,0 +1,32 @@
+# The nightly market scan: ICC on ~550 markets (futures, forex, S&P 500 stocks),
+# each tested on older data and confirmed on newer data, with a coin-flip luck check.
+# Runs at 03:23 UTC (04:23 in Lagos), when markets are quiet. Takes about 10-15 minutes.
+name: market scan
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: gas-desk
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - name: Scan the markets
+        env:
+          NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
+        run: python3 scripts/worker.py scan
+      - name: Save results to the repo
+        run: |
+          git config user.name "gas-desk-worker"
+          git config user.email "gas-desk-worker@users.noreply.github.com"
+          git add gas-desk
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "market scan $(date -u +%Y-%m-%d)"
+          git pull -q --rebase -X theirs || true
+          git push -q

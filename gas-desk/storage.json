@@ -1,0 +1,32 @@
+{
+  "latest": {
+    "week_ending": "2026-11-27",
+    "release_date": "2026-Dec-03 00:00:00",
+    "level_bcf": 3834.0,
+    "net_change_bcf": -24.0,
+    "year_ago_bcf": 3925.0,
+    "five_year_avg_bcf": 3738.0,
+    "five_year_label": "5-year (2021-25) average",
+    "vs_5yr_bcf": 96.0,
+    "vs_5yr_pct": 2.6,
+    "vs_year_ago_bcf": -91.0,
+    "vs_year_ago_pct": -2.3,
+    "fetched_utc": "2026-12-09T20:00:21Z",
+    "signal": "neutral",
+    "score": 0,
+    "reasons": [
+      "storage close to the 5-year average (+2.6%)"
+    ],
+    "next_release_utc": "2026-12-10T15:30:00Z"
+  },
+  "history": [
+    {
+      "week_ending": "2026-11-27",
+      "level_bcf": 3834.0,
+      "net_change_bcf": -24.0,
+      "five_year_avg_bcf": 3738.0,
+      "vs_5yr_bcf": 96.0,
+      "vs_5yr_pct": 2.6
+    }
+  ]
+}
