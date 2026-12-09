@@ -5,6 +5,7 @@ import json
 import os
 import random
 import urllib.parse
+import zlib
 
 import make_fixtures as mf
 
@@ -53,6 +54,141 @@ def _storage_html():
             for x, v in items) + "</tr>" for (y, m), items in sorted(rows.items())) + "</table>"
 
 
+# ─── Extra markets (brains): daily prices, FRED, ECB, crude stocks, CFTC, crop weather ───
+END = dt.date(2026, 12, 8)
+BASE_PX = {"GC=F": 2650.0, "CL=F": 70.0, "EURUSD=X": 1.05, "NQ=F": 21000.0, "ZC=F": 440.0, "ZS=F": 1000.0,
+           "ZW=F": 550.0, "DX-Y.NYB": 106.0, "^VIX": 15.0, "NG=F": 4.2}
+FRED_BASE = {"DGS2": 4.1, "DGS10": 4.3, "DFII10": 2.0}
+
+
+def _seed(text):
+    return zlib.crc32(text.encode())
+
+
+def _weekdays(n, end=END):
+    out, d = [], end
+    while len(out) < n:
+        if d.weekday() < 5:
+            out.append(d)
+        d -= dt.timedelta(days=1)
+    return out[::-1]
+
+
+def _walk(name, base, n, vol):
+    r = random.Random(_seed(name))
+    px, out = base, []
+    for d in _weekdays(n):
+        px *= 1 + r.gauss(0.0004, vol)
+        out.append((d, px))
+    return r, out
+
+
+def _yahoo_daily(symbol):
+    r, pts = _walk(symbol, BASE_PX.get(symbol, 100.0), 300, 0.011)
+    ts, o_, h_, l_, c_ = [], [], [], [], []
+    prev = pts[0][1]
+    for d, c in pts:
+        ts.append(int((dt.datetime.combine(d, dt.time(5, 0)) - dt.datetime(1970, 1, 1)).total_seconds()))
+        o_.append(prev)
+        h_.append(max(prev, c) * (1 + abs(r.gauss(0, 0.003))))
+        l_.append(min(prev, c) * (1 - abs(r.gauss(0, 0.003))))
+        c_.append(c)
+        prev = c
+    return json.dumps({"chart": {"result": [{"meta": {"symbol": symbol}, "timestamp": ts,
+                                             "indicators": {"quote": [{"open": o_, "high": h_, "low": l_,
+                                                                       "close": c_}]}}], "error": None}})
+
+
+def _fred(series):
+    r, pts = _walk(series, 1.0, 270, 0.01)
+    base = FRED_BASE.get(series, 3.0)
+    lines = ["observation_date," + series]
+    for i, (d, v) in enumerate(pts):
+        lines.append("%s,%s" % (d.isoformat(), "." if i == 40 else "%.2f" % (base * v)))   # FRED's "." gaps
+    return "\n".join(lines) + "\n"
+
+
+def _ecb():
+    r, pts = _walk("ecb2y", 1.0, 270, 0.01)
+    lines = ["KEY,FREQ,TIME_PERIOD,OBS_VALUE"]
+    for d, v in pts:
+        lines.append("YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y,B,%s,%.4f" % (d.isoformat(), 2.1 * v))
+    return "\n".join(lines) + "\n"
+
+
+def _crude_html():
+    rng, lvl, fri, levels = random.Random(11), 440000.0, dt.date(2019, 1, 4), {}
+    while fri <= dt.date(2026, 12, 4):
+        lvl += 3000 * __import__("math").sin(fri.timetuple().tm_yday / 58.0) + rng.gauss(0, 2500)
+        levels[fri] = round(lvl)
+        fri += dt.timedelta(days=7)
+    rows = {}
+    for d, v in sorted(levels.items()):
+        rows.setdefault((d.year, d.month), []).append((d, v))
+    mon = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+    return "<table>" + "".join(
+        '<tr><td class="B6">&nbsp;&nbsp;%d-%s</td>' % (y, mon[m - 1]) + "".join(
+            '<td class="B5">%02d/%02d&nbsp;</td><td class="B3">%s&nbsp;</td>' % (x.month, x.day, "{:,}".format(v))
+            for x, v in items) + "</tr>" for (y, m), items in sorted(rows.items())) + "</table>"
+
+
+CFTC_EXTRA = {"disagg": [("067651", "CRUDE OIL, LIGHT SWEET-WTI - ICE FUTURES EUROPE"), ("088691", "GOLD - COMMODITY EXCHANGE INC."),
+                         ("002602", "CORN - CHICAGO BOARD OF TRADE"), ("005602", "SOYBEANS - CHICAGO BOARD OF TRADE"),
+                         ("001602", "WHEAT-SRW - CHICAGO BOARD OF TRADE")],
+              "tff": [("099741", "EURO FX - CHICAGO MERCANTILE EXCHANGE"),
+                      ("209742", "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE")]}
+
+
+def _cftc_zip(report):
+    import csv
+    import io
+    import zipfile
+    side = "M_Money" if report == "disagg" else "Lev_Money"
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["Market_and_Exchange_Names", "Report_Date_as_YYYY-MM-DD", "CFTC_Contract_Market_Code",
+                "Open_Interest_All", side + "_Positions_Long_All", side + "_Positions_Short_All"])
+    if report == "disagg":
+        with open(os.path.join(F, "run1", "cot.json")) as f:
+            for row in json.load(f):
+                w.writerow([row["market_and_exchange_names"], row["report_date_as_yyyy_mm_dd"][:10],
+                            row["cftc_contract_market_code"], row["open_interest_all"],
+                            row["m_money_positions_long_all"], row["m_money_positions_short_all"]])
+    for code, name in CFTC_EXTRA[report]:
+        r, net = random.Random(_seed(code)), 0
+        for i in range(160):
+            net = max(-90000, min(90000, net + r.randint(-8000, 8000)))
+            w.writerow([name, (dt.date(2026, 12, 1) - dt.timedelta(weeks=159 - i)).isoformat(), code, "500000",
+                        str(150000 + max(net, 0)), str(150000 - min(net, 0))])
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w") as z:
+        z.writestr("f_year.txt", buf.getvalue())
+    return out.getvalue()
+
+
+def _crop(q):
+    """Open-Meteo answer with temperature (C) and rain for every requested point."""
+    lats = q["latitude"].split(",")
+    if "start_date" in q:
+        d0, d1 = dt.date.fromisoformat(q["start_date"]), dt.date.fromisoformat(q["end_date"])
+    else:
+        d0 = dt.date(2026, 12, 9)
+        d1 = d0 + dt.timedelta(days=int(q.get("forecast_days", 16)) - 1)
+    days = [(d0 + dt.timedelta(days=i)) for i in range((d1 - d0).days + 1)]
+    out = []
+    for k, lat in enumerate(lats):
+        r = random.Random(_seed(q["latitude"] + str(k) + q.get("start_date", "fc")))
+        south = float(lat) < 0
+        temps, rain = [], []
+        for d in days:
+            season = __import__("math").cos((d.timetuple().tm_yday - 200) / 365.0 * 6.283)
+            temps.append(round(12 + 12 * (-season if south else season) + r.gauss(0, 3), 1))
+            rain.append(round(max(0.0, r.gauss(2.0, 4.0)), 1))
+        out.append({"daily": {"time": [d.isoformat() for d in days], "temperature_2m_mean": temps,
+                              "precipitation_sum": rain}})
+    return json.dumps(out if len(out) > 1 else out[0])
+
+
 RSS = ('<?xml version="1.0"?><rss><channel>'
        '<item><title>Natural gas futures climb on colder forecasts - Reuters</title>'
        '<link>https://news.google.com/rss/articles/a1</link><pubDate>Wed, 09 Dec 2026 15:10:00 GMT</pubDate>'
@@ -65,6 +201,18 @@ RSS = ('<?xml version="1.0"?><rss><channel>'
 def answer(url, binary=False, **kw):
     u = urllib.parse.urlparse(url)
     q = dict(urllib.parse.parse_qsl(u.query))
+    if "open-meteo.com" in u.netloc and "precipitation_sum" in q.get("daily", ""):
+        return _crop(q)
+    if u.netloc == "fred.stlouisfed.org":
+        return _fred(q["id"])
+    if u.netloc == "data-api.ecb.europa.eu":
+        return _ecb()
+    if "eia.gov" in u.netloc and "/dnav/pet/" in u.path:
+        return _crude_html()
+    if "finance.yahoo.com" in u.netloc and q.get("interval") == "1d":
+        return _yahoo_daily(urllib.parse.unquote(u.path.rsplit("/", 1)[1]))
+    if "cftc.gov" in u.netloc and "fut_fin_txt" in u.path:
+        return _cftc_zip("tff")
     if u.netloc == "api.open-meteo.com":
         if "models" in q:
             key = "ecmwf" if q["models"].startswith("ecmwf") else "gfs"
@@ -84,15 +232,8 @@ def answer(url, binary=False, **kw):
     if "news.google.com" in u.netloc:
         return RSS
     if "cftc.gov" in u.netloc:
-        import io
-        import zipfile
         if "cot" not in _cache:
-            with open(os.path.join(F, "run1", "cot.json")) as f:
-                rows = json.load(f)
-            buf = os.path.join(os.environ.get("TMPDIR", "/tmp"), "fake_cot.zip")
-            mf.cot_zip(rows, buf)
-            with open(buf, "rb") as f:
-                _cache["cot"] = f.read()
+            _cache["cot"] = _cftc_zip("disagg")
         return _cache["cot"]
     if "finance.yahoo.com" in u.netloc:
         if "yahoo" not in _cache:

@@ -27,17 +27,39 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import icc  # noqa: E402
-from desk_common import (CONTRACTS, DeskError, desk_path, fmt_local, from_ts, iso, minutes_to_eia,  # noqa: E402
-                         parse_iso, read_json, utcnow, write_json)
+import markets as M  # noqa: E402
+from desk_common import (DeskError, desk_path, et_to_utc, fmt_local, from_ts, iso, minutes_to_eia,  # noqa: E402
+                         parse_iso, read_json, to_et, utcnow, write_json)
 
-STATE = "paper_bot.json"
+import datetime as _dt
 WARMUP_BARS = 250          # candles the ICC engine needs before its signals are trusted
 EIA_BLACKOUT = 30
 KEEP = 600
 
 
-def _empty(now):
-    return {"started_utc": iso(now), "last_bar_ts": 0, "symbol": icc.SYMBOL, "interval": "5m",
+def _minutes_to_weekly(now_utc, weekday, hh, mm):
+    """Minutes to the nearest weekly New York event (e.g. Wednesday 10:30 for EIA petroleum)."""
+    et = to_et(now_utc)
+    base = _dt.datetime.combine(et.date() + _dt.timedelta(days=(weekday - et.weekday()) % 7), _dt.time(hh, mm))
+    best = None
+    for k in (-7, 0, 7):
+        t = et_to_utc(base + _dt.timedelta(days=k))
+        m = (t - now_utc).total_seconds() / 60.0
+        best = m if best is None or abs(m) < abs(best) else best
+    return best
+
+
+def near_event(market, t_utc):
+    if market == "NG":
+        return abs(minutes_to_eia(t_utc)) <= EIA_BLACKOUT
+    if market == "CL":
+        return abs(_minutes_to_weekly(t_utc, 2, 10, 30)) <= EIA_BLACKOUT
+    return False
+
+
+def _empty(now, market="NG"):
+    return {"started_utc": iso(now), "last_bar_ts": 0, "symbol": M.MARKETS[market]["symbol"], "interval": "5m",
+            "market": market,
             "ledgers": {"filtered": {"trades": [], "skipped": {}}, "all": {"trades": [], "skipped": {}}}}
 
 
@@ -61,7 +83,7 @@ def _skip(ledger, why):
     ledger["skipped"][why] = ledger["skipped"].get(why, 0) + 1
 
 
-def _step(trade, bar, max_hold):
+def _step(trade, bar, max_hold, usd_per_point):
     """Advance one open or pending trade by one candle."""
     t, o, h, l, c = bar
     long_ = trade["side"] == "long"
@@ -92,7 +114,7 @@ def _step(trade, bar, max_hold):
         d = 1 if long_ else -1
         trade.update(status="closed", exit=px, exit_utc=iso(from_ts(t)), how=how,
                      r=round((px - trade["entry"]) * d / risk, 3) if risk else 0.0,
-                     usd_per_micro=round((px - trade["entry"]) * d * CONTRACTS["MNG"]["point_value"], 2))
+                     usd_per_micro=round((px - trade["entry"]) * d * usd_per_point, 2))
 
 
 def ledger_stats(ledger):
@@ -115,13 +137,35 @@ def ledger_stats(ledger):
     return out
 
 
-def run(offline=None, now=None, quiet=False, params=None):
+def setup_view(market, bars, signals, bear, bull, hist, now):
+    """What the war room's Markets board shows: setup states and, if one just fired, the trade idea."""
+    m = M.MARKETS[market]
+    last = bars[-1]
+    view = {"last_close": last[4], "last_candle_utc": iso(from_ts(last[0])),
+            "long": icc._state_text(bull, "bullish"), "short": icc._state_text(bear, "bearish"), "idea": None}
+    fresh = [s for s in signals if s["bar"] >= len(bars) - 2]
+    if fresh:
+        s = fresh[-1]
+        call = bias_at(hist, from_ts(bars[s["bar"]][0]))
+        risk = abs(s["price"] - s["stop"])
+        view["idea"] = {"side": s["side"], "entry": s["price"], "stop": s["stop"], "target": s["target"],
+                        "signal_utc": iso(from_ts(bars[s["bar"]][0])), "desk_call": call,
+                        "agrees": call == s["side"], "near_event": near_event(market, from_ts(bars[s["bar"]][0])),
+                        "risk_per_micro_usd": round(risk * m["micro"]["usd_per_point"], 2),
+                        "micro": m["micro"]["name"]}
+    return view
+
+
+def run(offline=None, now=None, quiet=False, params=None, market="NG"):
     now = now or utcnow()
     p = params or icc.Params()
-    state = read_json(desk_path(STATE)) or _empty(now)
-    hist = read_json(desk_path("bias_history.json"), []) or []
-    bars, _ = icc.fetch_bars(state.get("symbol", icc.SYMBOL), "5m", "5d", offline, now)
-    signals, _, _, _ = icc.run_icc(bars, p)
+    sfile = M.state_file(market, "paper_bot")
+    usd_pp = M.MARKETS[market]["micro"]["usd_per_point"]
+    state = read_json(desk_path(sfile)) or _empty(now, market)
+    hist = read_json(desk_path(M.state_file(market, "bias_history")), []) or []
+    bars, _ = icc.fetch_bars(state.get("symbol") or M.MARKETS[market]["symbol"], "5m", "5d", offline, now)
+    signals, _, bear, bull = icc.run_icc(bars, p)
+    state["setup"] = setup_view(market, bars, signals, bear, bull, hist, now)
     by_bar = {}
     for s in signals:
         by_bar.setdefault(s["bar"], []).append(s)
@@ -132,9 +176,10 @@ def run(offline=None, now=None, quiet=False, params=None):
         state["last_candle_utc"] = iso(from_ts(bars[-1][0]))
         state["updated_utc"] = iso(now)
         state["stats"] = {name: ledger_stats(state["ledgers"][name]) for name in state["ledgers"]}
-        write_json(desk_path(STATE), state)
+        write_json(desk_path(sfile), state)
         if not quiet:
-            print("Paper bot started. It paper-trades every new candle from %s on." % fmt_local(from_ts(bars[-1][0])))
+            print("Paper bot (%s) started. It paper-trades every new candle from %s on." % (
+                market, fmt_local(from_ts(bars[-1][0]))))
         return state
     start = next((i for i, b in enumerate(bars) if b[0] > last), len(bars))
     if start < len(bars) and bars[start][0] - last > 3 * 24 * 3600:
@@ -148,11 +193,11 @@ def run(offline=None, now=None, quiet=False, params=None):
         for name in ("filtered", "all"):
             for t in led[name]["trades"]:
                 if t["status"] in ("open", "pending"):
-                    _step(t, bar, p.max_hold)
+                    _step(t, bar, p.max_hold, usd_pp)
         for s in by_bar.get(i, []):
             t_sig = from_ts(bar[0])
             bias = bias_at(hist, t_sig)
-            near_eia = abs(minutes_to_eia(t_sig)) <= EIA_BLACKOUT
+            near_eia = near_event(market, t_sig)
             for name in ("all", "filtered"):
                 L = led[name]
                 if any(t["status"] in ("open", "pending") for t in L["trades"]):
@@ -169,7 +214,7 @@ def run(offline=None, now=None, quiet=False, params=None):
                         _skip(L, "against the desk's call")
                         continue
                     if near_eia:
-                        _skip(L, "EIA report window")
+                        _skip(L, "report window")
                         continue
                 ids = [t["id"] for t in L["trades"]]
                 L["trades"].append({"id": (max(ids) + 1) if ids else 1, "side": s["side"],
@@ -183,10 +228,23 @@ def run(offline=None, now=None, quiet=False, params=None):
     state["updated_utc"] = iso(now)
     state["last_candle_utc"] = iso(from_ts(bars[-1][0])) if bars else None
     state["stats"] = {name: ledger_stats(led[name]) for name in led}
-    write_json(desk_path(STATE), state)
+    write_json(desk_path(sfile), state)
     if not quiet:
         report(state, new_trades)
     return state
+
+
+def run_all(now=None, quiet=True):
+    """Every market's robot; one market failing doesn't stop the others."""
+    errors = {}
+    for code in M.MARKETS:
+        try:
+            run(now=now, quiet=quiet, market=code)
+        except (DeskError, OSError, ValueError, KeyError) as e:
+            errors[code] = str(e)[:160]
+    if len(errors) == len(M.MARKETS):
+        raise DeskError("every market failed: " + "; ".join("%s: %s" % kv for kv in errors.items()))
+    return errors
 
 
 def report(state, new_trades=None):
@@ -215,22 +273,31 @@ def report(state, new_trades=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Paper trading robot for natural gas")
-    ap.add_argument("cmd", nargs="?", default="run", choices=["run", "show", "reset"])
+    ap.add_argument("cmd", nargs="?", default="run", choices=["run", "show", "reset", "all"])
+    ap.add_argument("--market", default="NG", help="NG (default), " + ", ".join(c for c in M.MARKETS if c != "NG"))
     ap.add_argument("--offline", help="saved Yahoo chart JSON (testing)")
     ap.add_argument("--now", help="pretend the time is this UTC ISO time (testing)")
     a = ap.parse_args(argv)
     try:
         now = parse_iso(a.now) or utcnow()
+        mk = a.market.upper()
+        if mk not in M.MARKETS:
+            raise DeskError("unknown market %s" % a.market)
+        if a.cmd == "all":
+            errs = run_all(now, quiet=False)
+            for k, v in errs.items():
+                print("  ! %s: %s" % (k, v), file=sys.stderr)
+            return 0
         if a.cmd == "show":
-            st = read_json(desk_path(STATE))
+            st = read_json(desk_path(M.state_file(mk, "paper_bot")))
             if not st:
                 raise DeskError("no paper trades yet: run 'paper_bot.py run'")
             report(st)
         elif a.cmd == "reset":
-            write_json(desk_path(STATE), _empty(now))
+            write_json(desk_path(M.state_file(mk, "paper_bot")), _empty(now, mk))
             print("Paper bot reset: both ledgers start again from the next candles.")
         else:
-            run(a.offline, now)
+            run(a.offline, now, market=mk)
     except (DeskError, OSError, ValueError) as e:
         print("paper_bot: %s" % e, file=sys.stderr)
         return 1

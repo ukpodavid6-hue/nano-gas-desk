@@ -96,6 +96,32 @@ def _paper_bot():
     return out
 
 
+def _markets():
+    import markets as M
+    brains = (read_json(desk_path("brains.json")) or {}).get("markets", {})
+    gas = read_json(desk_path("bias.json")) or {}
+    out = []
+    for code, m in M.MARKETS.items():
+        pb = read_json(desk_path(M.state_file(code, "paper_bot"))) or {}
+        if code == "NG":
+            drivers = []
+            for w in gas.get("why", []):
+                head, _, text = w.partition(":")
+                drivers.append({"name": head.strip(), "text": text.strip(), "score": None})
+            row = {"bias": gas.get("bias"), "score": gas.get("score"), "drivers": drivers,
+                   "warnings": gas.get("warnings", []), "updated_utc": gas.get("generated_utc")}
+        else:
+            b = brains.get(code) or {}
+            row = {k: b.get(k) for k in ("bias", "score", "drivers", "warnings", "updated_utc")}
+        st = pb.get("stats") or {}
+        row.update(code=code, name=m["name"], symbol=m["symbol"], decimals=m.get("decimals", 2),
+                   micro=m["micro"]["name"], setup=pb.get("setup"),
+                   paper={k: {x: (st.get(k) or {}).get(x) for x in ("closed", "avg_r", "total_r", "win_rate", "open")}
+                          for k in ("filtered", "all")}, robot_since=pb.get("started_utc"))
+        out.append(row)
+    return out
+
+
 def collect(live=False, refresh_seconds=60, now=None, mode=None):
     now = now or utcnow()
     w_state = read_json(desk_path("weather.json"))
@@ -117,6 +143,7 @@ def collect(live=False, refresh_seconds=60, now=None, mode=None):
         "backtest": read_json(desk_path("backtest.json")),
         "config": {k: cfg.get(k) for k in ("account_usd", "max_loss_usd", "contract", "daily_loss_limit_usd")},
         "paper_bot": _paper_bot(),
+        "markets": _markets(),
         "scan": _scan_summary(),
         "storage_forecast": read_json(desk_path("storage_forecast.json")),
         "news": (read_json(desk_path("news.json")) or {}).get("items", [])[:14],

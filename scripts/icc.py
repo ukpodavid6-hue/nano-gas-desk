@@ -33,7 +33,7 @@ from desk_common import (DeskError, desk_path, fmt_et, fmt_local, from_ts, hours
                          write_json)
 
 SYMBOL = "NG=F"
-INTERVAL_SECONDS = {"1m": 60, "2m": 120, "5m": 300, "15m": 900, "30m": 1800, "60m": 3600, "1h": 3600}
+INTERVAL_SECONDS = {"1m": 60, "2m": 120, "5m": 300, "15m": 900, "30m": 1800, "60m": 3600, "1h": 3600, "1d": 86400}
 
 
 class Params(object):
@@ -45,7 +45,7 @@ class Params(object):
 
 
 # ─── Data ────────────────────────────────────────────────────────────────────────
-def fetch_bars(symbol=SYMBOL, interval="5m", rng="60d", offline=None, now=None):
+def fetch_bars(symbol=SYMBOL, interval="5m", rng="60d", offline=None, now=None, min_bars=100):
     if offline:
         text = read_text(offline)
     else:
@@ -81,7 +81,7 @@ def fetch_bars(symbol=SYMBOL, interval="5m", rng="60d", offline=None, now=None):
     now_ts = int(((now or utcnow()) - from_ts(0)).total_seconds())
     if bars and bars[-1][0] + secs > now_ts:
         bars.pop()                       # the newest candle is still forming
-    if len(bars) < 100:
+    if len(bars) < min_bars:
         raise DeskError("only %d candles for %s %s: too few" % (len(bars), symbol, interval))
     return bars, r.get("meta") or {}
 
@@ -527,7 +527,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="ICC on natural gas futures")
     ap.add_argument("cmd", nargs="?", default="check", choices=["check", "backtest", "replay"])
     ap.add_argument("--symbol", default=SYMBOL)
-    ap.add_argument("--interval", default="5m", choices=sorted(INTERVAL_SECONDS))
+    ap.add_argument("--interval", default="5m", choices=["1m", "2m", "5m", "15m", "30m", "60m", "1h"])
     ap.add_argument("--range", default="60d")
     ap.add_argument("--swing", type=int, default=10)
     ap.add_argument("--minor", type=int, default=3)

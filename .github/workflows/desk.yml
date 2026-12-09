@@ -4,11 +4,12 @@
 # Results are committed back to this repo, so the desk remembers between runs.
 #
 # Free minutes: public repos are free without limit. A PRIVATE repo gets 2,000 free
-# minutes a month: change the schedule below to "7 * * * *" (hourly) to stay inside it.
+# minutes a month: change the schedule below to "13 * * * *" (hourly) to stay inside it.
+# Odd minutes on purpose: GitHub delays or drops schedules set on :00 and :30 at busy times.
 name: gas desk
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "13,43 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write

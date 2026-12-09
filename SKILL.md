@@ -1,6 +1,6 @@
 ---
 name: nano-gas-desk
-description: A free, small-scale natural gas trading desk. It reads weather forecasts (ECMWF/GFS), EIA storage and CFTC fund positioning to set a daily bias, finds ICC entries on NG futures, replays 10,000 outcomes, sizes in micro contracts and keeps a paper journal. Use it for a gas brief, ICC setups, or checking a NG trade.
+description: A free, small-scale trading desk. It reads weather forecasts (ECMWF/GFS), EIA storage and CFTC fund positioning to set a daily natural gas bias, gives daily calls for gold, crude oil, EUR/USD, Nasdaq and grains from public clues, finds ICC entries, replays 10,000 outcomes, sizes in micro contracts and paper trades every market. Use it for a gas brief, a market's call, ICC setups, or checking a trade.
 ---
 
 # Nano gas desk
@@ -37,12 +37,16 @@ redraws what is already saved. The page is one self-contained file and needs no 
 It shows today's call, why, desk freshness, the 14-day demand chart (this run vs last run vs normal),
 storage vs the 5-year average, fund crowding, the price with ICC levels, the trade ticket with its
 replay odds and PASS/BLOCK, the paper record and the backtest.
+The **Markets board** has one card per market (gas plus the seven brains): its call, each clue with +/−, the ICC setup on the
+side the call allows, and the paper robot's record. A green **TRADE IDEA · PAPER** box (entry, stop, target, and the dollar risk
+on one micro contract) appears only when a fresh ICC continuation fired in the last 2 candles on the same side as the call,
+outside a report window. A setup against the call or in a report window is shown greyed out, not as an idea.
 
 ## The workers (run the desk with nobody watching)
 
 `python3 scripts/worker.py desk` runs whatever is due: weather hourly, storage hourly on Thursdays (otherwise every 6h),
 fund positioning and the storage forecast every 12h, news hourly, the brief whenever data changed, and the ICC scan,
-the paper robot and the war room page every run. It also writes the page to `docs/index.html`.
+the paper robots (one per market) and the war room page every run, the market brains every 2h. It also writes the page to `docs/index.html`.
 `python3 scripts/worker.py scan` runs the nightly market scan. `python3 scripts/worker.py all` does everything now.
 GitHub Actions (`.github/workflows/desk.yml` every 30 min, `scan.yml` nightly) runs these for free 24/7.
 README.md has the setup steps.
@@ -61,6 +65,21 @@ README.md has the setup steps.
   heating and cooling degree days, forecasts the next report with an error band, and scores itself once the real number is out.
   The storage desk then scores the report against it: less gas than forecast is a bullish surprise, more is bearish (±1 in the brief).
   Uses `EIA_API_KEY` if set, else EIA's public history table.
+- **Market brains** (`brains.py run [--market GC] | show`): the same idea as the gas brief, for seven more markets. Each one
+  scores a few free public clues (+1 / −1 each) and gives a daily call of LONG ONLY (score ≥ +2), SHORT ONLY (≤ −2) or STAND DOWN.
+  Fewer than 2 clues loaded means STAND DOWN. Runs every 2 hours. Calls go to `brains.json` and `bias_history_<CODE>.json`.
+
+  | Market | Clues |
+  |---|---|
+  | Crude oil (CL) | weekly US crude stocks vs the 5-year pattern (EIA), trend, fund crowding. No new trades 30 min either side of Wednesday's EIA report |
+  | Gold (GC) | real interest rates (FRED DFII10), the US dollar index, trend, fund crowding |
+  | EUR/USD | US-vs-euro 2-year rate gap (FRED DGS2 vs ECB), trend, fund crowding (leveraged funds) |
+  | Nasdaq 100 (NQ) | fear gauge (VIX), US 10-year yield (FRED DGS10), trend, fund crowding (leveraged funds) |
+  | Corn, soybeans, wheat (ZC, ZS, ZW) | 14-day rain and temperature vs normal in whichever growing regions are in their sensitive months (US Corn Belt, Brazil, Argentina, US Plains, Black Sea), trend, fund crowding |
+
+  Fund crowding works like the gas desk's: it only scores when the data points against a crowded side (squeeze fuel), and
+  otherwise adds a warning. These are simple, public rules, not secrets. Each market has its own paper robot
+  (`paper_bot.py run --market GC`, or `paper_bot.py all`), so the filtered-vs-all ledgers show over time whether a brain adds an edge.
 - **News** (`news.py run`): free headlines (Google News searches, EIA Today in Energy), tagged weather/storage/LNG/supply/policy.
   It's context, not a signal.
 
@@ -146,7 +165,9 @@ or allow those sites in their network settings. Don't make up numbers to fill th
   `weather.py run --source nws` (US National Weather Service, public domain, about 7 days).
 - Storage: U.S. EIA Weekly Natural Gas Storage Report, ir.eia.gov/ngs/wngsr.json (public domain).
 - Positioning: CFTC Commitments of Traders, disaggregated futures-only yearly files (cftc.gov), NYMEX natural gas code 023651.
-- Prices: Yahoo Finance chart data for NG=F (unofficial; it can lag or change, so check against the broker).
+- Prices: Yahoo Finance chart data for NG=F and the other markets (unofficial; it can lag or change, so check against the broker).
+- Market brains: FRED (St. Louis Fed, public CSV: DFII10, DGS2, DGS10), ECB Data Portal (euro area 2-year AAA yield),
+  EIA weekly crude stocks (wcestus1w), CFTC disaggregated and traders-in-financial-futures yearly files, Open-Meteo for crop regions.
 - The replay method (rebuilding the rest of the session from the market's own same-time-of-day candles)
   is adapted from Jake Schincariol's day-trader-skill (MIT): github.com/Jakeschincariol/day-trader-skill.
 - `assets/ICC_Concept_Strategy.pine` is the matching TradingView strategy. Set its long/short toggles

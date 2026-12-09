@@ -8,7 +8,8 @@
 
 How often each part runs (from gas-desk/worker_state.json):
   weather 60 min · storage 60 min on Thursdays 10:00-14:00 New York, else 6 h · fund positioning 12 h
-  storage forecast 12 h · news 60 min · brief whenever data changed · ICC + paper robot every run
+  storage forecast 12 h · news 60 min · market brains 2 h · brief whenever data changed
+  ICC + the paper robots for every market: every run
 The war room page is also written to docs/index.html, which GitHub Pages can publish.
 """
 import argparse
@@ -54,6 +55,7 @@ def storage_hours(now):
 
 
 def desk(force=False, now=None, pages_dir=None):
+    import brains
     import brief
     import cot
     import icc
@@ -76,7 +78,8 @@ def desk(force=False, now=None, pages_dir=None):
             ("storage", storage_hours(now), lambda: storage.run(quiet=True, now=now)),
             ("positioning", 12.0, lambda: cot.run(quiet=True, now=now)),
             ("storage_forecast", 12.0, lambda: storage_forecast.run(quiet=True, now=now)),
-            ("news", 1.0, lambda: news.run(quiet=True, now=now))]
+            ("news", 1.0, lambda: news.run(quiet=True, now=now)),
+            ("brains", 2.0, lambda: brains.run(now=now, quiet=True))]
     for key, hours, fn in plan:
         if force or _due(state, key, hours, now):
             ok = _job(state, key, fn, now, log)
@@ -84,7 +87,7 @@ def desk(force=False, now=None, pages_dir=None):
     if changed or force or _due(state, "brief", 6.0, now):
         _job(state, "brief", lambda: brief.build(now), now, log)
     _job(state, "icc", lambda: _quiet(icc.main, ["check", "--now", iso(now)]), now, log)
-    _job(state, "paper_bot", lambda: paper_bot.run(quiet=True, now=now), now, log)
+    _job(state, "paper_bot", lambda: _robots(paper_bot, now, state), now, log)
     if force or _due(state, "backtest", 24.0, now):
         _job(state, "backtest", lambda: _quiet(icc.main, ["backtest", "--now", iso(now)]), now, log)
     state["last_run_utc"] = iso(now)
@@ -93,6 +96,13 @@ def desk(force=False, now=None, pages_dir=None):
     _job(state, "warroom", lambda: _pages(warroom, pages_dir, now), now, log)
     write_json(desk_path(STATE), state)
     return state
+
+
+def _robots(paper_bot, now, state):
+    errs = paper_bot.run_all(now=now)
+    state["robot_errors"] = errs
+    if errs:
+        print("  robots with no data this run: " + ", ".join(sorted(errs)), flush=True)
 
 
 def _quiet(fn, args):

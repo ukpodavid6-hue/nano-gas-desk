@@ -129,8 +129,10 @@ class Desk(unittest.TestCase):
         try:
             import fake_net
             mods = [importlib.import_module(m) for m in
-                    ("weather", "storage", "cot", "icc", "news", "storage_forecast", "scan", "worker", "warroom")]
+                    ("weather", "storage", "cot", "icc", "news", "storage_forecast", "scan", "worker", "warroom",
+                     "markets", "brains", "paper_bot")]
             fake_net.install(mods)
+            mods[9].time.sleep = lambda s: None
             scan = mods[6]
             scan.FUTURES, scan.FOREX, scan.BIG_STOCKS = scan.FUTURES[:3], scan.FOREX[:2], ["AAPL", "MSFT"]
             scan.time.sleep = lambda s: None
@@ -150,6 +152,21 @@ class Desk(unittest.TestCase):
             self.assertAlmostEqual(fc["model"]["b"], -1.45, delta=0.1)     # recovers the true weather effect
             sc = self.load_from(desk, "scan.json")
             self.assertEqual(sc["tested"], 7)
+            # every market brain loaded every clue and made a call
+            br = self.load_from(desk, "brains.json")["markets"]
+            self.assertEqual(sorted(br), ["CL", "EURUSD", "GC", "NQ", "ZC", "ZS", "ZW"])
+            for code, r in br.items():
+                bad = [d["name"] + ": " + d["text"] for d in r["drivers"] if d.get("error")]
+                self.assertEqual(bad, [], code)
+                self.assertIn(r["bias"], ("long", "short", "none"))
+                self.assertTrue(os.path.exists(os.path.join(desk, "bias_history_%s.json" % code)), code)
+                self.assertTrue(os.path.exists(os.path.join(desk, "paper_bot_%s.json" % code)), code)
+            self.assertTrue(any("Crop" in d["name"] or "crop" in d["text"].lower() for d in br["ZC"]["drivers"]))
+            import warroom
+            ms = warroom.collect(now=now)["markets"]
+            self.assertEqual(len(ms), 8)
+            self.assertEqual(ms[0]["code"], "NG")
+            self.assertTrue(all(m["setup"] for m in ms), [m["code"] for m in ms if not m["setup"]])
         finally:
             if old is None:
                 os.environ.pop("NANO_GAS_DESK", None)

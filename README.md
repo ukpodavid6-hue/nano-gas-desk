@@ -4,8 +4,11 @@ GitHub Actions runs the desk on GitHub's computers, so it keeps working with you
 laptop closed:
 
 - **every 30 minutes** (`.github/workflows/desk.yml`): weather, EIA storage, fund
-  positioning, our own storage forecast, news, the daily call, the NG ICC scan, the
-  paper robot, and the war room page;
+  positioning, our own storage forecast, news, the daily call, the NG ICC scan, a
+  paper robot for every market, and the war room page;
+- **every 2 hours** (inside the same run): the market brains give a call for gold,
+  crude oil, EUR/USD, Nasdaq, corn, soybeans and wheat. The war room's **Markets
+  board** shows a paper trade idea when a call and a fresh ICC setup agree;
 - **every night at 04:23 Lagos time** (`.github/workflows/scan.yml`): ICC across ~550
   markets, each checked on data it never saw and against a coin-flip luck baseline.
 
