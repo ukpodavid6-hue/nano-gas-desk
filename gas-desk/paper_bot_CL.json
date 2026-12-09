@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:32:47Z",
+  "last_bar_ts": 1796853597,
+  "symbol": "CL=F",
+  "interval": "5m",
+  "market": "CL",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 82.3499984741211,
+    "last_candle_utc": "2026-12-09T21:59:57Z",
+    "long": "waiting for a bullish indication",
+    "short": "waiting for a bearish indication",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T21:59:57Z",
+  "updated_utc": "2026-12-09T22:32:47Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}

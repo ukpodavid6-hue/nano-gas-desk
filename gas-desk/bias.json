@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T20:33:27Z",
+  "generated_utc": "2026-12-09T22:32:47Z",
   "bias": "long",
   "score": 2,
   "why": [
@@ -8,6 +8,8 @@
     "Storage: storage close to the 5-year average (+2.6%)",
     "Positioning: funds crowded SHORT while the data turns bullish = squeeze fuel"
   ],
-  "warnings": [],
+  "warnings": [
+    "Natural gas futures are closed right now (weekend or the daily 5-6 pm New York break)"
+  ],
   "next_eia_utc": "2026-12-10T15:30:00Z"
 }

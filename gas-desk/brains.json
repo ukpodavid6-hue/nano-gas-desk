@@ -1,0 +1,242 @@
+{
+  "updated_utc": "2026-12-09T22:32:47Z",
+  "markets": {
+    "CL": {
+      "name": "Crude oil (WTI)",
+      "symbol": "CL=F",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Stocks",
+          "score": 0,
+          "text": "no data (HTTP 404 from https://www.eia.gov/dnav/pet/hist/wcestus1w.htm)",
+          "error": true
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 9.6% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme (index 17/100, net +11962 contracts as of 2026-12-01)",
+          "cot_index": 17.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MCL micro (100 bbl)",
+        "usd_per_point": 100.0
+      },
+      "unit": "$/barrel",
+      "decimals": 2,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    },
+    "GC": {
+      "name": "Gold",
+      "symbol": "GC=F",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Real rates",
+          "score": 0,
+          "text": "real interest rates steady (+9 bp in 2 weeks, now 2.88%)"
+        },
+        {
+          "name": "Dollar",
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 4.2% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme (index 31/100, net +92294 contracts as of 2026-12-01)",
+          "cot_index": 31.4
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MGC micro (10 oz)",
+        "usd_per_point": 10.0
+      },
+      "unit": "$/oz",
+      "decimals": 1,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    },
+    "EURUSD": {
+      "name": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "bias": "short",
+      "score": -2,
+      "drivers": [
+        {
+          "name": "Rate gap",
+          "score": -1,
+          "text": "US-vs-euro 2-year rate gap widened 26 bp in a month: favours the dollar"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 2.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds crowded short (index 12/100, net -62701 contracts as of 2026-12-01)",
+          "cot_index": 11.8
+        }
+      ],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
+      "micro": {
+        "name": "micro lot (1,000 EUR)",
+        "usd_per_point": 1000.0
+      },
+      "unit": "dollars per euro",
+      "decimals": 5,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    },
+    "NQ": {
+      "name": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Fear",
+          "score": 0,
+          "text": "fear gauge (VIX) at 21.8 (+13% in a week)"
+        },
+        {
+          "name": "Yields",
+          "score": 0,
+          "text": "US 10-year yield steady (+9 bp in 2 weeks, now 5.01%)"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 6.9% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "leveraged funds not extreme (index 67/100, net -18061 contracts as of 2026-12-01)",
+          "cot_index": 66.6
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "MNQ micro ($2 a point)",
+        "usd_per_point": 2.0
+      },
+      "unit": "index points",
+      "decimals": 2,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    },
+    "ZC": {
+      "name": "Corn",
+      "symbol": "ZC=F",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Crop weather",
+          "score": 0,
+          "text": "Argentina pampas next 2 weeks: rain 72% of normal, -0.7 C"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 4.9% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme (index 35/100, net -85425 contracts as of 2026-12-01)",
+          "cot_index": 35.2
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "XC mini (1,000 bu)",
+        "usd_per_point": 10.0
+      },
+      "unit": "cents/bushel",
+      "decimals": 2,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    },
+    "ZS": {
+      "name": "Soybeans",
+      "symbol": "ZS=F",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Crop weather",
+          "score": -1,
+          "text": "Brazil soy belt next 2 weeks: rain 151% of normal, +0.2 C (wet: good for crops); Argentina pampas next 2 weeks: rain 72% of normal, -0.7 C"
+        },
+        {
+          "name": "Trend",
+          "score": 0,
+          "text": "no clear trend (price +1.4% vs its 50-day average)"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme (index 74/100, net +146347 contracts as of 2026-12-01)",
+          "cot_index": 73.5
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "XK mini (1,000 bu)",
+        "usd_per_point": 10.0
+      },
+      "unit": "cents/bushel",
+      "decimals": 2,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    },
+    "ZW": {
+      "name": "Wheat",
+      "symbol": "ZW=F",
+      "bias": "none",
+      "score": -1,
+      "drivers": [
+        {
+          "name": "Crop weather",
+          "score": 0,
+          "text": "no big wheat region is in its weather-sensitive months right now"
+        },
+        {
+          "name": "Trend",
+          "score": -1,
+          "text": "downtrend: price 10.1% below its 50-day average, which is falling"
+        },
+        {
+          "name": "Funds",
+          "score": 0,
+          "text": "managed money not extreme (index 27/100, net -83919 contracts as of 2026-12-01)",
+          "cot_index": 27.0
+        }
+      ],
+      "warnings": [],
+      "micro": {
+        "name": "XW mini (1,000 bu)",
+        "usd_per_point": 10.0
+      },
+      "unit": "cents/bushel",
+      "decimals": 2,
+      "updated_utc": "2026-12-09T22:32:47Z"
+    }
+  }
+}

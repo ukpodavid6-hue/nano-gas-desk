@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-09T22:32:47Z",
+  "last_bar_ts": 1796853598,
+  "symbol": "NQ=F",
+  "interval": "5m",
+  "market": "NQ",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "setup": {
+    "last_close": 26928.0,
+    "last_candle_utc": "2026-12-09T21:59:58Z",
+    "long": "indication at 26796.750 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
+    "idea": null
+  },
+  "last_candle_utc": "2026-12-09T21:59:58Z",
+  "updated_utc": "2026-12-09T22:32:47Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}
