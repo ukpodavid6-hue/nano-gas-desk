@@ -1,0 +1,29 @@
+{
+  "started_utc": "2026-12-09T20:33:27Z",
+  "last_bar_ts": 1796847900,
+  "symbol": "NG=F",
+  "interval": "5m",
+  "ledgers": {
+    "filtered": {
+      "trades": [],
+      "skipped": {}
+    },
+    "all": {
+      "trades": [],
+      "skipped": {}
+    }
+  },
+  "last_candle_utc": "2026-12-09T20:25:00Z",
+  "stats": {
+    "filtered": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    },
+    "all": {
+      "closed": 0,
+      "open": 0,
+      "skipped": {}
+    }
+  }
+}
