@@ -356,7 +356,7 @@ def _funds(m, cot, score):
         extra = " (net %+.0f contracts)" % cr["net"]
     crowd = "crowded long" if cr["index"] >= CROWD_HIGH else "crowded short" if cr["index"] <= CROWD_LOW \
         else "not extreme"
-    text = "%s %s, index %.0f/100%s as of %s" % (who, crowd, cr["index"], extra, cr["date"])
+    text = "%s %s vs their last 3 years, index %.0f/100%s as of %s" % (who, crowd, cr["index"], extra, cr["date"])
     s, warn = 0, None
     if crowd == "crowded short" and score > 0:
         s, text = 1, text + ": bullish clues + crowded shorts = squeeze fuel"
