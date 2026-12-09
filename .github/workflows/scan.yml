@@ -20,7 +20,7 @@ jobs:
       - name: Scan the markets
         env:
           NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
-        run: python3 scripts/worker.py scan
+        run: python3 -u scripts/worker.py scan
       - name: Save results to the repo
         run: |
           git config user.name "gas-desk-worker"

@@ -37,10 +37,12 @@ def _job(state, key, fn, now, log):
         state.setdefault("last_ok", {})[key] = iso(now)
         state.setdefault("errors", {}).pop(key, None)
         log.append("%-16s ok (%.1fs)" % (key, time.time() - t0))
+        print(log[-1], flush=True)
         return True
     except Exception as e:  # a worker must never die on one bad source
         state.setdefault("errors", {})[key] = {"at": iso(now), "error": str(e)[:300]}
         log.append("%-16s FAILED: %s" % (key, str(e)[:200]))
+        print(log[-1], flush=True)
         if os.environ.get("GAS_DESK_DEBUG"):
             traceback.print_exc()
         return False
@@ -65,6 +67,9 @@ def desk(force=False, now=None, pages_dir=None):
     state = read_json(desk_path(STATE), {}) or {}
     log = []
     changed = False
+    if os.path.exists(desk_path("normals.json")) and not (state.get("last_ok") or {}).get("normals"):
+        built = (read_json(desk_path("normals.json")) or {}).get("built_utc")
+        state.setdefault("last_ok", {})["normals"] = built or iso(now)   # already built: don't redo it
     if not os.path.exists(desk_path("normals.json")) or _due(state, "normals", 24 * 90, now):
         _job(state, "normals", lambda: weather.build_normals(10), now, log)
     plan = [("weather", 1.0, lambda: weather.run(quiet=True, now=now)),
@@ -87,7 +92,6 @@ def desk(force=False, now=None, pages_dir=None):
     write_json(desk_path(STATE), state)
     _job(state, "warroom", lambda: _pages(warroom, pages_dir, now), now, log)
     write_json(desk_path(STATE), state)
-    print("\n".join(log))
     return state
 
 
@@ -114,7 +118,6 @@ def scan(now=None):
     log = []
     _job(state, "scan", lambda: scanner.run(now=now, quiet=False), now, log)
     write_json(desk_path(STATE), state)
-    print("\n".join(log))
     return state
 
 

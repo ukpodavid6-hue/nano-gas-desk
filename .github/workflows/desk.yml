@@ -25,7 +25,7 @@ jobs:
         env:
           NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
-        run: python3 scripts/worker.py desk
+        run: python3 -u scripts/worker.py desk
       - name: Save results to the repo
         run: |
           git config user.name "gas-desk-worker"

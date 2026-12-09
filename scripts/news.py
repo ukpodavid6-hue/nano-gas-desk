@@ -74,7 +74,7 @@ def run(offline_dir=None, now=None, quiet=False):
                                            if f.endswith(".xml")]
     for source, url in feeds:
         try:
-            text = read_text(url) if offline_dir else http_get(url, headers={"Accept": "application/rss+xml"})
+            text = read_text(url) if offline_dir else http_get(url, headers={"Accept": "application/rss+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8"})
             items.extend(parse_feed(text, "EIA" if "eia" in source.lower() else
                                     "Google News" if offline_dir or source == "Google News" else source))
         except (DeskError, ET.ParseError, ValueError, OSError) as e:
