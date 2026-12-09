@@ -154,17 +154,22 @@ class Desk(unittest.TestCase):
             self.assertEqual(sc["tested"], 7)
             # every market brain loaded every clue and made a call
             br = self.load_from(desk, "brains.json")["markets"]
-            self.assertEqual(sorted(br), ["CL", "EURUSD", "GC", "NQ", "ZC", "ZS", "ZW"])
+            import markets
+            self.assertEqual(sorted(br), sorted(c for c in markets.MARKETS if c != "NG"))
+            self.assertEqual(len(br), 49)
             for code, r in br.items():
                 bad = [d["name"] + ": " + d["text"] for d in r["drivers"] if d.get("error")]
                 self.assertEqual(bad, [], code)
                 self.assertIn(r["bias"], ("long", "short", "none"))
                 self.assertTrue(os.path.exists(os.path.join(desk, "bias_history_%s.json" % code)), code)
                 self.assertTrue(os.path.exists(os.path.join(desk, "paper_bot_%s.json" % code)), code)
-            self.assertTrue(any("Crop" in d["name"] or "crop" in d["text"].lower() for d in br["ZC"]["drivers"]))
+            self.assertTrue(any(d["name"] == "Weather" for d in br["ZC"]["drivers"]))
+            self.assertGreater(br["USDJPY"]["usd_per_point"], 0)
+            self.assertAlmostEqual(br["EURUSD"]["usd_per_point"], 1000.0)
+            self.assertIn("Rate gap", [d["name"] for d in br["USDCAD"]["drivers"]])
             import warroom
             ms = warroom.collect(now=now)["markets"]
-            self.assertEqual(len(ms), 8)
+            self.assertEqual(len(ms), 50)
             self.assertEqual(ms[0]["code"], "NG")
             self.assertTrue(all(m["setup"] for m in ms), [m["code"] for m in ms if not m["setup"]])
         finally:

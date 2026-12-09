@@ -115,6 +115,7 @@ def _markets():
             row = {k: b.get(k) for k in ("bias", "score", "drivers", "warnings", "updated_utc")}
         st = pb.get("stats") or {}
         row.update(code=code, name=m["name"], symbol=m["symbol"], decimals=m.get("decimals", 2),
+                   sector=m.get("sector"), clues=len(m.get("drivers") or []) or 4,
                    micro=m["micro"]["name"], setup=pb.get("setup"),
                    paper={k: {x: (st.get(k) or {}).get(x) for x in ("closed", "avg_r", "total_r", "win_rate", "open")}
                           for k in ("filtered", "all")}, robot_since=pb.get("started_utc"))

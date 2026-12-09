@@ -50,10 +50,11 @@ def _minutes_to_weekly(now_utc, weekday, hh, mm):
 
 
 def near_event(market, t_utc):
-    if market == "NG":
-        return abs(minutes_to_eia(t_utc)) <= EIA_BLACKOUT
-    if market == "CL":
-        return abs(_minutes_to_weekly(t_utc, 2, 10, 30)) <= EIA_BLACKOUT
+    ev = M.MARKETS[market].get("events", [])
+    if "eia_gas" in ev and abs(minutes_to_eia(t_utc)) <= EIA_BLACKOUT:
+        return True
+    if "eia_pet" in ev and abs(_minutes_to_weekly(t_utc, 2, 10, 30)) <= EIA_BLACKOUT:
+        return True
     return False
 
 
@@ -151,7 +152,7 @@ def setup_view(market, bars, signals, bear, bull, hist, now):
         view["idea"] = {"side": s["side"], "entry": s["price"], "stop": s["stop"], "target": s["target"],
                         "signal_utc": iso(from_ts(bars[s["bar"]][0])), "desk_call": call,
                         "agrees": call == s["side"], "near_event": near_event(market, from_ts(bars[s["bar"]][0])),
-                        "risk_per_micro_usd": round(risk * m["micro"]["usd_per_point"], 2),
+                        "risk_per_micro_usd": round(risk * M.usd_per_point(market), 2),
                         "micro": m["micro"]["name"]}
     return view
 
@@ -160,7 +161,7 @@ def run(offline=None, now=None, quiet=False, params=None, market="NG"):
     now = now or utcnow()
     p = params or icc.Params()
     sfile = M.state_file(market, "paper_bot")
-    usd_pp = M.MARKETS[market]["micro"]["usd_per_point"]
+    usd_pp = M.usd_per_point(market)
     state = read_json(desk_path(sfile)) or _empty(now, market)
     hist = read_json(desk_path(M.state_file(market, "bias_history")), []) or []
     bars, _ = icc.fetch_bars(state.get("symbol") or M.MARKETS[market]["symbol"], "5m", "5d", offline, now)

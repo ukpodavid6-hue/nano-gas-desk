@@ -58,7 +58,7 @@ def _storage_html():
 END = dt.date(2026, 12, 8)
 BASE_PX = {"GC=F": 2650.0, "CL=F": 70.0, "EURUSD=X": 1.05, "NQ=F": 21000.0, "ZC=F": 440.0, "ZS=F": 1000.0,
            "ZW=F": 550.0, "DX-Y.NYB": 106.0, "^VIX": 15.0, "NG=F": 4.2}
-FRED_BASE = {"DGS2": 4.1, "DGS10": 4.3, "DFII10": 2.0}
+FRED_BASE = {"DGS2": 4.1, "DGS10": 4.3, "DFII10": 2.0, "T10YIE": 2.3}
 
 
 def _seed(text):
@@ -116,6 +116,12 @@ def _ecb():
     return "\n".join(lines) + "\n"
 
 
+def _boc():
+    r, pts = _walk("boc2y", 1.0, 270, 0.01)
+    return json.dumps({"observations": [{"d": d.isoformat(), "BD.CDN.2YR.DQ.YLD": {"v": "%.2f" % (2.8 * v)}}
+                                        for d, v in pts]})
+
+
 def _crude_html():
     rng, lvl, fri, levels = random.Random(11), 440000.0, dt.date(2019, 1, 4), {}
     while fri <= dt.date(2026, 12, 4):
@@ -132,11 +138,17 @@ def _crude_html():
             for x, v in items) + "</tr>" for (y, m), items in sorted(rows.items())) + "</table>"
 
 
-CFTC_EXTRA = {"disagg": [("067651", "CRUDE OIL, LIGHT SWEET-WTI - ICE FUTURES EUROPE"), ("088691", "GOLD - COMMODITY EXCHANGE INC."),
-                         ("002602", "CORN - CHICAGO BOARD OF TRADE"), ("005602", "SOYBEANS - CHICAGO BOARD OF TRADE"),
-                         ("001602", "WHEAT-SRW - CHICAGO BOARD OF TRADE")],
-              "tff": [("099741", "EURO FX - CHICAGO MERCANTILE EXCHANGE"),
-                      ("209742", "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE")]}
+def _cftc_extra():
+    """Every contract the brains ask for, with a made-up CFTC history."""
+    import markets as M
+    out = {"disagg": {}, "tff": {}}
+    for code, m in M.MARKETS.items():
+        if "cot" in m:
+            out[m["cot"][0]][m["cot"][1]] = m["cot"][2] + " - SOME EXCHANGE"
+    for ccy, (c, hint) in M.FX_COT.items():
+        out["tff"][c] = hint + " - CHICAGO MERCANTILE EXCHANGE"
+    out["disagg"].pop("023651", None)                   # natural gas comes from the gas desk's fixture
+    return out
 
 
 def _cftc_zip(report):
@@ -154,7 +166,7 @@ def _cftc_zip(report):
                 w.writerow([row["market_and_exchange_names"], row["report_date_as_yyyy_mm_dd"][:10],
                             row["cftc_contract_market_code"], row["open_interest_all"],
                             row["m_money_positions_long_all"], row["m_money_positions_short_all"]])
-    for code, name in CFTC_EXTRA[report]:
+    for code, name in sorted(_cftc_extra()[report].items()):
         r, net = random.Random(_seed(code)), 0
         for i in range(160):
             net = max(-90000, min(90000, net + r.randint(-8000, 8000)))
@@ -205,6 +217,8 @@ def answer(url, binary=False, **kw):
         return _crop(q)
     if u.netloc == "fred.stlouisfed.org":
         return _fred(q["id"])
+    if u.netloc == "www.bankofcanada.ca":
+        return _boc()
     if u.netloc == "data-api.ecb.europa.eu":
         return _ecb()
     if "eia.gov" in u.netloc and "/dnav/pet/" in u.path:

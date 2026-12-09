@@ -1,6 +1,6 @@
 # The gas desk worker: every 30 minutes it refreshes whatever is due (weather, storage,
-# fund positioning, storage forecast, news), writes the daily call, scans NG for ICC
-# setups, runs the paper robot and rebuilds the war room page (docs/index.html).
+# fund positioning, storage forecast, news, the market brains), writes the daily calls,
+# runs a paper robot for every market and rebuilds the war room page (docs/index.html).
 # Results are committed back to this repo, so the desk remembers between runs.
 #
 # Free minutes: public repos are free without limit. A PRIVATE repo gets 2,000 free
@@ -19,14 +19,15 @@ concurrency:
 jobs:
   desk:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
       - name: Run the desk
         env:
           NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
-        run: python3 -u scripts/worker.py desk
+        # A run you start by hand refreshes every desk; scheduled runs only what's due.
+        run: python3 -u scripts/worker.py desk ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
       - name: Save results to the repo
         run: |
           git config user.name "gas-desk-worker"

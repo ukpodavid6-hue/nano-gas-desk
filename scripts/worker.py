@@ -137,12 +137,13 @@ def main(argv=None):
     ap.add_argument("--pages", default=os.path.join(os.path.dirname(HERE), "docs"),
                     help="where to put the public war room page (default: docs/ next to scripts/)")
     ap.add_argument("--now", help="pretend the time is this UTC ISO time (testing)")
+    ap.add_argument("--force", action="store_true", help="desk: refresh every desk now, not only what's due")
     a = ap.parse_args(argv)
     now = parse_iso(a.now) or utcnow()
     if a.cmd == "scan":
         scan(now)
     else:
-        desk(force=(a.cmd == "all"), now=now, pages_dir=a.pages)
+        desk(force=(a.cmd == "all" or a.force), now=now, pages_dir=a.pages)
         if a.cmd == "all":
             scan(now)
             desk(now=now, pages_dir=a.pages)

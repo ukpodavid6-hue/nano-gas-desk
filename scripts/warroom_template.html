@@ -126,6 +126,10 @@
   .idea { border: 1px solid var(--ring); border-radius: 8px; padding: 8px; font-size: 12px; font-variant-numeric: tabular-nums; }
   .idea.go { border-color: rgba(10,172,35,.6); background: rgba(10,172,35,.08); }
   .idea b { letter-spacing: .08em; font-size: 10px; }
+  .msum { font-size: 13px; color: var(--ink-2); margin: -4px 0 8px; } .msum .big { color: var(--ink); font-weight: 700; font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .chip { font: inherit; font-size: 12px; text-transform: none; letter-spacing: 0; color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--ring); border-radius: 999px; padding: 4px 11px; cursor: pointer; }
+  .chip:hover { color: var(--ink); } .chip.on { color: var(--ink); border-color: var(--ink-2); background: #2a2a2a; }
   .mfoot { font-size: 11px; color: var(--ink-2); border-top: 1px solid var(--grid); padding-top: 6px; margin-top: auto; }
   .errs { margin-top: 10px; font-size: 11px; color: var(--warning); display: flex; flex-direction: column; gap: 3px; }
   .stack div { height: 100%; }
@@ -658,25 +662,58 @@
     s.appendChild(hit); box.appendChild(s);
   }
 
+  var mFilter = null;
   function marketsPanel() {
-    var p = $("markets-panel"), ms = D.markets || [];
+    var p = $("markets-panel"), all = D.markets || [];
+    p.textContent = "";
     header(p, "Markets board · every brain's call, setup and trade idea", "ideas are for paper trading");
-    if (!ms.length) return empty(p, "No market brains yet:", "python3 scripts/brains.py run");
+    if (!all.length) return empty(p, "No market brains yet:", "python3 scripts/brains.py run");
+    var isIdea = function (m) { var i = m.setup && m.setup.idea; return !!(i && i.agrees && !i.near_event); };
+    var sectors = [];
+    all.forEach(function (m) { if (m.sector && sectors.indexOf(m.sector) < 0) sectors.push(m.sector); });
+    var calls = all.filter(function (m) { return m.bias === "long" || m.bias === "short"; });
+    var ideas = all.filter(isIdea);
+    if (mFilter === null) { try { mFilter = localStorage.getItem("desk.mfilter"); } catch (e) {} }
+    if (mFilter === null || (mFilter !== "calls" && mFilter !== "all" && sectors.indexOf(mFilter) < 0)) mFilter = calls.length ? "calls" : "all";
+    var sum = el("div", "msum");
+    add(sum, el("span", "big", String(calls.length)), el("span", null, " with a call · "),
+        el("span", "big", String(ideas.length)), el("span", null, " trade idea" + (ideas.length === 1 ? "" : "s") + " now · "),
+        el("span", null, (all.length - calls.length) + " standing down · " + all.length + " markets"));
+    p.appendChild(sum);
+    var chips = el("div", "chips");
+    [["calls", "With a call (" + calls.length + ")"], ["all", "All"]].concat(sectors.map(function (x) { return [x, x]; }))
+      .forEach(function (c) {
+        var b = el("button", "chip" + (mFilter === c[0] ? " on" : ""), c[1]);
+        b.type = "button";
+        b.onclick = function () { mFilter = c[0]; try { localStorage.setItem("desk.mfilter", mFilter); } catch (e) {} marketsPanel(); };
+        chips.appendChild(b);
+      });
+    p.appendChild(chips);
+    var ms = all.filter(function (m) {
+      return mFilter === "all" ? true : mFilter === "calls" ? (m.bias === "long" || m.bias === "short") : m.sector === mFilter;
+    });
+    ms.sort(function (a, b) {
+      var ka = (isIdea(a) ? 0 : 10) + (a.bias === "long" || a.bias === "short" ? 0 : 5) - Math.abs(num(a.score) || 0);
+      var kb = (isIdea(b) ? 0 : 10) + (b.bias === "long" || b.bias === "short" ? 0 : 5) - Math.abs(num(b.score) || 0);
+      return ka - kb;
+    });
+    if (!ms.length) { p.appendChild(el("div", "empty", mFilter === "calls" ? "No market has a call right now: every brain says stand down. That's normal on quiet days." : "Nothing here.")); }
     var grid = el("div", "mgrid");
     var words = { long: "▲ LONG ONLY", short: "▼ SHORT ONLY", none: "■ STAND DOWN" };
     ms.forEach(function (m) {
       var side = m.bias || "none", c = el("div", "mcard " + side), h = el("div", "mhead");
       add(h, el("span", "n", m.name), el("span", "call-chip " + side, words[side] || "NO CALL"));
       c.appendChild(h);
-      var sub = el("div", "muted small", m.symbol + (m.score !== null && m.score !== undefined ? " · score " + sgn(m.score, 0) : "") + (m.updated_utc ? " · " + ago(m.updated_utc) : ""));
+      var sub = el("div", "muted small", m.symbol + (m.sector ? " · " + m.sector : "") + (m.score !== null && m.score !== undefined ? " · score " + sgn(m.score, 0) : "") + (m.updated_utc ? " · " + ago(m.updated_utc) : ""));
       c.appendChild(sub);
-      (m.drivers || []).slice(0, 5).forEach(function (d) {
+      (m.drivers || []).slice(0, 6).forEach(function (d) {
         var row = el("div", "drv"), sc = d.score;
         add(row, el("span", "s " + (sc > 0 ? "p" : sc < 0 ? "m" : ""), sc > 0 ? "+" : sc < 0 ? "−" : "·"), el("span", null, d.name), el("span", "t", d.text));
         c.appendChild(row);
       });
+      if (m.clues && m.clues <= 2) c.appendChild(el("div", "small muted", "Only " + m.clues + " clues for this market, so it will rarely make a call."));
       (m.warnings || []).slice(0, 2).forEach(function (w) { c.appendChild(el("div", "small warn", w)); });
-      var st = m.setup, dec = Math.min(m.decimals || 2, 5);
+      var st = m.setup, dec = Math.min(m.decimals === undefined ? 2 : m.decimals, 5);
       if (st) {
         if (side === "none") c.appendChild(el("div", "small muted", "No call, so no trade idea. The clues have to line up first."));
         else c.appendChild(el("div", "small", (side === "long" ? "Long setup: " : "Short setup: ") + (side === "short" ? st.short : st.long)));
@@ -689,9 +726,8 @@
         }
       } else c.appendChild(el("div", "small muted", "Setups appear after the robot's next run."));
       var pf = m.paper || {}, f = pf.filtered || {}, a = pf.all || {};
-      var foot = el("div", "mfoot", "Paper: brain-filtered " + (f.closed ? f.closed + " trades, " + sgn(f.avg_r, 2) + "R avg" : "0 trades") +
-        " · every signal " + (a.closed ? a.closed + " trades, " + sgn(a.avg_r, 2) + "R avg" : "0 trades"));
-      c.appendChild(foot);
+      c.appendChild(el("div", "mfoot", "Paper: brain-filtered " + (f.closed ? f.closed + " trades, " + sgn(f.avg_r, 2) + "R avg" : "0 trades") +
+        " · every signal " + (a.closed ? a.closed + " trades, " + sgn(a.avg_r, 2) + "R avg" : "0 trades")));
       grid.appendChild(c);
     });
     p.appendChild(grid);
