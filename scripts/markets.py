@@ -106,7 +106,7 @@ def ecb_2y(days=400):
 
 
 # ─── EIA weekly crude oil stocks (excluding the strategic reserve) ───────────────
-EIA_CRUDE = "https://www.eia.gov/dnav/pet/hist/wcestus1w.htm"
+EIA_CRUDE = "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=wcestus1&f=w"
 
 
 def crude_stocks():

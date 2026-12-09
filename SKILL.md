@@ -167,7 +167,7 @@ or allow those sites in their network settings. Don't make up numbers to fill th
 - Positioning: CFTC Commitments of Traders, disaggregated futures-only yearly files (cftc.gov), NYMEX natural gas code 023651.
 - Prices: Yahoo Finance chart data for NG=F and the other markets (unofficial; it can lag or change, so check against the broker).
 - Market brains: FRED (St. Louis Fed, public CSV: DFII10, DGS2, DGS10), ECB Data Portal (euro area 2-year AAA yield),
-  EIA weekly crude stocks (wcestus1w), CFTC disaggregated and traders-in-financial-futures yearly files, Open-Meteo for crop regions.
+  EIA weekly crude stocks (series WCESTUS1), CFTC disaggregated and traders-in-financial-futures yearly files, Open-Meteo for crop regions.
 - The replay method (rebuilding the rest of the session from the market's own same-time-of-day candles)
   is adapted from Jake Schincariol's day-trader-skill (MIT): github.com/Jakeschincariol/day-trader-skill.
 - `assets/ICC_Concept_Strategy.pine` is the matching TradingView strategy. Set its long/short toggles
