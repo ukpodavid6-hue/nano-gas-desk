@@ -130,6 +130,7 @@ def run(offline=None, now=None, quiet=False, params=None):
         # first run: start the clock now. Only candles from here on count, so the record is truly forward.
         state["last_bar_ts"] = bars[-1][0]
         state["last_candle_utc"] = iso(from_ts(bars[-1][0]))
+        state["updated_utc"] = iso(now)
         state["stats"] = {name: ledger_stats(state["ledgers"][name]) for name in state["ledgers"]}
         write_json(desk_path(STATE), state)
         if not quiet:
