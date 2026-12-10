@@ -31,7 +31,7 @@
 //| bar (green), and tick "Allow Algo Trading" when you attach it.   |
 //+------------------------------------------------------------------+
 #property copyright "Nano gas desk"
-#property version   "2.10"
+#property version   "2.20"
 #property description "ICC trades filtered by your desk's daily calls, with a risk manager. Prop-firm guard built in."
 
 #include <Trade\Trade.mqh>
@@ -45,6 +45,7 @@ input int    MaxTradesPerDay  = 6;      // RISK MANAGER: most new trades per day
 input int    MaxSameCurrency  = 2;      // RISK MANAGER: most open trades betting the same way on one currency
 input double MaxSpreadPct     = 20.0;   // RISK MANAGER: skip if the spread is more than this % of the risk
 input int    MaxHoldHours     = 24;     // Close a trade still open after this many hours (0 = never)
+input long   OnlyAccount      = 14159809; // Only trade this account number (0 = any account)
 input double PropStartBalance = 6000.0; // PROP FIRM: the account's starting balance (0 = no prop-firm guard)
 input double PropMaxLossPct   = 10.0;   // PROP FIRM: max loss, % of starting balance (FundedNext Stellar 2-Step: 10)
 input double PropDailyLossPct = 5.0;    // PROP FIRM: daily loss, % of starting balance (FundedNext Stellar 2-Step: 5)
@@ -779,6 +780,18 @@ int OpenTrades(const string sym, int side, double &openRisk, bool &hasSym, int &
    return cnt;
   }
 
+// True only when MT5 is connected and logged in, with real numbers for the account
+bool AccountReady()
+  {
+   return TerminalInfoInteger(TERMINAL_CONNECTED) && AccountInfoInteger(ACCOUNT_LOGIN) > 0 &&
+          AccountInfoDouble(ACCOUNT_BALANCE) > 0 && AccountInfoDouble(ACCOUNT_EQUITY) > 0;
+  }
+
+bool IsTheAccount()
+  {
+   return OnlyAccount == 0 || AccountInfoInteger(ACCOUNT_LOGIN) == OnlyAccount;
+  }
+
 //+------------------------------------------------------------------+
 //| Prop-firm guard (FundedNext-style limits)                        |
 //+------------------------------------------------------------------+
@@ -867,6 +880,8 @@ bool HasOpenWithoutStop()
 // and stop until the next server day
 void PropEmergency()
   {
+   if(!AccountReady() || !IsTheAccount())
+      return;                 // disconnected (equity reads 0) or a different account: nothing to judge
    double limitEq = PropFloor();
    if(limitEq <= 0)
       return;
@@ -949,8 +964,10 @@ string RiskBlock(const string sym, int side, double newRisk, double spreadPct)
       return IntegerToString(same) + " open trades already bet the same way on one of its currencies";
    if(spreadPct > MaxSpreadPct)
       return "spread is " + IntegerToString((int)MathRound(spreadPct)) + "% of the risk (limit " + IntegerToString((int)MaxSpreadPct) + "%)";
+   if(!AccountReady())
+      return "MT5 isn't connected to your account right now";
    double limitEq = PropFloor();
-   if(limitEq > 0)
+   if(limitEq > 0 && IsTheAccount())
      {
       if(gHaltDay == ServerDayOfYear())
          return "the prop-firm guard stopped trading for today";
@@ -973,6 +990,10 @@ string TradingOff(const string sym)
   {
    if(!AutoTrade)
       return "AutoTrade is off (alerts only)";
+   if(!AccountReady())
+      return "MT5 isn't connected to your account right now";
+   if(!IsTheAccount())
+      return "this is account " + IntegerToString(AccountInfoInteger(ACCOUNT_LOGIN)) + ", not " + IntegerToString(OnlyAccount);
    if(AccountInfoInteger(ACCOUNT_TRADE_MODE) != ACCOUNT_TRADE_MODE_DEMO && !AllowRealAccount)
       return "this is a real-money account and AllowRealAccount is off";
    if(!TerminalInfoInteger(TERMINAL_TRADE_ALLOWED))
@@ -1244,8 +1265,11 @@ int OnInit()
                   (calls > 0 ? list : "none (all stand down)") + ". Risk " + Money(RiskMoney) + "/trade, max loss " +
                   Money(MaxDailyLoss) + "/day, max " + IntegerToString(MaxOpenTrades) + " open.";
    double pf = PropFloor();
-   if(pf > 0)
-      hello += " Prop guard: lowest equity allowed " + Money(pf) + ", it stops " + Money(PropBuffer) + " above that. Room now " +
+   if(pf > 0 && !AccountReady())
+      hello += " Not connected to your account yet: the prop guard starts once it is.";
+   else
+      if(pf > 0 && IsTheAccount())
+         hello += " Prop guard: lowest equity allowed " + Money(pf) + ", it stops " + Money(PropBuffer) + " above that. Room now " +
                Money(AccountInfoDouble(ACCOUNT_EQUITY) - pf - PropBuffer) + ".";
    Print(hello);
    if(TestAlertOnStart)
