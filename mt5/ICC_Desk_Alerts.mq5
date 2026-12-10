@@ -1,18 +1,22 @@
 //+------------------------------------------------------------------+
 //| ICC_Desk_Alerts.mq5                                              |
-//| Nano gas desk: ICC trade alerts on your own MT5 prices.          |
+//| Nano gas desk: ICC trades on your own MT5 prices.                |
 //|                                                                  |
-//| ALERTS ONLY. This add-on never opens, changes or closes a trade. |
-//|                                                                  |
-//| Every few minutes it:                                            |
+//| Every few seconds it:                                            |
 //|  1. reads each market's daily call (LONG ONLY / SHORT ONLY /     |
-//|     STAND DOWN) from your desk on GitHub,                        |
+//|     STAND DOWN) from your desk on GitHub (every 30 minutes),     |
 //|  2. checks the 5-minute charts of the markets you watch with the |
 //|     same ICC rules as the desk's paper robots,                   |
-//|  3. when a setup fires in the direction of the call, sends a     |
-//|     notification to the MT5 app on your phone: buy/sell, entry,  |
-//|     stop loss, take profit, the lot size for your risk, and the  |
-//|     time in Lagos and on the MT5 clock.                          |
+//|  3. when a setup fires in the direction of the call:             |
+//|     - ORDER EXECUTOR: places the trade with its stop loss, take  |
+//|       profit and the lot size for your risk (demo accounts only  |
+//|       unless you switch AllowRealAccount on),                    |
+//|     - RISK MANAGER: first checks your limits (daily loss, open   |
+//|       trades, trades per day, same-currency bets, spread) and    |
+//|       refuses anything over them,                                |
+//|     - and tells your phone what it did and why.                  |
+//|  4. tells you when a trade hits its TP or SL, and closes any     |
+//|     trade still open after MaxHoldHours (like the paper robots). |
 //|                                                                  |
 //| One-time setup in MT5 (Tools > Options > Expert Advisors):       |
 //|  - tick "Allow WebRequest for listed URL" and add                |
@@ -20,15 +24,28 @@
 //| For phone alerts (Tools > Options > Notifications):              |
 //|  - tick "Enable Push Notifications" and enter your MetaQuotes ID |
 //|    (MT5 app on the phone > Settings > Messages).                 |
+//| To let it trade: press the "Algo Trading" button in MT5's top    |
+//| bar (green), and tick "Allow Algo Trading" when you attach it.   |
 //+------------------------------------------------------------------+
 #property copyright "Nano gas desk"
-#property version   "1.00"
-#property description "ICC trade alerts filtered by your desk's daily calls. Alerts only: never places trades."
+#property version   "2.00"
+#property description "ICC trades filtered by your desk's daily calls, with a risk manager. Demo accounts only unless you allow real."
 
+#include <Trade\Trade.mqh>
+
+input bool   AutoTrade        = true;   // ORDER EXECUTOR: place the trades (off = alerts only)
+input bool   AllowRealAccount = false;  // Also trade a REAL-money account (off = demo accounts only)
 input double RiskMoney        = 10.0;   // Money to risk per trade (account currency)
+input double MaxDailyLoss     = 30.0;   // RISK MANAGER: stop for the day once losses could reach this
+input int    MaxOpenTrades    = 3;      // RISK MANAGER: most trades open at once
+input int    MaxTradesPerDay  = 6;      // RISK MANAGER: most new trades per day (Lagos day)
+input int    MaxSameCurrency  = 2;      // RISK MANAGER: most open trades betting the same way on one currency
+input double MaxSpreadPct     = 20.0;   // RISK MANAGER: skip if the spread is more than this % of the risk
+input int    MaxHoldHours     = 24;     // Close a trade still open after this many hours (0 = never)
+input long   MagicNumber      = 26121001; // Tag on this add-on's trades (leave as is)
 input string Watch            = "EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,USDCHF,NZDUSD,EURGBP,EURJPY,GBPJPY,AUDJPY,EURCHF,EURAUD,GBPCHF,CADJPY,USDZAR,USDMXN,XAUUSD,XAGUSD,USOIL,UKOIL,XNGUSD,USTEC,US500,US30,BTCUSD"; // Markets to watch (add NAME=CODE to map others)
 input string CallsURL         = "https://raw.githubusercontent.com/ukpodavid6-hue/nano-gas-desk/main/docs/calls.csv"; // Where the desk publishes its calls
-input bool   OnlyWithCall     = true;   // Only alert when the setup matches the desk's call
+input bool   OnlyWithCall     = true;   // Only alert on setups that match the desk's call (trades always need a match)
 input int    LocalUTCOffset   = 1;      // Your time zone vs UTC (Lagos = 1)
 input bool   PushToPhone      = true;   // Send to the MT5 app on your phone
 input bool   PopupAlert       = true;   // Also show a pop-up and sound in MT5
@@ -78,6 +95,8 @@ bool     gUrlWarned   = false;
 bool     gPushWarned  = false;
 datetime gStaleWarned = 0;
 string   gQueue[];
+CTrade   gTrade;
+string   gLastTradeWarn = "";
 
 //+------------------------------------------------------------------+
 string Trim(string s)
@@ -580,7 +599,7 @@ double LotsFor(const string sym, int side, double entry, double sl, double &minR
       lotRisk = 0;
       return 0;
      }
-   double lots = MathFloor(RiskMoney / loss1 / step + 1e-9) * step;
+   double lots = NormalizeDouble(MathFloor(RiskMoney / loss1 / step + 1e-9) * step, VolumeDigits(step));
    if(lots > vmax)
       lots = vmax;
    if(lots < vmin)
@@ -634,6 +653,223 @@ void SendQueued()
         }
      }
    ArrayResize(gQueue, 0);
+  }
+
+//+------------------------------------------------------------------+
+//| Risk Manager                                                     |
+//+------------------------------------------------------------------+
+// Start of today (Lagos day) in MT5 server time
+datetime DayStartServer()
+  {
+   datetime lagosNow = TimeGMT() + LocalUTCOffset * 3600;
+   MqlDateTime t;
+   TimeToStruct(lagosNow, t);
+   t.hour = 0;
+   t.min = 0;
+   t.sec = 0;
+   return StructToTime(t) - LocalUTCOffset * 3600 + ServerOffsetSeconds();
+  }
+
+bool IsOurPositionId(long posId)
+  {
+   if(!HistorySelectByPosition(posId))
+      return false;
+   for(int i = 0; i < HistoryDealsTotal(); i++)
+     {
+      ulong d = HistoryDealGetTicket(i);
+      if(d > 0 && HistoryDealGetInteger(d, DEAL_ENTRY) == DEAL_ENTRY_IN && HistoryDealGetInteger(d, DEAL_MAGIC) == MagicNumber)
+         return true;
+     }
+   return false;
+  }
+
+// Today's result from this add-on's trades (closed ones), and how many it opened today
+void TodayStats(double &net, int &opened)
+  {
+   net = 0;
+   opened = 0;
+   datetime day0 = DayStartServer();
+   if(!HistorySelect(day0 - 4 * 86400, TimeCurrent() + 3600))
+      return;
+   long ours[];
+   int n = HistoryDealsTotal();
+   for(int i = 0; i < n; i++)
+     {
+      ulong d = HistoryDealGetTicket(i);
+      if(d == 0 || HistoryDealGetInteger(d, DEAL_MAGIC) != MagicNumber || HistoryDealGetInteger(d, DEAL_ENTRY) != DEAL_ENTRY_IN)
+         continue;
+      int k = ArraySize(ours);
+      ArrayResize(ours, k + 1);
+      ours[k] = HistoryDealGetInteger(d, DEAL_POSITION_ID);
+      if((datetime)HistoryDealGetInteger(d, DEAL_TIME) >= day0)
+         opened++;
+     }
+   for(int i = 0; i < n; i++)
+     {
+      ulong d = HistoryDealGetTicket(i);
+      if(d == 0 || (datetime)HistoryDealGetInteger(d, DEAL_TIME) < day0)
+         continue;
+      long entry = HistoryDealGetInteger(d, DEAL_ENTRY);
+      if(entry != DEAL_ENTRY_OUT && entry != DEAL_ENTRY_OUT_BY)
+         continue;
+      long pid = HistoryDealGetInteger(d, DEAL_POSITION_ID);
+      bool mine = false;
+      for(int j = 0; j < ArraySize(ours); j++)
+         if(ours[j] == pid)
+           {
+            mine = true;
+            break;
+           }
+      if(mine)
+         net += HistoryDealGetDouble(d, DEAL_PROFIT) + HistoryDealGetDouble(d, DEAL_SWAP) + HistoryDealGetDouble(d, DEAL_COMMISSION);
+     }
+  }
+
+// This add-on's open trades: how many, what they'd lose if every stop is hit, whether `sym` is one of them,
+// and how many already bet the same way as a new `side` trade on one of `sym`'s currencies
+int OpenTrades(const string sym, int side, double &openRisk, bool &hasSym, int &sameBet)
+  {
+   openRisk = 0;
+   hasSym = false;
+   sameBet = 0;
+   string nb = SymbolInfoString(sym, SYMBOL_CURRENCY_BASE);
+   string nq = SymbolInfoString(sym, SYMBOL_CURRENCY_PROFIT);
+   int cb = 0, cq = 0, cnt = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(t == 0 || PositionGetInteger(POSITION_MAGIC) != MagicNumber)
+         continue;
+      cnt++;
+      string ps = PositionGetString(POSITION_SYMBOL);
+      if(ps == sym)
+         hasSym = true;
+      int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
+      double sl = PositionGetDouble(POSITION_SL);
+      double vol = PositionGetDouble(POSITION_VOLUME);
+      double cur = PositionGetDouble(POSITION_PRICE_CURRENT);
+      if(sl > 0)
+        {
+         double p = 0;
+         if(OrderCalcProfit(dir > 0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL, ps, vol, cur, sl, p) && p < 0)
+            openRisk += -p;
+        }
+      string pb = SymbolInfoString(ps, SYMBOL_CURRENCY_BASE);
+      string pq = SymbolInfoString(ps, SYMBOL_CURRENCY_PROFIT);
+      if(pb == pq || nb == nq)
+         continue;
+      // a buy is long its base currency and short its quote currency
+      if((pb == nb && dir == side) || (pq == nb && dir == -side))
+         cb++;
+      if((pq == nq && dir == side) || (pb == nq && dir == -side))
+         cq++;
+     }
+   sameBet = MathMax(cb, cq);
+   return cnt;
+  }
+
+// "" if the trade is allowed, otherwise the reason it isn't
+string RiskBlock(const string sym, int side, double newRisk, double spreadPct)
+  {
+   double net;
+   int opened;
+   TodayStats(net, opened);
+   double openRisk;
+   bool hasSym;
+   int same;
+   int open = OpenTrades(sym, side, openRisk, hasSym, same);
+   if(hasSym)
+      return "already in a " + sym + " trade";
+   if(open >= MaxOpenTrades)
+      return IntegerToString(open) + " trades already open (limit " + IntegerToString(MaxOpenTrades) + ")";
+   if(opened >= MaxTradesPerDay)
+      return IntegerToString(opened) + " trades already today (limit " + IntegerToString(MaxTradesPerDay) + ")";
+   if(net <= -MaxDailyLoss)
+      return "daily loss limit reached (" + Money(net) + " today)";
+   if(net - openRisk - newRisk < -MaxDailyLoss)
+      return "if every open trade and this one hit their stops, today would pass the " + Money(MaxDailyLoss) + " loss limit";
+   if(same >= MaxSameCurrency)
+      return IntegerToString(same) + " open trades already bet the same way on one of its currencies";
+   if(spreadPct > MaxSpreadPct)
+      return "spread is " + IntegerToString((int)MathRound(spreadPct)) + "% of the risk (limit " + IntegerToString((int)MaxSpreadPct) + "%)";
+   return "";
+  }
+
+// "" if this add-on may place trades right now, otherwise why not
+string TradingOff(const string sym)
+  {
+   if(!AutoTrade)
+      return "AutoTrade is off (alerts only)";
+   if(AccountInfoInteger(ACCOUNT_TRADE_MODE) != ACCOUNT_TRADE_MODE_DEMO && !AllowRealAccount)
+      return "this is a real-money account and AllowRealAccount is off";
+   if(!TerminalInfoInteger(TERMINAL_TRADE_ALLOWED))
+      return "the Algo Trading button in MT5 is off";
+   if(!MQLInfoInteger(MQL_TRADE_ALLOWED))
+      return "'Allow Algo Trading' is unticked in this add-on's settings";
+   long mode;
+   if(SymbolInfoInteger(sym, SYMBOL_TRADE_MODE, mode) && mode != SYMBOL_TRADE_MODE_FULL)
+      return "your broker doesn't allow new trades on " + sym + " right now";
+   return "";
+  }
+
+//+------------------------------------------------------------------+
+//| Order Executor                                                   |
+//+------------------------------------------------------------------+
+bool Done(uint rc)
+  {
+   return rc == TRADE_RETCODE_DONE || rc == TRADE_RETCODE_DONE_PARTIAL || rc == TRADE_RETCODE_PLACED;
+  }
+
+// Places a market order with SL and TP. Returns "" on success (fill price in `filled`), else the broker's reason.
+string PlaceTrade(const string sym, int side, double lots, double sl, double tp, double &filled)
+  {
+   filled = 0;
+   gTrade.SetExpertMagicNumber(MagicNumber);
+   gTrade.SetDeviationInPoints(30);
+   gTrade.SetTypeFillingBySymbol(sym);
+   bool ok = side > 0 ? gTrade.Buy(lots, sym, 0.0, sl, tp, "ICC desk") : gTrade.Sell(lots, sym, 0.0, sl, tp, "ICC desk");
+   uint rc = gTrade.ResultRetcode();
+   if(ok && Done(rc))
+     {
+      filled = gTrade.ResultPrice();
+      return "";
+     }
+   if(rc != TRADE_RETCODE_INVALID_STOPS)
+      return gTrade.ResultRetcodeDescription();
+   // Some brokers refuse SL/TP on the opening order: open, then set them, and close at once if that fails
+   ok = side > 0 ? gTrade.Buy(lots, sym, 0.0, 0.0, 0.0, "ICC desk") : gTrade.Sell(lots, sym, 0.0, 0.0, 0.0, "ICC desk");
+   if(!ok || !Done(gTrade.ResultRetcode()))
+      return gTrade.ResultRetcodeDescription();
+   filled = gTrade.ResultPrice();
+   ulong ticket = gTrade.ResultOrder();
+   if(PositionSelectByTicket(ticket) && gTrade.PositionModify(ticket, sl, tp) && Done(gTrade.ResultRetcode()))
+      return "";
+   string why = gTrade.ResultRetcodeDescription();
+   gTrade.PositionClose(ticket);
+   filled = 0;
+   return "could not set the stop loss (" + why + "), so it closed the trade straight away";
+  }
+
+// Close this add-on's trades that have been open too long (the paper robots do the same)
+void CloseOldTrades()
+  {
+   static datetime lastTry = 0;
+   if(MaxHoldHours <= 0 || TimeLocal() - lastTry < 60)
+      return;
+   lastTry = TimeLocal();
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(t == 0 || PositionGetInteger(POSITION_MAGIC) != MagicNumber)
+         continue;
+      datetime opened = (datetime)PositionGetInteger(POSITION_TIME);
+      if(TimeCurrent() - opened < MaxHoldHours * 3600)
+         continue;
+      string ps = PositionGetString(POSITION_SYMBOL);
+      gTrade.SetExpertMagicNumber(MagicNumber);
+      if(!gTrade.PositionClose(t))
+         Print("ICC desk: could not close old ", ps, " trade: ", gTrade.ResultRetcodeDescription());
+     }
   }
 
 void Evaluate(int k)
@@ -694,12 +930,78 @@ void Evaluate(int k)
    string when = TimeToString(lagos, TIME_MINUTES) + " Lagos (MT5 clock " + TimeToString(closeSrv, TIME_MINUTES) + ")";
 
    string label = agrees ? "desk " + CallWords(call) : "desk " + CallWords(call) + ", AGAINST the call";
-   string msg = (s.side > 0 ? "BUY " : "SELL ") + sym + " " + when +
-                " | entry " + DoubleToString(entry, dg) +
-                " SL " + DoubleToString(s.stop, dg) +
-                " TP " + DoubleToString(s.target, dg) +
-                " | " + size + " | " + label + spreadNote;
-   Queue(msg);
+   double sl = NormalizeDouble(s.stop, dg), tp = NormalizeDouble(s.target, dg);
+   string levels = " | SL " + DoubleToString(sl, dg) + " TP " + DoubleToString(tp, dg);
+   string side = s.side > 0 ? "BUY " : "SELL ";
+
+   // Should the add-on place it itself?
+   string why = "";
+   if(report)
+      why = "EIA report window";
+   else
+      if(!agrees)
+         why = "against the desk's call";
+   if(why == "")
+      why = TradingOff(sym);
+   if(why == "" && lots <= 0)
+      why = "even the smallest size would risk " + Money(minRisk);
+   if(why == "")
+     {
+      long stopsLevel = SymbolInfoInteger(sym, SYMBOL_TRADE_STOPS_LEVEL);
+      double pt = SymbolInfoDouble(sym, SYMBOL_POINT);
+      if(stopsLevel > 0 && (MathAbs(entry - sl) < stopsLevel * pt || MathAbs(tp - entry) < stopsLevel * pt))
+         why = "the stop is closer than your broker allows";
+     }
+   if(why == "")
+      why = RiskBlock(sym, s.side, lotRisk, dist > 0 ? 100.0 * spread / dist : 0);
+
+   if(why == "")
+     {
+      double filled;
+      string err = PlaceTrade(sym, s.side, lots, sl, tp, filled);
+      if(err == "")
+        {
+         double net;
+         int opened;
+         TodayStats(net, opened);
+         Queue("OPENED " + side + DoubleToString(lots, VolumeDigits(step)) + " lot " + sym + " at " + DoubleToString(filled, dg) + levels +
+               " | risk " + Money(lotRisk) + " | " + when + " | " + label + " | trade " + IntegerToString(opened) + " today");
+         return;
+        }
+      Queue("COULD NOT OPEN " + side + sym + ": " + err + levels + " | entry ~" + DoubleToString(entry, dg) + " | " + size);
+      return;
+     }
+   // Not traded: tell the user, with the levels, so they can decide themselves
+   string head = (AutoTrade && why != "against the desk's call") ? "NOT TRADED (" + why + "): " : "";
+   Queue(head + side + sym + " " + when + " | entry " + DoubleToString(entry, dg) + levels +
+         " | " + size + " | " + label + spreadNote);
+  }
+
+// Tell the phone when one of this add-on's trades closes
+void OnTradeTransaction(const MqlTradeTransaction &trans, const MqlTradeRequest &request, const MqlTradeResult &result)
+  {
+   if(trans.type != TRADE_TRANSACTION_DEAL_ADD || trans.deal == 0)
+      return;
+   if(!HistoryDealSelect(trans.deal))
+      return;
+   long entry = HistoryDealGetInteger(trans.deal, DEAL_ENTRY);
+   if(entry != DEAL_ENTRY_OUT && entry != DEAL_ENTRY_OUT_BY)
+      return;
+   string sym = HistoryDealGetString(trans.deal, DEAL_SYMBOL);
+   double p = HistoryDealGetDouble(trans.deal, DEAL_PROFIT) + HistoryDealGetDouble(trans.deal, DEAL_SWAP) +
+              HistoryDealGetDouble(trans.deal, DEAL_COMMISSION);
+   long reason = HistoryDealGetInteger(trans.deal, DEAL_REASON);
+   long pid = HistoryDealGetInteger(trans.deal, DEAL_POSITION_ID);
+   if(HistoryDealGetInteger(trans.deal, DEAL_MAGIC) != MagicNumber && !IsOurPositionId(pid))
+      return;
+   string how = reason == DEAL_REASON_TP ? "hit TP" : reason == DEAL_REASON_SL ? "hit SL" :
+                reason == DEAL_REASON_EXPERT ? "closed by the add-on (held too long)" : "closed";
+   double net;
+   int opened;
+   TodayStats(net, opened);
+   Queue("CLOSED " + sym + " " + how + " " + (p >= 0 ? "+" : "") + Money(p) + " | today " + (net >= 0 ? "+" : "") + Money(net) +
+         " from " + IntegerToString(opened) + " trade" + (opened == 1 ? "" : "s"));
+   SendQueued();
   }
 
 //+------------------------------------------------------------------+
@@ -761,14 +1063,19 @@ int OnInit()
          list += (list == "" ? "" : ", ") + gSym[k] + (b == "long" ? " buy" : " sell");
         }
      }
-   string hello = "ICC alerts running on " + IntegerToString(ArraySize(gSym)) + " markets. Desk calls now: " +
-                  (calls > 0 ? list : "none (all stand down)") + ". Risk per trade " + Money(RiskMoney) + ".";
+   string off = TradingOff(ArraySize(gSym) > 0 ? gSym[0] : _Symbol);
+   string mode = off == "" ? "TRADING " + (AccountInfoInteger(ACCOUNT_TRADE_MODE) == ACCOUNT_TRADE_MODE_DEMO ? "(demo)" : "(REAL MONEY)") :
+                 "ALERTS ONLY (" + off + ")";
+   string hello = "ICC desk " + mode + " on " + IntegerToString(ArraySize(gSym)) + " markets. Calls now: " +
+                  (calls > 0 ? list : "none (all stand down)") + ". Risk " + Money(RiskMoney) + "/trade, max loss " +
+                  Money(MaxDailyLoss) + "/day, max " + IntegerToString(MaxOpenTrades) + " open.";
    Print(hello);
    if(TestAlertOnStart)
      {
       Queue(hello);
       SendQueued();
      }
+   gTrade.SetExpertMagicNumber(MagicNumber);
    EventSetTimer(5);
    return(INIT_SUCCEEDED);
   }
@@ -799,6 +1106,7 @@ void OnTimer()
             " hours old, so alerts are paused. Start a desk run on GitHub (Actions > gas desk > Run workflow).");
      }
 
+   CloseOldTrades();
    for(int k = 0; k < ArraySize(gSym); k++)
      {
       datetime t0 = iTime(gSym[k], PERIOD_M5, 0);

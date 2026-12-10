@@ -87,13 +87,16 @@ README.md has the setup steps.
   EUR/GBP, live cattle), so they rarely make a call. Each market has its own paper robot (`paper_bot.py run --market GC`, or
   `paper_bot.py all`), so the filtered-vs-all ledgers show over time whether a brain adds an edge. Forex risk is sized on a
   1,000-unit micro lot at today's rate.
-- **MT5 alerts** (`mt5/ICC_Desk_Alerts.mq5`): an MT5 add-on (Expert Advisor) that never trades. It reads the desk's calls
-  from `docs/calls.csv` (written on every run), checks the 5-minute charts of the watched markets on the broker's own prices
-  with the same ICC rules (a line-for-line copy of `icc.run_icc`), and when a setup fires in the direction of the call it sends
-  a phone notification: buy/sell, entry, SL, TP, the lot size for the chosen risk (MT5's own profit calculator, so yen pairs,
-  gold and indices are sized right), and the time in Lagos and on the MT5 clock. It skips the EIA report windows for gas and oil,
-  and pauses with a warning if the desk's calls are more than 30 hours old. Needs MT5 open, `https://raw.githubusercontent.com`
-  allowed under Tools > Options > Expert Advisors, and push notifications turned on with the phone's MetaQuotes ID.
+- **MT5 add-on** (`mt5/ICC_Desk_Alerts.mq5`): an Expert Advisor with an Order Executor and a Risk Manager. It reads the
+  desk's calls from `docs/calls.csv` (written on every run), checks the 5-minute charts of the watched markets on the broker's
+  own prices with the same ICC rules (a line-for-line copy of `icc.run_icc`), and when a setup fires in the direction of the
+  call it places the trade with SL, TP and the lot size for the chosen risk (MT5's own profit calculator, so yen pairs, gold and
+  indices are sized right). Demo accounts only unless `AllowRealAccount` is on; never against the call or in the EIA report
+  windows. The Risk Manager refuses trades over `MaxDailyLoss` (with every open stop counted), `MaxOpenTrades`,
+  `MaxTradesPerDay`, `MaxSameCurrency` or `MaxSpreadPct`, allows one trade per market, and closes trades older than
+  `MaxHoldHours`. Every trade opened, refused or closed is sent to the phone with times in Lagos and on the MT5 clock. It
+  pauses with a warning if the desk's calls are more than 30 hours old. Needs MT5 open, Algo Trading on,
+  `https://raw.githubusercontent.com` allowed under Tools > Options > Expert Advisors, and push notifications on.
 - **News** (`news.py run`): free headlines (Google News searches, EIA Today in Energy), tagged weather/storage/LNG/supply/policy.
   It's context, not a signal.
 

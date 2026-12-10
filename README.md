@@ -76,14 +76,23 @@ GitHub sometimes doesn't fire scheduled workflows on a new repo. A free outside 
   `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
 - A good call answers `204 No Content`. These runs refresh only what's due, like GitHub's own timer.
 
-## Trade alerts on MT5
+## Trading on MT5 (Order Executor + Risk Manager)
 
-`mt5/ICC_Desk_Alerts.mq5` is an alert-only MT5 add-on. It reads each market's call from `docs/calls.csv`, watches the
-5-minute charts on your broker's prices with the desk's ICC rules, and pings the MT5 app on your phone with entry, SL,
-TP and the lot size for your risk when a setup agrees with the call. It never places trades. Setup:
+`mt5/ICC_Desk_Alerts.mq5` is an MT5 add-on (Expert Advisor). It reads each market's call from `docs/calls.csv`, watches
+the 5-minute charts on your broker's prices with the desk's ICC rules, and when a setup agrees with the call:
+
+- **Order Executor:** places the trade with its SL, TP and the lot size for `RiskMoney`. Demo accounts only, unless you
+  switch `AllowRealAccount` on. Never trades against the desk's call or in the EIA report windows.
+- **Risk Manager:** refuses a trade if it would break a limit: `MaxDailyLoss` (counting what open trades lose if every
+  stop is hit), `MaxOpenTrades`, `MaxTradesPerDay`, `MaxSameCurrency` (open trades betting the same way on one currency),
+  `MaxSpreadPct`, or one trade per market at a time. It closes any trade still open after `MaxHoldHours`.
+- Your phone gets a message for every trade opened, refused (with the reason and the levels) or closed (TP/SL and today's total).
+
+Setup:
 
 1. MT5: File > Open Data Folder > MQL5 > Experts: put `ICC_Desk_Alerts.mq5` there. Open it in MetaEditor (F4) and press Compile.
 2. Tools > Options > Expert Advisors: tick "Allow WebRequest for listed URL", add `https://raw.githubusercontent.com`.
 3. Tools > Options > Notifications: tick "Enable Push Notifications", enter the MetaQuotes ID from the MT5 phone app
    (Settings > Messages), press Test.
-4. Drag ICC_Desk_Alerts from the Navigator onto any chart, set RiskMoney, press OK. MT5 must stay open.
+4. Turn on the Algo Trading button in MT5's top bar. Drag ICC_Desk_Alerts from the Navigator onto any chart, tick
+   "Allow Algo Trading", set the inputs, press OK. MT5 must stay open.
