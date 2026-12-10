@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796890800,
+  "last_bar_ts": 1796892000,
   "symbol": "EURJPY=X",
   "interval": "5m",
   "market": "EURJPY",
@@ -39,24 +39,29 @@
           "stop": 175.3681,
           "target": 174.7407,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 175.15899658203125,
           "entry_utc": "2026-12-10T04:40:00Z",
-          "bars": 45
+          "bars": 47,
+          "exit": 174.7407,
+          "exit_utc": "2026-12-10T08:30:00Z",
+          "how": "target",
+          "r": 2.0,
+          "usd_per_micro": 2.6
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 174.81199645996094,
-    "last_candle_utc": "2026-12-10T08:20:00Z",
+    "last_close": 174.8179931640625,
+    "last_candle_utc": "2026-12-10T08:40:00Z",
     "long": "waiting for a bullish indication",
     "short": "indication at 175.016 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T08:20:00Z",
-  "updated_utc": "2026-12-10T08:23:45Z",
+  "last_candle_utc": "2026-12-10T08:40:00Z",
+  "updated_utc": "2026-12-10T08:40:57Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -66,19 +71,23 @@
       }
     },
     "all": {
-      "closed": 1,
-      "open": 1,
+      "closed": 2,
+      "open": 0,
       "skipped": {},
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -1.0,
+      "win_rate": 50.0,
+      "avg_r": 0.5,
+      "total_r": 1.0,
       "max_dd_r": 1.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -1.56,
+      "profit_factor": 2.0,
+      "usd_per_micro": 1.04,
       "curve": [
         [
           "2026-12-10T01:00:00Z",
           -1.0
+        ],
+        [
+          "2026-12-10T08:30:00Z",
+          1.0
         ]
       ]
     }

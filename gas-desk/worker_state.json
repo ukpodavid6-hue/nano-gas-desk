@@ -9,22 +9,17 @@
     "news": "2026-12-10T08:23:45Z",
     "brains": "2026-12-10T08:23:45Z",
     "brief": "2026-12-10T08:23:45Z",
-    "icc": "2026-12-10T08:23:45Z",
-    "paper_bot": "2026-12-10T08:23:45Z",
+    "icc": "2026-12-10T08:40:57Z",
+    "paper_bot": "2026-12-10T08:40:57Z",
     "backtest": "2026-12-09T22:49:52Z",
-    "warroom": "2026-12-10T08:23:45Z"
+    "warroom": "2026-12-10T08:40:57Z"
   },
   "errors": {},
   "robot_errors": {},
-  "last_run_utc": "2026-12-10T08:23:45Z",
+  "last_run_utc": "2026-12-10T08:40:57Z",
   "log": [
-    "weather          ok (0.1s)",
-    "storage          ok (0.3s)",
-    "news             ok (1.2s)",
-    "brains           ok (19.0s)",
-    "brief            ok (0.0s)",
-    "icc              ok (0.2s)",
-    "paper_bot        ok (3.4s)",
+    "icc              ok (0.3s)",
+    "paper_bot        ok (4.5s)",
     "warroom          ok (0.0s)"
   ]
 }

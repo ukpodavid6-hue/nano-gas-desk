@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796890800,
+  "last_bar_ts": 1796892000,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
@@ -24,7 +24,7 @@
           "status": "open",
           "entry": 112.58999633789062,
           "entry_utc": "2026-12-10T01:05:00Z",
-          "bars": 88
+          "bars": 92
         }
       ],
       "skipped": {
@@ -33,14 +33,14 @@
     }
   },
   "setup": {
-    "last_close": 112.40699768066406,
-    "last_candle_utc": "2026-12-10T08:20:00Z",
+    "last_close": 112.47699737548828,
+    "last_candle_utc": "2026-12-10T08:40:00Z",
     "long": "waiting for a bullish indication",
     "short": "indication at 112.513 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T08:20:00Z",
-  "updated_utc": "2026-12-10T08:23:45Z",
+  "last_candle_utc": "2026-12-10T08:40:00Z",
+  "updated_utc": "2026-12-10T08:40:57Z",
   "stats": {
     "filtered": {
       "closed": 0,
