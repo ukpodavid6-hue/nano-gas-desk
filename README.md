@@ -81,11 +81,17 @@ GitHub sometimes doesn't fire scheduled workflows on a new repo. A free outside 
 `mt5/ICC_Desk_Alerts.mq5` is an MT5 add-on (Expert Advisor). It reads each market's call from `docs/calls.csv`, watches
 the 5-minute charts on your broker's prices with the desk's ICC rules, and when a setup agrees with the call:
 
-- **Order Executor:** places the trade with its SL, TP and the lot size for `RiskMoney`. Demo accounts only, unless you
-  switch `AllowRealAccount` on. Never trades against the desk's call or in the EIA report windows.
+- **Order Executor:** places the trade with its SL, TP and the lot size for `RiskMoney`. Real and funded accounts allowed
+  (`AllowRealAccount`). Never trades against the desk's call or in the EIA report windows.
 - **Risk Manager:** refuses a trade if it would break a limit: `MaxDailyLoss` (counting what open trades lose if every
   stop is hit), `MaxOpenTrades`, `MaxTradesPerDay`, `MaxSameCurrency` (open trades betting the same way on one currency),
   `MaxSpreadPct`, or one trade per market at a time. It closes any trade still open after `MaxHoldHours`.
+- **Prop-firm guard** (set for a FundedNext $6,000 Stellar 2-Step: `PropStartBalance` 6000, `PropMaxLossPct` 10,
+  `PropDailyLossPct` 5): before every trade it works out the equity if every open stop (manual trades too) and the new one
+  were hit, and refuses unless that stays `PropBuffer` above the firm's limit (the higher of the static max-loss floor and
+  today's start balance minus the daily limit). If equity still gets within half the buffer, it closes its own trades and
+  stops until the next server day. It also opens nothing from `NewsBlockBefore` minutes before to `NewsBlockAfter` after
+  high-impact news on the pair's currencies (MT5's economic calendar), and closes its trades Friday evening.
 - Your phone gets a message for every trade opened, refused (with the reason and the levels) or closed (TP/SL and today's total).
 
 Setup:

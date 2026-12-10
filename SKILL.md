@@ -91,10 +91,10 @@ README.md has the setup steps.
   desk's calls from `docs/calls.csv` (written on every run), checks the 5-minute charts of the watched markets on the broker's
   own prices with the same ICC rules (a line-for-line copy of `icc.run_icc`), and when a setup fires in the direction of the
   call it places the trade with SL, TP and the lot size for the chosen risk (MT5's own profit calculator, so yen pairs, gold and
-  indices are sized right). Demo accounts only unless `AllowRealAccount` is on; never against the call or in the EIA report
+  indices are sized right). Real accounts allowed via `AllowRealAccount`; never against the call or in the EIA report
   windows. The Risk Manager refuses trades over `MaxDailyLoss` (with every open stop counted), `MaxOpenTrades`,
   `MaxTradesPerDay`, `MaxSameCurrency` or `MaxSpreadPct`, allows one trade per market, and closes trades older than
-  `MaxHoldHours`. Every trade opened, refused or closed is sent to the phone with times in Lagos and on the MT5 clock. It
+  `MaxHoldHours`. A prop-firm guard (`PropStartBalance`, `PropMaxLossPct`, `PropDailyLossPct`, `PropBuffer`) refuses any trade whose worst case (every open stop plus the new one) would come within the buffer of the firm's daily or max loss limit, and closes its trades if equity gets close anyway; it also skips high-impact news (MT5 calendar) and closes before the weekend. Every trade opened, refused or closed is sent to the phone with times in Lagos and on the MT5 clock. It
   pauses with a warning if the desk's calls are more than 30 hours old. Needs MT5 open, Algo Trading on,
   `https://raw.githubusercontent.com` allowed under Tools > Options > Expert Advisors, and push notifications on.
 - **News** (`news.py run`): free headlines (Google News searches, EIA Today in Energy), tagged weather/storage/LNG/supply/policy.

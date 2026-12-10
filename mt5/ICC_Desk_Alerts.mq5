@@ -12,8 +12,11 @@
 //|       profit and the lot size for your risk (demo accounts only  |
 //|       unless you switch AllowRealAccount on),                    |
 //|     - RISK MANAGER: first checks your limits (daily loss, open   |
-//|       trades, trades per day, same-currency bets, spread) and    |
-//|       refuses anything over them,                                |
+//|       trades, trades per day, same-currency bets, spread, high-  |
+//|       impact news, the weekend) and refuses anything over them,  |
+//|     - PROP GUARD: never lets the worst case (every stop hit) go  |
+//|       near the firm's daily or max loss limit, and closes its    |
+//|       trades if equity gets close anyway,                        |
 //|     - and tells your phone what it did and why.                  |
 //|  4. tells you when a trade hits its TP or SL, and closes any     |
 //|     trade still open after MaxHoldHours (like the paper robots). |
@@ -28,13 +31,13 @@
 //| bar (green), and tick "Allow Algo Trading" when you attach it.   |
 //+------------------------------------------------------------------+
 #property copyright "Nano gas desk"
-#property version   "2.00"
-#property description "ICC trades filtered by your desk's daily calls, with a risk manager. Demo accounts only unless you allow real."
+#property version   "2.10"
+#property description "ICC trades filtered by your desk's daily calls, with a risk manager. Prop-firm guard built in."
 
 #include <Trade\Trade.mqh>
 
 input bool   AutoTrade        = true;   // ORDER EXECUTOR: place the trades (off = alerts only)
-input bool   AllowRealAccount = false;  // Also trade a REAL-money account (off = demo accounts only)
+input bool   AllowRealAccount = true;   // Also trade a real / funded account (off = demo accounts only)
 input double RiskMoney        = 10.0;   // Money to risk per trade (account currency)
 input double MaxDailyLoss     = 30.0;   // RISK MANAGER: stop for the day once losses could reach this
 input int    MaxOpenTrades    = 3;      // RISK MANAGER: most trades open at once
@@ -42,6 +45,13 @@ input int    MaxTradesPerDay  = 6;      // RISK MANAGER: most new trades per day
 input int    MaxSameCurrency  = 2;      // RISK MANAGER: most open trades betting the same way on one currency
 input double MaxSpreadPct     = 20.0;   // RISK MANAGER: skip if the spread is more than this % of the risk
 input int    MaxHoldHours     = 24;     // Close a trade still open after this many hours (0 = never)
+input double PropStartBalance = 6000.0; // PROP FIRM: the account's starting balance (0 = no prop-firm guard)
+input double PropMaxLossPct   = 10.0;   // PROP FIRM: max loss, % of starting balance (FundedNext Stellar 2-Step: 10)
+input double PropDailyLossPct = 5.0;    // PROP FIRM: daily loss, % of starting balance (FundedNext Stellar 2-Step: 5)
+input double PropBuffer       = 30.0;   // PROP FIRM: always stay at least this far above either limit
+input int    NewsBlockBefore  = 10;     // No new trades this many minutes before high-impact news on the pair's currencies
+input int    NewsBlockAfter   = 5;      // ...or this many minutes after it
+input bool   CloseBeforeWeekend = true; // Close this add-on's trades Friday evening (20:30 UTC) and open none after 19:00 UTC
 input long   MagicNumber      = 26121001; // Tag on this add-on's trades (leave as is)
 input string Watch            = "EURUSD,GBPUSD,USDJPY,AUDUSD,USDCAD,USDCHF,NZDUSD,EURGBP,EURJPY,GBPJPY,AUDJPY,EURCHF,EURAUD,GBPCHF,CADJPY,USDZAR,USDMXN,XAUUSD,XAGUSD,USOIL,UKOIL,XNGUSD,USTEC,US500,US30,BTCUSD"; // Markets to watch (add NAME=CODE to map others)
 input string CallsURL         = "https://raw.githubusercontent.com/ukpodavid6-hue/nano-gas-desk/main/docs/calls.csv"; // Where the desk publishes its calls
@@ -96,6 +106,7 @@ bool     gPushWarned  = false;
 datetime gStaleWarned = 0;
 string   gQueue[];
 CTrade   gTrade;
+int      gHaltDay = -1;     // day-of-year the prop guard stopped trading (until the next server day)
 string   gLastTradeWarn = "";
 
 //+------------------------------------------------------------------+
@@ -768,6 +779,152 @@ int OpenTrades(const string sym, int side, double &openRisk, bool &hasSym, int &
    return cnt;
   }
 
+//+------------------------------------------------------------------+
+//| Prop-firm guard (FundedNext-style limits)                        |
+//+------------------------------------------------------------------+
+datetime ServerDayStart()
+  {
+   MqlDateTime t;
+   TimeToStruct(TimeTradeServer(), t);
+   t.hour = 0;
+   t.min = 0;
+   t.sec = 0;
+   return StructToTime(t);
+  }
+
+int ServerDayOfYear()
+  {
+   MqlDateTime t;
+   TimeToStruct(TimeTradeServer(), t);
+   return t.day_of_year;
+  }
+
+// Closed results of ALL trades on the account today (server day), manual ones too
+double TodayClosedAll()
+  {
+   double sum = 0;
+   if(!HistorySelect(ServerDayStart(), TimeTradeServer() + 3600))
+      return 0;
+   for(int i = 0; i < HistoryDealsTotal(); i++)
+     {
+      ulong d = HistoryDealGetTicket(i);
+      if(d == 0)
+         continue;
+      long type = HistoryDealGetInteger(d, DEAL_TYPE);
+      if(type != DEAL_TYPE_BUY && type != DEAL_TYPE_SELL)
+         continue;
+      sum += HistoryDealGetDouble(d, DEAL_PROFIT) + HistoryDealGetDouble(d, DEAL_SWAP) + HistoryDealGetDouble(d, DEAL_COMMISSION);
+     }
+   return sum;
+  }
+
+// The lowest equity the firm allows right now (0 = no guard)
+double PropFloor()
+  {
+   if(PropStartBalance <= 0)
+      return 0;
+   double staticFloor = PropStartBalance * (1.0 - PropMaxLossPct / 100.0);
+   double dailyFloor = 0;
+   if(PropDailyLossPct > 0)
+      dailyFloor = (AccountInfoDouble(ACCOUNT_BALANCE) - TodayClosedAll()) - PropStartBalance * PropDailyLossPct / 100.0;
+   return MathMax(staticFloor, dailyFloor);
+  }
+
+// What ALL open trades (manual ones too) would lose from here if every stop were hit
+double AllOpenRisk()
+  {
+   double risk = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(t == 0)
+         continue;
+      double sl = PositionGetDouble(POSITION_SL);
+      if(sl <= 0)
+         continue;
+      string ps = PositionGetString(POSITION_SYMBOL);
+      int dir = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1;
+      double p = 0;
+      if(OrderCalcProfit(dir > 0 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL, ps, PositionGetDouble(POSITION_VOLUME),
+                         PositionGetDouble(POSITION_PRICE_CURRENT), sl, p) && p < 0)
+         risk += -p;
+     }
+   return risk;
+  }
+
+bool HasOpenWithoutStop()
+  {
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(t > 0 && PositionGetDouble(POSITION_SL) <= 0)
+         return true;
+     }
+   return false;
+  }
+
+// Emergency brake: if equity gets within half the buffer of the firm's limit, close this add-on's trades
+// and stop until the next server day
+void PropEmergency()
+  {
+   double limitEq = PropFloor();
+   if(limitEq <= 0)
+      return;
+   double eq = AccountInfoDouble(ACCOUNT_EQUITY);
+   if(eq > limitEq + PropBuffer / 2.0)
+      return;
+   if(gHaltDay == ServerDayOfYear())
+      return;
+   gHaltDay = ServerDayOfYear();
+   gTrade.SetExpertMagicNumber(MagicNumber);
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong t = PositionGetTicket(i);
+      if(t > 0 && PositionGetInteger(POSITION_MAGIC) == MagicNumber)
+         gTrade.PositionClose(t);
+     }
+   Queue("PROP GUARD: equity " + Money(eq) + " is close to the firm's limit " + Money(limitEq) +
+         ". Closed this add-on's trades and stopped for today. Check any manual trades yourself.");
+  }
+
+// High-impact news on either currency of the market, from MT5's own economic calendar
+bool NewsSoon(const string sym, string &what)
+  {
+   if(NewsBlockBefore <= 0 && NewsBlockAfter <= 0)
+      return false;
+   datetime now = TimeTradeServer();
+   string cur[2];
+   cur[0] = SymbolInfoString(sym, SYMBOL_CURRENCY_BASE);
+   cur[1] = SymbolInfoString(sym, SYMBOL_CURRENCY_PROFIT);
+   for(int c = 0; c < 2; c++)
+     {
+      if(cur[c] == "" || (c == 1 && cur[1] == cur[0]))
+         continue;
+      MqlCalendarValue v[];
+      if(!CalendarValueHistory(v, now - NewsBlockAfter * 60, now + NewsBlockBefore * 60, NULL, cur[c]) || ArraySize(v) == 0)
+         continue;
+      for(int i = 0; i < ArraySize(v); i++)
+        {
+         MqlCalendarEvent e;
+         if(!CalendarEventById(v[i].event_id, e) || e.importance != CALENDAR_IMPORTANCE_HIGH)
+            continue;
+         what = cur[c] + " news (" + e.name + ") at " + TimeToString(v[i].time, TIME_MINUTES) + " MT5 clock";
+         return true;
+        }
+     }
+   return false;
+  }
+
+// Friday evening (UTC) or the weekend
+bool WeekendSoon(int hour, int minute)
+  {
+   MqlDateTime t;
+   TimeToStruct(TimeGMT(), t);
+   if(t.day_of_week == 6 || t.day_of_week == 0)
+      return true;
+   return t.day_of_week == 5 && (t.hour > hour || (t.hour == hour && t.min >= minute));
+  }
+
 // "" if the trade is allowed, otherwise the reason it isn't
 string RiskBlock(const string sym, int side, double newRisk, double spreadPct)
   {
@@ -792,6 +949,22 @@ string RiskBlock(const string sym, int side, double newRisk, double spreadPct)
       return IntegerToString(same) + " open trades already bet the same way on one of its currencies";
    if(spreadPct > MaxSpreadPct)
       return "spread is " + IntegerToString((int)MathRound(spreadPct)) + "% of the risk (limit " + IntegerToString((int)MaxSpreadPct) + "%)";
+   double limitEq = PropFloor();
+   if(limitEq > 0)
+     {
+      if(gHaltDay == ServerDayOfYear())
+         return "the prop-firm guard stopped trading for today";
+      if(HasOpenWithoutStop())
+         return "a trade on the account has no stop loss, so the worst case can't be worked out";
+      double worst = AccountInfoDouble(ACCOUNT_EQUITY) - AllOpenRisk() - newRisk;
+      if(worst < limitEq + PropBuffer)
+         return "if every stop were hit, equity could fall to " + Money(worst) + ", too close to the firm's limit of " + Money(limitEq);
+     }
+   string news;
+   if(NewsSoon(sym, news))
+      return news;
+   if(CloseBeforeWeekend && WeekendSoon(19, 0))
+      return "too close to the weekend";
    return "";
   }
 
@@ -854,7 +1027,7 @@ string PlaceTrade(const string sym, int side, double lots, double sl, double tp,
 void CloseOldTrades()
   {
    static datetime lastTry = 0;
-   if(MaxHoldHours <= 0 || TimeLocal() - lastTry < 60)
+   if((MaxHoldHours <= 0 && !CloseBeforeWeekend) || TimeLocal() - lastTry < 60)
       return;
    lastTry = TimeLocal();
    for(int i = PositionsTotal() - 1; i >= 0; i--)
@@ -863,7 +1036,8 @@ void CloseOldTrades()
       if(t == 0 || PositionGetInteger(POSITION_MAGIC) != MagicNumber)
          continue;
       datetime opened = (datetime)PositionGetInteger(POSITION_TIME);
-      if(TimeCurrent() - opened < MaxHoldHours * 3600)
+      bool weekend = CloseBeforeWeekend && WeekendSoon(20, 30);
+      if(!weekend && (MaxHoldHours <= 0 || TimeCurrent() - opened < MaxHoldHours * 3600))
          continue;
       string ps = PositionGetString(POSITION_SYMBOL);
       gTrade.SetExpertMagicNumber(MagicNumber);
@@ -1069,6 +1243,10 @@ int OnInit()
    string hello = "ICC desk " + mode + " on " + IntegerToString(ArraySize(gSym)) + " markets. Calls now: " +
                   (calls > 0 ? list : "none (all stand down)") + ". Risk " + Money(RiskMoney) + "/trade, max loss " +
                   Money(MaxDailyLoss) + "/day, max " + IntegerToString(MaxOpenTrades) + " open.";
+   double pf = PropFloor();
+   if(pf > 0)
+      hello += " Prop guard: lowest equity allowed " + Money(pf) + ", it stops " + Money(PropBuffer) + " above that. Room now " +
+               Money(AccountInfoDouble(ACCOUNT_EQUITY) - pf - PropBuffer) + ".";
    Print(hello);
    if(TestAlertOnStart)
      {
@@ -1107,6 +1285,7 @@ void OnTimer()
      }
 
    CloseOldTrades();
+   PropEmergency();
    for(int k = 0; k < ArraySize(gSym); k++)
      {
       datetime t0 = iTime(gSym[k], PERIOD_M5, 0);
