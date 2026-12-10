@@ -172,6 +172,11 @@ class Desk(unittest.TestCase):
             self.assertEqual(len(ms), 50)
             self.assertEqual(ms[0]["code"], "NG")
             self.assertTrue(all(m["setup"] for m in ms), [m["code"] for m in ms if not m["setup"]])
+            csv_text = warroom.calls_csv(ms)
+            rows = [ln.split(",") for ln in csv_text.splitlines() if ln and not ln.startswith("#")]
+            self.assertEqual(rows[0], ["code", "bias", "score", "updated_utc"])
+            self.assertEqual(len(rows), 51)
+            self.assertTrue(all(r[1] in ("long", "short", "none") and r[3].endswith("Z") for r in rows[1:]))
         finally:
             if old is None:
                 os.environ.pop("NANO_GAS_DESK", None)

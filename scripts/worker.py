@@ -119,6 +119,8 @@ def _pages(warroom, pages_dir, now):
         shutil.copyfile(path, os.path.join(pages_dir, "index.html"))
         with open(os.path.join(pages_dir, ".nojekyll"), "w") as f:
             f.write("")
+        with open(os.path.join(pages_dir, "calls.csv"), "w") as f:
+            f.write(warroom.calls_csv(data.get("markets") or []))
 
 
 def scan(now=None):

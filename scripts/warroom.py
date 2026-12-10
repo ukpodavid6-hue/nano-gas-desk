@@ -96,6 +96,17 @@ def _paper_bot():
     return out
 
 
+def calls_csv(markets):
+    """The daily calls in a tiny format other tools can read (the MT5 alert add-on uses it)."""
+    lines = ["# Nano gas desk: each market's daily call. long = only buy setups, short = only sell setups, none = stand down.",
+             "code,bias,score,updated_utc"]
+    for r in markets:
+        if r.get("bias") in ("long", "short", "none"):
+            lines.append("%s,%s,%s,%s" % (r["code"], r["bias"], r.get("score") if r.get("score") is not None else 0,
+                                          r.get("updated_utc") or ""))
+    return "\n".join(lines) + "\n"
+
+
 def _markets():
     import markets as M
     brains = (read_json(desk_path("brains.json")) or {}).get("markets", {})

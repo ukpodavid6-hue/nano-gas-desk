@@ -75,3 +75,15 @@ GitHub sometimes doesn't fire scheduled workflows on a new repo. A free outside 
 - Headers: `Authorization: Bearer <fine-grained token with Actions: read and write on this repo only>`,
   `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
 - A good call answers `204 No Content`. These runs refresh only what's due, like GitHub's own timer.
+
+## Trade alerts on MT5
+
+`mt5/ICC_Desk_Alerts.mq5` is an alert-only MT5 add-on. It reads each market's call from `docs/calls.csv`, watches the
+5-minute charts on your broker's prices with the desk's ICC rules, and pings the MT5 app on your phone with entry, SL,
+TP and the lot size for your risk when a setup agrees with the call. It never places trades. Setup:
+
+1. MT5: File > Open Data Folder > MQL5 > Experts: put `ICC_Desk_Alerts.mq5` there. Open it in MetaEditor (F4) and press Compile.
+2. Tools > Options > Expert Advisors: tick "Allow WebRequest for listed URL", add `https://raw.githubusercontent.com`.
+3. Tools > Options > Notifications: tick "Enable Push Notifications", enter the MetaQuotes ID from the MT5 phone app
+   (Settings > Messages), press Test.
+4. Drag ICC_Desk_Alerts from the Navigator onto any chart, set RiskMoney, press OK. MT5 must stay open.
