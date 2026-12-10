@@ -10,7 +10,12 @@ name: gas desk
 on:
   schedule:
     - cron: "17,47 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      refresh_all:
+        description: "Refresh every desk now, not only what's due"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -26,8 +31,8 @@ jobs:
         env:
           NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
-        # A run you start by hand refreshes every desk; scheduled runs only what's due.
-        run: python3 -u scripts/worker.py desk ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        # Timed runs (GitHub's or the outside timer's) refresh only what's due; tick "refresh_all" to redo everything.
+        run: python3 -u scripts/worker.py desk ${{ inputs.refresh_all && '--force' || '' }}
       - name: Save results to the repo
         run: |
           git config user.name "gas-desk-worker"

@@ -8,8 +8,8 @@ laptop closed:
   paper robot for every market, and the war room page;
 - **every 2 hours** (inside the same run): the market brains give a call for every
   other futures market (31) and forex pair (18) in the scan. The war room's **Markets
-  board** shows a paper trade idea when a call and a fresh ICC setup agree. A run you
-  start by hand (Actions → gas desk → Run workflow) refreshes everything at once;
+  board** shows a paper trade idea when a call and a fresh ICC setup agree. To refresh
+  everything at once: Actions → gas desk → Run workflow, tick "refresh_all";
 - **every night at 04:23 Lagos time** (`.github/workflows/scan.yml`): ICC across ~550
   markets, each checked on data it never saw and against a coin-flip luck baseline.
 
@@ -64,3 +64,14 @@ web page (`docs/index.html`) you can open on your phone.
   **Actions** tab.
 
 Paper trading only. Nothing here places an order. Not financial advice.
+
+## If GitHub's own timer doesn't start the runs
+
+GitHub sometimes doesn't fire scheduled workflows on a new repo. A free outside timer can press
+"Run workflow" instead (cron-job.org, every 30 minutes):
+
+- URL: `https://api.github.com/repos/<you>/nano-gas-desk/actions/workflows/desk.yml/dispatches`
+- Method: POST, body `{"ref":"main"}`
+- Headers: `Authorization: Bearer <fine-grained token with Actions: read and write on this repo only>`,
+  `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+- A good call answers `204 No Content`. These runs refresh only what's due, like GitHub's own timer.
