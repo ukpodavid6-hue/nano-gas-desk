@@ -1,15 +1,14 @@
 {
-  "generated_utc": "2026-12-09T22:49:52Z",
-  "bias": "long",
-  "score": 2,
+  "generated_utc": "2026-12-10T08:23:45Z",
+  "bias": "none",
+  "score": -1,
   "why": [
-    "Weather: forecast needs MORE gas than the last run (+8.3 degree days): bullish shift",
-    "Weather: next 2 weeks below normal demand (-35.1): heavy",
-    "Storage: storage close to the 5-year average (+2.6%)",
-    "Positioning: funds crowded SHORT while the data turns bullish = squeeze fuel"
+    "Weather: little change vs the last run (+4.1)",
+    "Weather: next 2 weeks below normal demand (-27.5): heavy",
+    "Storage: storage close to the 5-year average (+2.6%)"
   ],
   "warnings": [
-    "Natural gas futures are closed right now (weekend or the daily 5-6 pm New York break)"
+    "Funds are already crowded short: take profits quicker, size smaller"
   ],
   "next_eia_utc": "2026-12-10T15:30:00Z"
 }

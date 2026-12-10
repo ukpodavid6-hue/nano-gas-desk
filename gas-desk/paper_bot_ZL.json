@@ -1,37 +1,65 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796843997,
+  "last_bar_ts": 1796890442,
   "symbol": "ZL=F",
   "interval": "5m",
   "market": "ZL",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-10T07:10:00Z",
+          "signal_price": 57.88,
+          "stop": 58.1394,
+          "target": 57.3612,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 57.869998931884766,
+          "entry_utc": "2026-12-10T07:15:00Z",
+          "bars": 13
+        }
+      ],
       "skipped": {}
     },
     "all": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-10T07:10:00Z",
+          "signal_price": 57.88,
+          "stop": 58.1394,
+          "target": 57.3612,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 57.869998931884766,
+          "entry_utc": "2026-12-10T07:15:00Z",
+          "bars": 13
+        }
+      ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 57.790000915527344,
-    "last_candle_utc": "2026-12-09T19:19:57Z",
+    "last_close": 57.88999938964844,
+    "last_candle_utc": "2026-12-10T08:14:02Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 58.300 - waiting for the pullback",
+    "short": "pullback reached (extreme 58.030) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T19:19:57Z",
-  "updated_utc": "2026-12-09T22:49:52Z",
+  "last_candle_utc": "2026-12-10T08:14:02Z",
+  "updated_utc": "2026-12-10T08:23:45Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {}
     },
     "all": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {}
     }
   }

@@ -1,38 +1,73 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1796843997,
+  "last_bar_ts": 1796890352,
   "symbol": "ZW=F",
   "interval": "5m",
   "market": "ZW",
   "ledgers": {
     "filtered": {
       "trades": [],
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 1
+      }
     },
     "all": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-10T04:45:00Z",
+          "signal_price": 572.25,
+          "stop": 570.9148,
+          "target": 574.9203,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 572.0,
+          "entry_utc": "2026-12-10T04:50:00Z",
+          "bars": 22,
+          "exit": 570.9148,
+          "exit_utc": "2026-12-10T06:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -10.85
+        }
+      ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 566.5,
-    "last_candle_utc": "2026-12-09T19:19:57Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 567.000) - waiting for a small swing to form",
+    "last_close": 573.5,
+    "last_candle_utc": "2026-12-10T08:12:32Z",
+    "long": "indication at 572.250 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T19:19:57Z",
-  "updated_utc": "2026-12-09T22:49:52Z",
+  "last_candle_utc": "2026-12-10T08:12:32Z",
+  "updated_utc": "2026-12-10T08:23:45Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 1
+      }
     },
     "all": {
-      "closed": 0,
+      "closed": 1,
       "open": 0,
-      "skipped": {}
+      "skipped": {},
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -10.85,
+      "curve": [
+        [
+          "2026-12-10T06:35:00Z",
+          -1.0
+        ]
+      ]
     }
   }
 }

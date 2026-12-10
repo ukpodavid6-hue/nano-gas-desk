@@ -1,38 +1,73 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796856300,
+  "last_bar_ts": 1796890800,
   "symbol": "EURGBP=X",
   "interval": "5m",
   "market": "EURGBP",
   "ledgers": {
     "filtered": {
       "trades": [],
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 1
+      }
     },
     "all": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-10T01:40:00Z",
+          "signal_price": 0.8348,
+          "stop": 0.8341,
+          "target": 0.8362,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 0.8348299860954285,
+          "entry_utc": "2026-12-10T01:45:00Z",
+          "bars": 75,
+          "exit": 0.8341,
+          "exit_utc": "2026-12-10T07:55:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.95
+        }
+      ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 0.8345400094985962,
-    "last_candle_utc": "2026-12-09T22:45:00Z",
-    "long": "pullback reached (extreme 0.834) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
+    "last_close": 0.8337299823760986,
+    "last_candle_utc": "2026-12-10T08:20:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 0.835 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T22:45:00Z",
-  "updated_utc": "2026-12-09T22:49:52Z",
+  "last_candle_utc": "2026-12-10T08:20:00Z",
+  "updated_utc": "2026-12-10T08:23:45Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 1
+      }
     },
     "all": {
-      "closed": 0,
+      "closed": 1,
       "open": 0,
-      "skipped": {}
+      "skipped": {},
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -0.95,
+      "curve": [
+        [
+          "2026-12-10T07:55:00Z",
+          -1.0
+        ]
+      ]
     }
   }
 }

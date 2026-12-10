@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796856300,
+  "last_bar_ts": 1796890800,
   "symbol": "EURCHF=X",
   "interval": "5m",
   "market": "EURCHF",
@@ -15,14 +15,14 @@
     }
   },
   "setup": {
-    "last_close": 0.929099977016449,
-    "last_candle_utc": "2026-12-09T22:45:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "last_close": 0.9273599982261658,
+    "last_candle_utc": "2026-12-10T08:20:00Z",
+    "long": "pullback reached (extreme 0.927) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 0.928) - continuation if a candle closes below 0.926",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T22:45:00Z",
-  "updated_utc": "2026-12-09T22:49:52Z",
+  "last_candle_utc": "2026-12-10T08:20:00Z",
+  "updated_utc": "2026-12-10T08:23:45Z",
   "stats": {
     "filtered": {
       "closed": 0,

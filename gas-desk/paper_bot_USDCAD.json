@@ -1,38 +1,74 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796856300,
+  "last_bar_ts": 1796890800,
   "symbol": "USDCAD=X",
   "interval": "5m",
   "market": "USDCAD",
   "ledgers": {
     "filtered": {
-      "trades": [],
-      "skipped": {}
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-10T01:35:00Z",
+          "signal_price": 1.4301,
+          "stop": 1.4279,
+          "target": 1.4345,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 1.4301199913024902,
+          "entry_utc": "2026-12-10T01:40:00Z",
+          "bars": 81
+        }
+      ],
+      "skipped": {
+        "already in a trade": 2
+      }
     },
     "all": {
-      "trades": [],
-      "skipped": {}
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-10T01:35:00Z",
+          "signal_price": 1.4301,
+          "stop": 1.4279,
+          "target": 1.4345,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 1.4301199913024902,
+          "entry_utc": "2026-12-10T01:40:00Z",
+          "bars": 81
+        }
+      ],
+      "skipped": {
+        "already in a trade": 2
+      }
     }
   },
   "setup": {
-    "last_close": 1.4285999536514282,
-    "last_candle_utc": "2026-12-09T22:45:00Z",
-    "long": "pullback reached (extreme 1.428) - continuation if a candle closes above 1.430",
-    "short": "pullback reached (extreme 1.430) - continuation if a candle closes below 1.428",
+    "last_close": 1.4336600303649902,
+    "last_candle_utc": "2026-12-10T08:20:00Z",
+    "long": "indication at 1.431 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T22:45:00Z",
-  "updated_utc": "2026-12-09T22:49:52Z",
+  "last_candle_utc": "2026-12-10T08:20:00Z",
+  "updated_utc": "2026-12-10T08:23:45Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
-      "skipped": {}
+      "open": 1,
+      "skipped": {
+        "already in a trade": 2
+      }
     },
     "all": {
       "closed": 0,
-      "open": 0,
-      "skipped": {}
+      "open": 1,
+      "skipped": {
+        "already in a trade": 2
+      }
     }
   }
 }

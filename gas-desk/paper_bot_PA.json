@@ -1,38 +1,60 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796853599,
+  "last_bar_ts": 1796890418,
   "symbol": "PA=F",
   "interval": "5m",
   "market": "PA",
   "ledgers": {
     "filtered": {
       "trades": [],
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 2
+      }
     },
     "all": {
-      "trades": [],
-      "skipped": {}
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-10T02:30:00Z",
+          "signal_price": 926.0,
+          "stop": 915.9555,
+          "target": 946.089,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 924.5,
+          "entry_utc": "2026-12-10T02:35:00Z",
+          "bars": 65
+        }
+      ],
+      "skipped": {
+        "already in a trade": 1
+      }
     }
   },
   "setup": {
-    "last_close": 944.5,
-    "last_candle_utc": "2026-12-09T21:59:59Z",
-    "long": "indication at 935.000 - waiting for the pullback",
+    "last_close": 929.5,
+    "last_candle_utc": "2026-12-10T08:13:38Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T21:59:59Z",
-  "updated_utc": "2026-12-09T22:49:52Z",
+  "last_candle_utc": "2026-12-10T08:13:38Z",
+  "updated_utc": "2026-12-10T08:23:45Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 2
+      }
     },
     "all": {
       "closed": 0,
-      "open": 0,
-      "skipped": {}
+      "open": 1,
+      "skipped": {
+        "already in a trade": 1
+      }
     }
   }
 }
