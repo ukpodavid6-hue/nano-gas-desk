@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796982424,
+  "last_bar_ts": 1797003796,
   "symbol": "ZN=F",
   "interval": "5m",
   "market": "ZN",
@@ -57,10 +57,15 @@
           "stop": 106.3671,
           "target": 106.9065,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 106.546875,
           "entry_utc": "2026-12-10T21:40:00Z",
-          "bars": 136
+          "bars": 199,
+          "exit": 106.9065,
+          "exit_utc": "2026-12-11T15:00:00Z",
+          "how": "target",
+          "r": 2.0,
+          "usd_per_micro": 359.62
         }
       ],
       "skipped": {
@@ -69,14 +74,14 @@
     }
   },
   "setup": {
-    "last_close": 106.765625,
-    "last_candle_utc": "2026-12-11T09:47:04Z",
-    "long": "pullback reached (extreme 106.734) - continuation if a candle closes above 106.812",
+    "last_close": 106.890625,
+    "last_candle_utc": "2026-12-11T15:43:16Z",
+    "long": "indication at 106.719 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T09:47:04Z",
-  "updated_utc": "2026-12-11T09:56:43Z",
+  "last_candle_utc": "2026-12-11T15:43:16Z",
+  "updated_utc": "2026-12-11T15:52:49Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -86,17 +91,17 @@
       }
     },
     "all": {
-      "closed": 2,
-      "open": 1,
+      "closed": 3,
+      "open": 0,
       "skipped": {
         "already in a trade": 4
       },
-      "win_rate": 50.0,
-      "avg_r": 0.5,
-      "total_r": 1.0,
+      "win_rate": 66.7,
+      "avg_r": 1.0,
+      "total_r": 3.0,
       "max_dd_r": 1.0,
-      "profit_factor": 2.0,
-      "usd_per_micro": -8.03,
+      "profit_factor": 4.0,
+      "usd_per_micro": 351.59,
       "curve": [
         [
           "2026-12-10T01:40:00Z",
@@ -105,6 +110,10 @@
         [
           "2026-12-10T16:35:00Z",
           0.999
+        ],
+        [
+          "2026-12-11T15:00:00Z",
+          2.999
         ]
       ]
     }

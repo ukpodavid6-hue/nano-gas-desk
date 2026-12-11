@@ -1,12 +1,26 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1796982427,
+  "last_bar_ts": 1797003799,
   "symbol": "GC=F",
   "interval": "5m",
   "market": "GC",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-11T14:45:00Z",
+          "signal_price": 3728.1001,
+          "stop": 3757.7704,
+          "target": 3668.7595,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3728.39990234375,
+          "entry_utc": "2026-12-11T14:50:00Z",
+          "bars": 12
+        }
+      ],
       "skipped": {
         "desk said stand down": 5
       }
@@ -48,6 +62,19 @@
           "how": "target",
           "r": 1.984,
           "usd_per_micro": 367.57
+        },
+        {
+          "id": 3,
+          "side": "short",
+          "signal_utc": "2026-12-11T14:45:00Z",
+          "signal_price": 3728.1001,
+          "stop": 3757.7704,
+          "target": 3668.7595,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3728.39990234375,
+          "entry_utc": "2026-12-11T14:50:00Z",
+          "bars": 12
         }
       ],
       "skipped": {
@@ -56,25 +83,25 @@
     }
   },
   "setup": {
-    "last_close": 3751.39990234375,
-    "last_candle_utc": "2026-12-11T09:47:07Z",
-    "long": "indication at 3679.500 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 3718.699951171875,
+    "last_candle_utc": "2026-12-11T15:43:19Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 3729.500) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T09:47:07Z",
-  "updated_utc": "2026-12-11T09:56:43Z",
+  "last_candle_utc": "2026-12-11T15:43:19Z",
+  "updated_utc": "2026-12-11T15:52:49Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 5
       }
     },
     "all": {
       "closed": 2,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 3
       },

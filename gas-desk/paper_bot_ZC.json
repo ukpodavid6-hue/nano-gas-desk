@@ -1,12 +1,26 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1796982414,
+  "last_bar_ts": 1797003795,
   "symbol": "ZC=F",
   "interval": "5m",
   "market": "ZC",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-11T14:35:00Z",
+          "signal_price": 446.5,
+          "stop": 449.6469,
+          "target": 440.2062,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 446.25,
+          "entry_utc": "2026-12-11T14:40:00Z",
+          "bars": 14
+        }
+      ],
       "skipped": {
         "desk said stand down": 2
       }
@@ -30,6 +44,19 @@
           "how": "target",
           "r": 2.0,
           "usd_per_micro": 41.22
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-11T14:35:00Z",
+          "signal_price": 446.5,
+          "stop": 449.6469,
+          "target": 440.2062,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 446.25,
+          "entry_utc": "2026-12-11T14:40:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -38,25 +65,25 @@
     }
   },
   "setup": {
-    "last_close": 447.5,
-    "last_candle_utc": "2026-12-11T09:46:54Z",
-    "long": "indication at 444.500 - waiting for the pullback",
-    "short": "pullback reached (extreme 448.250) - continuation if a candle closes below 446.750",
+    "last_close": 447.25,
+    "last_candle_utc": "2026-12-11T15:43:15Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 449.500) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T09:46:54Z",
-  "updated_utc": "2026-12-11T09:56:43Z",
+  "last_candle_utc": "2026-12-11T15:43:15Z",
+  "updated_utc": "2026-12-11T15:52:49Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 2
       }
     },
     "all": {
       "closed": 1,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 1
       },
