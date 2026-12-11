@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796949600,
+  "last_bar_ts": 1796982900,
   "symbol": "USDMXN=X",
   "interval": "5m",
   "market": "USDMXN",
@@ -75,24 +75,29 @@
           "stop": 19.9648,
           "target": 20.1432,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 20.024900436401367,
           "entry_utc": "2026-12-11T00:35:00Z",
-          "bars": 2
+          "bars": 97,
+          "exit": 19.9648,
+          "exit_utc": "2026-12-11T08:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -3.04
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 20.009000778198242,
-    "last_candle_utc": "2026-12-11T00:40:00Z",
+    "last_close": 19.919700622558594,
+    "last_candle_utc": "2026-12-11T09:55:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "indication at 20.056 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T00:40:00Z",
-  "updated_utc": "2026-12-11T00:43:59Z",
+  "last_candle_utc": "2026-12-11T09:55:00Z",
+  "updated_utc": "2026-12-11T09:56:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -102,15 +107,15 @@
       }
     },
     "all": {
-      "closed": 3,
-      "open": 1,
+      "closed": 4,
+      "open": 0,
       "skipped": {},
-      "win_rate": 33.3,
-      "avg_r": 0.031,
-      "total_r": 0.09,
-      "max_dd_r": 2.0,
-      "profit_factor": 1.05,
-      "usd_per_micro": -0.44,
+      "win_rate": 25.0,
+      "avg_r": -0.227,
+      "total_r": -0.91,
+      "max_dd_r": 3.0,
+      "profit_factor": 0.7,
+      "usd_per_micro": -3.48,
       "curve": [
         [
           "2026-12-10T01:45:00Z",
@@ -123,6 +128,10 @@
         [
           "2026-12-10T15:20:00Z",
           0.093
+        ],
+        [
+          "2026-12-11T08:35:00Z",
+          -0.907
         ]
       ]
     }

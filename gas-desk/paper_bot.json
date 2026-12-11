@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1796949243,
+  "last_bar_ts": 1796982401,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -26,7 +26,7 @@
         }
       ],
       "skipped": {
-        "against the desk's call": 1,
+        "against the desk's call": 2,
         "desk said stand down": 1
       }
     },
@@ -79,19 +79,21 @@
           "status": "open",
           "entry": 4.001999855041504,
           "entry_utc": "2026-12-10T19:50:00Z",
-          "bars": 46
+          "bars": 158
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 1
+      }
     }
   },
-  "last_candle_utc": "2026-12-11T00:34:03Z",
+  "last_candle_utc": "2026-12-11T09:46:41Z",
   "stats": {
     "filtered": {
       "closed": 1,
       "open": 0,
       "skipped": {
-        "against the desk's call": 1,
+        "against the desk's call": 2,
         "desk said stand down": 1
       },
       "win_rate": 0.0,
@@ -110,7 +112,9 @@
     "all": {
       "closed": 2,
       "open": 1,
-      "skipped": {},
+      "skipped": {
+        "already in a trade": 1
+      },
       "win_rate": 0.0,
       "avg_r": -1.0,
       "total_r": -2.0,
@@ -130,11 +134,11 @@
     }
   },
   "setup": {
-    "last_close": 4.015999794006348,
-    "last_candle_utc": "2026-12-11T00:34:03Z",
-    "long": "indication at 4.002 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 4.035999774932861,
+    "last_candle_utc": "2026-12-11T09:46:41Z",
+    "long": "pullback reached (extreme 4.016) - continuation if a candle closes above 4.042",
+    "short": "pullback reached (extreme 4.066) - continuation if a candle closes below 4.016",
     "idea": null
   },
-  "updated_utc": "2026-12-11T00:43:59Z"
+  "updated_utc": "2026-12-11T09:56:43Z"
 }

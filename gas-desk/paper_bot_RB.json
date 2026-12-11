@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796949180,
+  "last_bar_ts": 1796982415,
   "symbol": "RB=F",
   "interval": "5m",
   "market": "RB",
@@ -75,10 +75,15 @@
           "stop": 2.5059,
           "target": 2.4043,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 2.4721999168395996,
           "entry_utc": "2026-12-10T19:35:00Z",
-          "bars": 48
+          "bars": 133,
+          "exit": 2.4043,
+          "exit_utc": "2026-12-11T07:55:00Z",
+          "how": "target",
+          "r": 2.015,
+          "usd_per_micro": 2851.8
         }
       ],
       "skipped": {
@@ -87,14 +92,14 @@
     }
   },
   "setup": {
-    "last_close": 2.452500104904175,
-    "last_candle_utc": "2026-12-11T00:33:00Z",
+    "last_close": 2.4040000438690186,
+    "last_candle_utc": "2026-12-11T09:46:55Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 2.414) - continuation if a candle closes below 2.399",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T00:33:00Z",
-  "updated_utc": "2026-12-11T00:43:59Z",
+  "last_candle_utc": "2026-12-11T09:46:55Z",
+  "updated_utc": "2026-12-11T09:56:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -104,17 +109,17 @@
       }
     },
     "all": {
-      "closed": 3,
-      "open": 1,
+      "closed": 4,
+      "open": 0,
       "skipped": {
         "already in a trade": 2
       },
-      "win_rate": 33.3,
-      "avg_r": 0.091,
-      "total_r": 0.27,
+      "win_rate": 50.0,
+      "avg_r": 0.572,
+      "total_r": 2.29,
       "max_dd_r": 2.0,
-      "profit_factor": 1.14,
-      "usd_per_micro": -214.2,
+      "profit_factor": 2.14,
+      "usd_per_micro": 2637.6,
       "curve": [
         [
           "2026-12-10T01:10:00Z",
@@ -127,6 +132,10 @@
         [
           "2026-12-10T15:50:00Z",
           0.274
+        ],
+        [
+          "2026-12-11T07:55:00Z",
+          2.289
         ]
       ]
     }

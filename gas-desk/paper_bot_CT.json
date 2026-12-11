@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796930400,
+  "last_bar_ts": 1796981821,
   "symbol": "CT=F",
   "interval": "5m",
   "market": "CT",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 3
+        "desk said stand down": 5
       }
     },
     "all": {
@@ -57,42 +57,78 @@
           "stop": 91.8062,
           "target": 90.2275,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 91.2699966430664,
           "entry_utc": "2026-12-10T19:15:00Z",
-          "bars": 2
+          "bars": 8,
+          "exit": 90.2275,
+          "exit_utc": "2026-12-11T02:25:00Z",
+          "how": "target",
+          "r": 1.944,
+          "usd_per_micro": 521.25
+        },
+        {
+          "id": 4,
+          "side": "short",
+          "signal_utc": "2026-12-11T06:15:00Z",
+          "signal_price": 88.68,
+          "stop": 89.0005,
+          "target": 88.0391,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 88.68000030517578,
+          "entry_utc": "2026-12-11T06:20:00Z",
+          "bars": 11,
+          "exit": 89.0005,
+          "exit_utc": "2026-12-11T07:10:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -160.25
+        },
+        {
+          "id": 5,
+          "side": "long",
+          "signal_utc": "2026-12-11T08:20:00Z",
+          "signal_price": 89.35,
+          "stop": 88.842,
+          "target": 90.3659,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 89.3499984741211,
+          "entry_utc": "2026-12-11T08:25:00Z",
+          "bars": 16
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 91.3499984741211,
-    "last_candle_utc": "2026-12-10T19:20:00Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 89.52999877929688,
+    "last_candle_utc": "2026-12-11T09:37:01Z",
+    "long": "indication at 89.150 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T19:20:00Z",
-  "updated_utc": "2026-12-11T00:43:59Z",
+  "last_candle_utc": "2026-12-11T09:37:01Z",
+  "updated_utc": "2026-12-11T09:56:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 3
+        "desk said stand down": 5
       }
     },
     "all": {
-      "closed": 2,
+      "closed": 4,
       "open": 1,
       "skipped": {},
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -2.0,
+      "win_rate": 25.0,
+      "avg_r": -0.264,
+      "total_r": -1.06,
       "max_dd_r": 2.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -637.05,
+      "profit_factor": 0.65,
+      "usd_per_micro": -276.05,
       "curve": [
         [
           "2026-12-10T08:05:00Z",
@@ -101,6 +137,14 @@
         [
           "2026-12-10T17:10:00Z",
           -2.0
+        ],
+        [
+          "2026-12-11T02:25:00Z",
+          -0.056
+        ],
+        [
+          "2026-12-11T07:10:00Z",
+          -1.056
         ]
       ]
     }

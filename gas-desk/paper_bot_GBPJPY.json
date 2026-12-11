@@ -1,37 +1,55 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796949600,
+  "last_bar_ts": 1796982900,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
   "ledgers": {
     "filtered": {
       "trades": [],
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 1
+      }
     },
     "all": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-11T07:25:00Z",
+          "signal_price": 208.602,
+          "stop": 208.3028,
+          "target": 209.2004,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 208.6009979248047,
+          "entry_utc": "2026-12-11T07:30:00Z",
+          "bars": 30
+        }
+      ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 208.54400634765625,
-    "last_candle_utc": "2026-12-11T00:40:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "indication at 208.650 - waiting for the pullback",
+    "last_close": 208.89700317382812,
+    "last_candle_utc": "2026-12-11T09:55:00Z",
+    "long": "pullback reached (extreme 208.630) - continuation if a candle closes above 208.923",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T00:40:00Z",
-  "updated_utc": "2026-12-11T00:43:59Z",
+  "last_candle_utc": "2026-12-11T09:55:00Z",
+  "updated_utc": "2026-12-11T09:56:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 1
+      }
     },
     "all": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {}
     }
   }

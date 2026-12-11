@@ -2,32 +2,31 @@
   "last_ok": {
     "scan": "2026-12-09T20:40:19Z",
     "normals": "2026-12-09T20:37:49Z",
-    "weather": "2026-12-11T00:43:59Z",
-    "storage": "2026-12-11T00:43:59Z",
+    "weather": "2026-12-11T09:56:43Z",
+    "storage": "2026-12-11T09:56:43Z",
     "positioning": "2026-12-11T00:43:59Z",
     "storage_forecast": "2026-12-11T00:43:59Z",
-    "news": "2026-12-11T00:43:59Z",
-    "brains": "2026-12-11T00:43:59Z",
-    "brief": "2026-12-11T00:43:59Z",
-    "icc": "2026-12-11T00:43:59Z",
-    "paper_bot": "2026-12-11T00:43:59Z",
+    "news": "2026-12-11T09:56:43Z",
+    "brains": "2026-12-11T09:56:43Z",
+    "brief": "2026-12-11T09:56:43Z",
+    "icc": "2026-12-11T09:56:43Z",
+    "paper_bot": "2026-12-11T09:56:43Z",
     "backtest": "2026-12-11T00:43:59Z",
-    "warroom": "2026-12-11T00:43:59Z"
+    "warroom": "2026-12-11T09:56:43Z"
   },
   "errors": {},
-  "robot_errors": {},
-  "last_run_utc": "2026-12-11T00:43:59Z",
+  "robot_errors": {
+    "CC": "only 0 candles for CC=F 5m: too few"
+  },
+  "last_run_utc": "2026-12-11T09:56:43Z",
   "log": [
-    "weather          ok (0.3s)",
-    "storage          ok (0.4s)",
-    "positioning      ok (3.8s)",
-    "storage_forecast ok (0.4s)",
+    "weather          ok (0.4s)",
+    "storage          ok (0.2s)",
     "news             ok (1.4s)",
-    "brains           ok (22.0s)",
+    "brains           ok (21.2s)",
     "brief            ok (0.0s)",
     "icc              ok (0.3s)",
-    "paper_bot        ok (7.3s)",
-    "backtest         ok (0.3s)",
+    "paper_bot        ok (9.3s)",
     "warroom          ok (0.0s)"
   ]
 }

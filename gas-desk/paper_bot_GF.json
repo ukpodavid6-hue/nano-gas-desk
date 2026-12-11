@@ -15,14 +15,14 @@
     }
   },
   "setup": {
-    "last_close": 325.92498779296875,
-    "last_candle_utc": "2026-12-10T19:04:58Z",
-    "long": "indication at 324.675 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 322.4750061035156,
+    "last_candle_utc": "2026-12-10T19:04:57Z",
+    "long": "pullback reached (extreme 322.475) - waiting for a small swing to form",
+    "short": "indication at 322.925 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T19:04:58Z",
-  "updated_utc": "2026-12-11T00:43:59Z",
+  "last_candle_utc": "2026-12-10T19:04:57Z",
+  "updated_utc": "2026-12-11T09:56:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
