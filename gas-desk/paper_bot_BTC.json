@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796891455,
+  "last_bar_ts": 1796949218,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -24,9 +24,24 @@
           "how": "target",
           "r": 2.0,
           "usd_per_micro": 93.13
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-10T13:30:00Z",
+          "signal_price": 48055.0,
+          "stop": 48779.2733,
+          "target": 46606.4535,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 48055.0,
+          "entry_utc": "2026-12-10T13:35:00Z",
+          "bars": 128
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 2
+      }
     },
     "all": {
       "trades": [
@@ -47,25 +62,42 @@
           "how": "target",
           "r": 2.0,
           "usd_per_micro": 93.13
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-10T13:30:00Z",
+          "signal_price": 48055.0,
+          "stop": 48779.2733,
+          "target": 46606.4535,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 48055.0,
+          "entry_utc": "2026-12-10T13:35:00Z",
+          "bars": 128
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 2
+      }
     }
   },
   "setup": {
-    "last_close": 48255.0,
-    "last_candle_utc": "2026-12-10T08:30:55Z",
+    "last_close": 46920.0,
+    "last_candle_utc": "2026-12-11T00:33:38Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 48600.000 - waiting for the pullback",
+    "short": "pullback reached (extreme 47330.000) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T08:30:55Z",
-  "updated_utc": "2026-12-10T08:40:57Z",
+  "last_candle_utc": "2026-12-11T00:33:38Z",
+  "updated_utc": "2026-12-11T00:43:59Z",
   "stats": {
     "filtered": {
       "closed": 1,
-      "open": 0,
-      "skipped": {},
+      "open": 1,
+      "skipped": {
+        "already in a trade": 2
+      },
       "win_rate": 100.0,
       "avg_r": 2.0,
       "total_r": 2.0,
@@ -81,8 +113,10 @@
     },
     "all": {
       "closed": 1,
-      "open": 0,
-      "skipped": {},
+      "open": 1,
+      "skipped": {
+        "already in a trade": 2
+      },
       "win_rate": 100.0,
       "avg_r": 2.0,
       "total_r": 2.0,

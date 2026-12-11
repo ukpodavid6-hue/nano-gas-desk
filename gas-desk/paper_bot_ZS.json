@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1796891424,
+  "last_bar_ts": 1796930399,
   "symbol": "ZS=F",
   "interval": "5m",
   "market": "ZS",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 1
+        "desk said stand down": 5
       }
     },
     "all": {
@@ -30,42 +30,90 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -52.75
+        },
+        {
+          "id": 2,
+          "side": "long",
+          "signal_utc": "2026-12-10T10:55:00Z",
+          "signal_price": 1271.25,
+          "stop": 1268.1366,
+          "target": 1277.4769,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 1271.25,
+          "entry_utc": "2026-12-10T11:00:00Z",
+          "bars": 34,
+          "exit": 1277.4769,
+          "exit_utc": "2026-12-10T14:30:00Z",
+          "how": "target",
+          "r": 2.0,
+          "usd_per_micro": 62.27
+        },
+        {
+          "id": 3,
+          "side": "long",
+          "signal_utc": "2026-12-10T14:30:00Z",
+          "signal_price": 1276.25,
+          "stop": 1269.1274,
+          "target": 1290.4951,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 1276.5,
+          "entry_utc": "2026-12-10T14:35:00Z",
+          "bars": 49,
+          "exit": 1269.1274,
+          "exit_utc": "2026-12-10T18:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -73.73
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 2
+      }
     }
   },
   "setup": {
-    "last_close": 1271.25,
-    "last_candle_utc": "2026-12-10T08:30:24Z",
-    "long": "pullback reached (extreme 1271.250) - continuation if a candle closes above 1274.250",
-    "short": "indication at 1273.000 - waiting for the pullback",
+    "last_close": 1271.75,
+    "last_candle_utc": "2026-12-10T19:19:59Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 1272.750) - continuation if a candle closes below 1268.000",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T08:30:24Z",
-  "updated_utc": "2026-12-10T08:40:57Z",
+  "last_candle_utc": "2026-12-10T19:19:59Z",
+  "updated_utc": "2026-12-11T00:43:59Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 1
+        "desk said stand down": 5
       }
     },
     "all": {
-      "closed": 1,
+      "closed": 3,
       "open": 0,
-      "skipped": {},
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -1.0,
+      "skipped": {
+        "already in a trade": 2
+      },
+      "win_rate": 33.3,
+      "avg_r": 0.0,
+      "total_r": 0.0,
       "max_dd_r": 1.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -52.75,
+      "profit_factor": 1.0,
+      "usd_per_micro": -64.21,
       "curve": [
         [
           "2026-12-10T02:30:00Z",
           -1.0
+        ],
+        [
+          "2026-12-10T14:30:00Z",
+          1.0
+        ],
+        [
+          "2026-12-10T18:35:00Z",
+          0.0
         ]
       ]
     }

@@ -1,30 +1,42 @@
 {
-  "made_utc": "2026-12-09T22:49:52Z",
+  "made_utc": "2026-12-11T00:43:59Z",
   "model": {
-    "a": 184.0829,
-    "b": -1.8029,
-    "c": -1.6505,
-    "rmse": 20.4439,
+    "a": 183.7516,
+    "b": -1.801,
+    "c": -1.6462,
+    "rmse": 20.4631,
     "weeks": 156,
-    "first": "2023-12-08",
-    "last": "2026-11-27"
+    "first": "2023-12-15",
+    "last": "2026-12-04"
   },
   "history": [
     {
       "week_ending": "2026-12-04",
       "forecast": -12.2,
       "error": 20.4,
+      "actual": -23.0,
+      "made_utc": "2026-12-09T22:49:52Z",
+      "miss": -10.8
+    },
+    {
+      "week_ending": "2026-12-11",
+      "forecast": -31.6,
+      "error": 20.5,
       "actual": null,
-      "made_utc": "2026-12-09T22:49:52Z"
+      "made_utc": "2026-12-11T00:43:59Z"
     }
   ],
   "next": {
-    "week_ending": "2026-12-04",
-    "release_utc": "2026-12-10T15:30:00Z",
-    "forecast_bcf": -12.2,
-    "error_bcf": 20.4,
-    "hdd": 107.7,
-    "cdd": 1.3,
-    "forecast_days": 0
+    "week_ending": "2026-12-11",
+    "release_utc": "2026-12-17T15:30:00Z",
+    "forecast_bcf": -31.6,
+    "error_bcf": 20.5,
+    "hdd": 118.0,
+    "cdd": 1.7,
+    "forecast_days": 2
+  },
+  "track_record": {
+    "weeks": 1,
+    "avg_abs_miss": 10.8
   }
 }

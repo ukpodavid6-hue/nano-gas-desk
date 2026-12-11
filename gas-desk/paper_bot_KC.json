@@ -1,38 +1,77 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796840997,
+  "last_bar_ts": 1796927398,
   "symbol": "KC=F",
   "interval": "5m",
   "market": "KC",
   "ledgers": {
     "filtered": {
       "trades": [],
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 3
+      }
     },
     "all": {
-      "trades": [],
-      "skipped": {}
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-10T13:05:00Z",
+          "signal_price": 274.45,
+          "stop": 276.7418,
+          "target": 269.8664,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 274.6000061035156,
+          "entry_utc": "2026-12-10T13:10:00Z",
+          "bars": 50,
+          "exit": 276.7418,
+          "exit_utc": "2026-12-10T17:15:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -803.17
+        }
+      ],
+      "skipped": {
+        "already in a trade": 2
+      }
     }
   },
   "setup": {
-    "last_close": 275.95001220703125,
-    "last_candle_utc": "2026-12-09T18:29:57Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 275.1000061035156,
+    "last_candle_utc": "2026-12-10T18:29:58Z",
+    "long": "pullback reached (extreme 274.300) - continuation if a candle closes above 276.850",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-09T18:29:57Z",
-  "updated_utc": "2026-12-10T08:40:57Z",
+  "last_candle_utc": "2026-12-10T18:29:58Z",
+  "updated_utc": "2026-12-11T00:43:59Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
-      "skipped": {}
+      "skipped": {
+        "desk said stand down": 3
+      }
     },
     "all": {
-      "closed": 0,
+      "closed": 1,
       "open": 0,
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 2
+      },
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -803.17,
+      "curve": [
+        [
+          "2026-12-10T17:15:00Z",
+          -1.0
+        ]
+      ]
     }
   }
 }

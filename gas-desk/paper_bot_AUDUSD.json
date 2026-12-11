@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1796891700,
+  "last_bar_ts": 1796949600,
   "symbol": "AUDUSD=X",
   "interval": "5m",
   "market": "AUDUSD",
@@ -24,6 +24,24 @@
           "how": "target",
           "r": 1.775,
           "usd_per_micro": 1.54
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-10T12:45:00Z",
+          "signal_price": 0.6587,
+          "stop": 0.6594,
+          "target": 0.6574,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 0.6586313247680664,
+          "entry_utc": "2026-12-10T12:50:00Z",
+          "bars": 9,
+          "exit": 0.6598917841911316,
+          "exit_utc": "2026-12-10T13:30:00Z",
+          "how": "stop",
+          "r": -1.64,
+          "usd_per_micro": -1.26
         }
       ],
       "skipped": {
@@ -67,50 +85,72 @@
           "how": "target",
           "r": 1.775,
           "usd_per_micro": 1.54
+        },
+        {
+          "id": 3,
+          "side": "short",
+          "signal_utc": "2026-12-10T12:45:00Z",
+          "signal_price": 0.6587,
+          "stop": 0.6594,
+          "target": 0.6574,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 0.6586313247680664,
+          "entry_utc": "2026-12-10T12:50:00Z",
+          "bars": 9,
+          "exit": 0.6598917841911316,
+          "exit_utc": "2026-12-10T13:30:00Z",
+          "how": "stop",
+          "r": -1.64,
+          "usd_per_micro": -1.26
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 0.6569870710372925,
-    "last_candle_utc": "2026-12-10T08:35:00Z",
+    "last_close": 0.649772584438324,
+    "last_candle_utc": "2026-12-11T00:40:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 0.659 - waiting for the pullback",
+    "short": "indication at 0.650 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-10T08:35:00Z",
-  "updated_utc": "2026-12-10T08:40:57Z",
+  "last_candle_utc": "2026-12-11T00:40:00Z",
+  "updated_utc": "2026-12-11T00:43:59Z",
   "stats": {
     "filtered": {
-      "closed": 1,
+      "closed": 2,
       "open": 0,
       "skipped": {
         "against the desk's call": 1
       },
-      "win_rate": 100.0,
-      "avg_r": 1.775,
-      "total_r": 1.77,
-      "max_dd_r": 0.0,
-      "profit_factor": null,
-      "usd_per_micro": 1.54,
+      "win_rate": 50.0,
+      "avg_r": 0.068,
+      "total_r": 0.14,
+      "max_dd_r": 1.64,
+      "profit_factor": 1.08,
+      "usd_per_micro": 0.28,
       "curve": [
         [
           "2026-12-10T08:10:00Z",
           1.775
+        ],
+        [
+          "2026-12-10T13:30:00Z",
+          0.135
         ]
       ]
     },
     "all": {
-      "closed": 2,
+      "closed": 3,
       "open": 0,
       "skipped": {},
-      "win_rate": 50.0,
-      "avg_r": 0.341,
-      "total_r": 0.68,
-      "max_dd_r": 1.09,
-      "profit_factor": 1.62,
-      "usd_per_micro": 0.67,
+      "win_rate": 33.3,
+      "avg_r": -0.319,
+      "total_r": -0.96,
+      "max_dd_r": 1.64,
+      "profit_factor": 0.65,
+      "usd_per_micro": -0.59,
       "curve": [
         [
           "2026-12-10T00:40:00Z",
@@ -119,6 +159,10 @@
         [
           "2026-12-10T08:10:00Z",
           0.682
+        ],
+        [
+          "2026-12-10T13:30:00Z",
+          -0.958
         ]
       ]
     }

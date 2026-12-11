@@ -1,23 +1,30 @@
 {
   "latest": {
-    "week_ending": "2026-11-27",
-    "release_date": "2026-Dec-03 00:00:00",
-    "level_bcf": 3834.0,
-    "net_change_bcf": -24.0,
-    "year_ago_bcf": 3925.0,
-    "five_year_avg_bcf": 3738.0,
+    "week_ending": "2026-12-04",
+    "release_date": "2026-Dec-10 00:00:00",
+    "level_bcf": 3811.0,
+    "net_change_bcf": -23.0,
+    "year_ago_bcf": 3771.0,
+    "five_year_avg_bcf": 3642.0,
     "five_year_label": "5-year (2021-25) average",
-    "vs_5yr_bcf": 96.0,
-    "vs_5yr_pct": 2.6,
-    "vs_year_ago_bcf": -91.0,
-    "vs_year_ago_pct": -2.3,
-    "fetched_utc": "2026-12-10T08:23:45Z",
-    "signal": "neutral",
-    "score": 0,
+    "vs_5yr_bcf": 169.0,
+    "vs_5yr_pct": 4.6,
+    "vs_year_ago_bcf": 40.0,
+    "vs_year_ago_pct": 1.1,
+    "vs_our_forecast": {
+      "forecast": -12.2,
+      "miss": -10.8,
+      "threshold": 16.3
+    },
+    "fetched_utc": "2026-12-11T00:43:59Z",
+    "signal": "bearish",
+    "score": -2,
     "reasons": [
-      "storage close to the 5-year average (+2.6%)"
+      "in line with our forecast (-12 expected, missed by -11)",
+      "storage +4.6% ABOVE the 5-year average: plenty of gas, heavy",
+      "vs-average balance rose +73 bcf this week: loosening (bearish turn)"
     ],
-    "next_release_utc": "2026-12-10T15:30:00Z"
+    "next_release_utc": "2026-12-17T15:30:00Z"
   },
   "history": [
     {
@@ -27,6 +34,14 @@
       "five_year_avg_bcf": 3738.0,
       "vs_5yr_bcf": 96.0,
       "vs_5yr_pct": 2.6
+    },
+    {
+      "week_ending": "2026-12-04",
+      "level_bcf": 3811.0,
+      "net_change_bcf": -23.0,
+      "five_year_avg_bcf": 3642.0,
+      "vs_5yr_bcf": 169.0,
+      "vs_5yr_pct": 4.6
     }
   ]
 }
