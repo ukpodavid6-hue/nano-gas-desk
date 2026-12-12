@@ -1,14 +1,34 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797003799,
+  "last_bar_ts": 1797026100,
   "symbol": "SI=F",
   "interval": "5m",
   "market": "SI",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-11T19:15:00Z",
+          "signal_price": 43.705,
+          "stop": 43.8972,
+          "target": 43.3206,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 43.67499923706055,
+          "entry_utc": "2026-12-11T19:20:00Z",
+          "bars": 26,
+          "exit": 43.8972,
+          "exit_utc": "2026-12-11T21:25:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -222.2
+        }
+      ],
       "skipped": {
-        "desk said stand down": 3
+        "desk said stand down": 3,
+        "against the desk's call": 1
       }
     },
     "all": {
@@ -48,35 +68,61 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -270.6
+        },
+        {
+          "id": 3,
+          "side": "long",
+          "signal_utc": "2026-12-11T16:15:00Z",
+          "signal_price": 43.28,
+          "stop": 42.7344,
+          "target": 44.3712,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 43.290000915527344,
+          "entry_utc": "2026-12-11T16:20:00Z",
+          "bars": 68
         }
       ],
       "skipped": {
-        "already in a trade": 1
+        "already in a trade": 2
       }
     }
   },
   "setup": {
-    "last_close": 43.040000915527344,
-    "last_candle_utc": "2026-12-11T15:43:19Z",
-    "long": "pullback reached (extreme 42.765) - continuation if a candle closes above 43.255",
-    "short": "indication at 43.635 - waiting for the pullback",
+    "last_close": 43.8849983215332,
+    "last_candle_utc": "2026-12-11T21:55:00Z",
+    "long": "pullback reached (extreme 43.682) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T15:43:19Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T21:55:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
-      "closed": 0,
+      "closed": 1,
       "open": 0,
       "skipped": {
-        "desk said stand down": 3
-      }
+        "desk said stand down": 3,
+        "against the desk's call": 1
+      },
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -222.2,
+      "curve": [
+        [
+          "2026-12-11T21:25:00Z",
+          -1.0
+        ]
+      ]
     },
     "all": {
       "closed": 2,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 1
+        "already in a trade": 2
       },
       "win_rate": 0.0,
       "avg_r": -1.0,

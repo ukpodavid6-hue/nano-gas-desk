@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797003800,
+  "last_bar_ts": 1797016500,
   "symbol": "ZL=F",
   "interval": "5m",
   "market": "ZL",
@@ -42,9 +42,24 @@
           "how": "target",
           "r": 1.774,
           "usd_per_micro": 281.94
+        },
+        {
+          "id": 3,
+          "side": "short",
+          "signal_utc": "2026-12-11T16:35:00Z",
+          "signal_price": 56.93,
+          "stop": 57.2648,
+          "target": 56.2605,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 56.93000030517578,
+          "entry_utc": "2026-12-11T16:40:00Z",
+          "bars": 32
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 1
+      }
     },
     "all": {
       "trades": [
@@ -83,25 +98,53 @@
           "how": "target",
           "r": 1.774,
           "usd_per_micro": 281.94
+        },
+        {
+          "id": 3,
+          "side": "short",
+          "signal_utc": "2026-12-11T16:35:00Z",
+          "signal_price": 56.93,
+          "stop": 57.2648,
+          "target": 56.2605,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 56.93000030517578,
+          "entry_utc": "2026-12-11T16:40:00Z",
+          "bars": 32
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 1
+      }
     }
   },
   "setup": {
-    "last_close": 56.88999938964844,
-    "last_candle_utc": "2026-12-11T15:43:20Z",
+    "last_close": 56.66999816894531,
+    "last_candle_utc": "2026-12-11T19:15:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 57.190) - continuation if a candle closes below 56.720",
-    "idea": null
+    "short": "waiting for a bearish indication",
+    "idea": {
+      "side": "short",
+      "entry": 56.66999816894531,
+      "stop": 56.856383209432735,
+      "target": 56.29722808797047,
+      "signal_utc": "2026-12-11T19:10:00Z",
+      "desk_call": "short",
+      "agrees": true,
+      "near_event": false,
+      "risk_per_micro_usd": 111.83,
+      "micro": "ZL (60,000 lb)"
+    }
   },
-  "last_candle_utc": "2026-12-11T15:43:20Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T19:15:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
       "closed": 2,
-      "open": 0,
-      "skipped": {},
+      "open": 1,
+      "skipped": {
+        "already in a trade": 1
+      },
       "win_rate": 50.0,
       "avg_r": 0.387,
       "total_r": 0.77,
@@ -121,8 +164,10 @@
     },
     "all": {
       "closed": 2,
-      "open": 0,
-      "skipped": {},
+      "open": 1,
+      "skipped": {
+        "already in a trade": 1
+      },
       "win_rate": 50.0,
       "avg_r": 0.387,
       "total_r": 0.77,

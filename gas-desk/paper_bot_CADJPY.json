@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797004200,
+  "last_bar_ts": 1797027900,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 4
+        "desk said stand down": 6
       }
     },
     "all": {
@@ -66,35 +66,48 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.91
+        },
+        {
+          "id": 4,
+          "side": "short",
+          "signal_utc": "2026-12-11T17:35:00Z",
+          "signal_price": 112.233,
+          "stop": 112.3552,
+          "target": 111.9886,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 112.23200225830078,
+          "entry_utc": "2026-12-11T17:40:00Z",
+          "bars": 58
         }
       ],
       "skipped": {
-        "already in a trade": 1
+        "already in a trade": 2
       }
     }
   },
   "setup": {
-    "last_close": 112.25900268554688,
-    "last_candle_utc": "2026-12-11T15:50:00Z",
+    "last_close": 112.21099853515625,
+    "last_candle_utc": "2026-12-11T22:25:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 112.308) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 112.211) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T15:50:00Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T22:25:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 4
+        "desk said stand down": 6
       }
     },
     "all": {
       "closed": 3,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 1
+        "already in a trade": 2
       },
       "win_rate": 0.0,
       "avg_r": -1.0,

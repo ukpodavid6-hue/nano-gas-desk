@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1797003799,
+  "last_bar_ts": 1797026100,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -53,7 +53,7 @@
           "status": "open",
           "entry": 4.017000198364258,
           "entry_utc": "2026-12-11T14:35:00Z",
-          "bars": 15
+          "bars": 90
         }
       ],
       "skipped": {
@@ -128,7 +128,7 @@
           "status": "open",
           "entry": 4.017000198364258,
           "entry_utc": "2026-12-11T14:35:00Z",
-          "bars": 15
+          "bars": 90
         }
       ],
       "skipped": {
@@ -136,7 +136,7 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-11T15:43:19Z",
+  "last_candle_utc": "2026-12-11T21:55:00Z",
   "stats": {
     "filtered": {
       "closed": 2,
@@ -191,11 +191,11 @@
     }
   },
   "setup": {
-    "last_close": 4.004000186920166,
-    "last_candle_utc": "2026-12-11T15:43:19Z",
+    "last_close": 4.000999927520752,
+    "last_candle_utc": "2026-12-11T21:55:00Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "updated_utc": "2026-12-11T15:52:49Z"
+  "updated_utc": "2026-12-12T08:14:08Z"
 }

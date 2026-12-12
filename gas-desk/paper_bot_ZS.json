@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797003795,
+  "last_bar_ts": 1797016500,
   "symbol": "ZS=F",
   "interval": "5m",
   "market": "ZS",
@@ -110,14 +110,14 @@
     }
   },
   "setup": {
-    "last_close": 1277.25,
-    "last_candle_utc": "2026-12-11T15:43:15Z",
-    "long": "indication at 1271.500 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 1264.25,
+    "last_candle_utc": "2026-12-11T19:15:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 1266.250 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T15:43:15Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T19:15:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
       "closed": 0,

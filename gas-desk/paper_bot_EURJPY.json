@@ -1,12 +1,26 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797004200,
+  "last_bar_ts": 1797027900,
   "symbol": "EURJPY=X",
   "interval": "5m",
   "market": "EURJPY",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "short",
+          "signal_utc": "2026-12-11T17:25:00Z",
+          "signal_price": 173.863,
+          "stop": 174.105,
+          "target": 173.379,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 173.86300659179688,
+          "entry_utc": "2026-12-11T17:30:00Z",
+          "bars": 60
+        }
+      ],
       "skipped": {
         "desk said stand down": 4
       }
@@ -84,31 +98,44 @@
           "how": "target",
           "r": 1.878,
           "usd_per_micro": 1.72
+        },
+        {
+          "id": 5,
+          "side": "short",
+          "signal_utc": "2026-12-11T17:25:00Z",
+          "signal_price": 173.863,
+          "stop": 174.105,
+          "target": 173.379,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 173.86300659179688,
+          "entry_utc": "2026-12-11T17:30:00Z",
+          "bars": 60
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 173.947998046875,
-    "last_candle_utc": "2026-12-11T15:50:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 174.050) - waiting for a small swing to form",
+    "last_close": 174.03199768066406,
+    "last_candle_utc": "2026-12-11T22:25:00Z",
+    "long": "pullback reached (extreme 173.956) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 174.078) - continuation if a candle closes below 173.956",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T15:50:00Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T22:25:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 4
       }
     },
     "all": {
       "closed": 4,
-      "open": 0,
+      "open": 1,
       "skipped": {},
       "win_rate": 75.0,
       "avg_r": 1.212,

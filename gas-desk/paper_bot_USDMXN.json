@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797004200,
+  "last_bar_ts": 1797027600,
   "symbol": "USDMXN=X",
   "interval": "5m",
   "market": "USDMXN",
@@ -27,7 +27,8 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 4
+        "desk said stand down": 4,
+        "against the desk's call": 1
       }
     },
     "all": {
@@ -121,26 +122,40 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -3.53
+        },
+        {
+          "id": 6,
+          "side": "short",
+          "signal_utc": "2026-12-11T20:35:00Z",
+          "signal_price": 19.8467,
+          "stop": 19.8937,
+          "target": 19.7527,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 19.84670066833496,
+          "entry_utc": "2026-12-11T20:40:00Z",
+          "bars": 19
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 19.92108917236328,
-    "last_candle_utc": "2026-12-11T15:50:00Z",
-    "long": "pullback reached (extreme 19.898) - waiting for a small swing to form",
-    "short": "indication at 20.056 - waiting for the pullback",
+    "last_close": 19.812999725341797,
+    "last_candle_utc": "2026-12-11T22:20:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 19.847 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T15:50:00Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T22:20:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
       "closed": 1,
       "open": 0,
       "skipped": {
-        "desk said stand down": 4
+        "desk said stand down": 4,
+        "against the desk's call": 1
       },
       "win_rate": 0.0,
       "avg_r": -1.0,
@@ -157,7 +172,7 @@
     },
     "all": {
       "closed": 5,
-      "open": 0,
+      "open": 1,
       "skipped": {},
       "win_rate": 20.0,
       "avg_r": -0.381,

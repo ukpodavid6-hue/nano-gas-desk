@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797003799,
+  "last_bar_ts": 1797026100,
   "symbol": "CL=F",
   "interval": "5m",
   "market": "CL",
@@ -60,6 +60,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -69.43
+        },
+        {
+          "id": 4,
+          "side": "short",
+          "signal_utc": "2026-12-11T19:35:00Z",
+          "signal_price": 76.98,
+          "stop": 77.6065,
+          "target": 75.727,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 76.9800033569336,
+          "entry_utc": "2026-12-11T19:40:00Z",
+          "bars": 28
         }
       ],
       "skipped": {
@@ -175,24 +188,37 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -69.43
+        },
+        {
+          "id": 7,
+          "side": "short",
+          "signal_utc": "2026-12-11T19:35:00Z",
+          "signal_price": 76.98,
+          "stop": 77.6065,
+          "target": 75.727,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 76.9800033569336,
+          "entry_utc": "2026-12-11T19:40:00Z",
+          "bars": 28
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 76.52999877929688,
-    "last_candle_utc": "2026-12-11T15:43:19Z",
+    "last_close": 76.94999694824219,
+    "last_candle_utc": "2026-12-11T21:55:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 77.010 - waiting for the pullback",
+    "short": "pullback reached (extreme 77.200) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T15:43:19Z",
-  "updated_utc": "2026-12-11T15:52:49Z",
+  "last_candle_utc": "2026-12-11T21:55:00Z",
+  "updated_utc": "2026-12-12T08:14:08Z",
   "stats": {
     "filtered": {
       "closed": 3,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "against the desk's call": 3
       },
@@ -219,7 +245,7 @@
     },
     "all": {
       "closed": 6,
-      "open": 0,
+      "open": 1,
       "skipped": {},
       "win_rate": 33.3,
       "avg_r": 0.026,
