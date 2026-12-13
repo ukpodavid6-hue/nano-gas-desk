@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-12T08:14:08Z",
+  "updated_utc": "2026-12-13T00:12:32Z",
   "symbol": "NG=F",
   "interval": "5m",
   "last_time_utc": "2026-12-11T21:55:00Z",
-  "last_close": 4.000999927520752,
+  "last_close": 3.9709999561309814,
   "long": {
     "state": 0,
     "text": "waiting for a bullish indication",
@@ -669,7 +669,7 @@
     ],
     [
       "2026-12-11T21:55:00Z",
-      4.000999927520752
+      3.9709999561309814
     ]
   ],
   "fresh_signal": false

@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-12T08:14:08Z",
+  "generated_utc": "2026-12-13T00:12:32Z",
   "bias": "short",
-  "score": -3,
+  "score": -5,
   "why": [
-    "Weather: little change vs the last run (-4.9)",
-    "Weather: next 2 weeks below normal demand (-47.7): heavy",
+    "Weather: forecast needs LESS gas than the last run (-6.6 degree days): bearish shift",
+    "Weather: next 2 weeks below normal demand (-54.4): heavy",
     "Storage: in line with our forecast (-12 expected, missed by -11)",
     "Storage: storage +4.6% ABOVE the 5-year average: plenty of gas, heavy",
     "Storage: vs-average balance rose +73 bcf this week: loosening (bearish turn)"
