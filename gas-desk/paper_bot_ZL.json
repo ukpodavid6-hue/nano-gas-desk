@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797016500,
+  "last_bar_ts": 1797016796,
   "symbol": "ZL=F",
   "interval": "5m",
   "market": "ZL",
@@ -54,7 +54,7 @@
           "status": "open",
           "entry": 56.93000030517578,
           "entry_utc": "2026-12-11T16:40:00Z",
-          "bars": 32
+          "bars": 33
         }
       ],
       "skipped": {
@@ -110,7 +110,7 @@
           "status": "open",
           "entry": 56.93000030517578,
           "entry_utc": "2026-12-11T16:40:00Z",
-          "bars": 32
+          "bars": 33
         }
       ],
       "skipped": {
@@ -120,24 +120,13 @@
   },
   "setup": {
     "last_close": 56.66999816894531,
-    "last_candle_utc": "2026-12-11T19:15:00Z",
+    "last_candle_utc": "2026-12-11T19:19:56Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
-    "idea": {
-      "side": "short",
-      "entry": 56.66999816894531,
-      "stop": 56.856383209432735,
-      "target": 56.29722808797047,
-      "signal_utc": "2026-12-11T19:10:00Z",
-      "desk_call": "short",
-      "agrees": true,
-      "near_event": false,
-      "risk_per_micro_usd": 111.83,
-      "micro": "ZL (60,000 lb)"
-    }
+    "idea": null
   },
-  "last_candle_utc": "2026-12-11T19:15:00Z",
-  "updated_utc": "2026-12-13T00:12:32Z",
+  "last_candle_utc": "2026-12-11T19:19:56Z",
+  "updated_utc": "2026-12-13T13:30:39Z",
   "stats": {
     "filtered": {
       "closed": 2,

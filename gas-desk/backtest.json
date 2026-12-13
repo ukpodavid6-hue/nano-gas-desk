@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-12T08:14:08Z",
+  "run_utc": "2026-12-13T13:30:39Z",
   "symbol": "NG=F",
   "interval": "5m",
   "params": {
@@ -15,24 +15,24 @@
   },
   "results": {
     "Both sides": {
-      "trades": 95,
-      "win_rate": 37.9,
-      "avg_r": 0.108,
-      "total_r": 10.23,
-      "profit_factor": 1.17,
+      "trades": 94,
+      "win_rate": 38.3,
+      "avg_r": 0.125,
+      "total_r": 11.76,
+      "profit_factor": 1.2,
       "max_drawdown_r": 10.06,
       "targets": 35,
-      "stops": 58,
+      "stops": 57,
       "timeouts": 2
     },
     "Longs only": {
-      "trades": 58,
-      "win_rate": 39.7,
-      "avg_r": 0.14,
-      "total_r": 8.15,
-      "profit_factor": 1.21,
+      "trades": 57,
+      "win_rate": 38.6,
+      "avg_r": 0.117,
+      "total_r": 6.67,
+      "profit_factor": 1.18,
       "max_drawdown_r": 8.57,
-      "targets": 22,
+      "targets": 21,
       "stops": 34,
       "timeouts": 2
     },

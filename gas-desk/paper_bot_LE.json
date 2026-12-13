@@ -16,13 +16,13 @@
   },
   "setup": {
     "last_close": 219.375,
-    "last_candle_utc": "2026-12-11T19:00:00Z",
+    "last_candle_utc": "2026-12-11T19:04:57Z",
     "long": "waiting for a bullish indication",
     "short": "pullback reached (extreme 219.975) - continuation if a candle closes below 218.875",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T19:00:00Z",
-  "updated_utc": "2026-12-13T00:12:32Z",
+  "last_candle_utc": "2026-12-11T19:04:57Z",
+  "updated_utc": "2026-12-13T13:30:39Z",
   "stats": {
     "filtered": {
       "closed": 0,

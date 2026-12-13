@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797026100,
+  "last_bar_ts": 1797026398,
   "symbol": "ZN=F",
   "interval": "5m",
   "market": "ZN",
@@ -75,13 +75,13 @@
   },
   "setup": {
     "last_close": 106.734375,
-    "last_candle_utc": "2026-12-11T21:55:00Z",
+    "last_candle_utc": "2026-12-11T21:59:58Z",
     "long": "pullback reached (extreme 106.625) - continuation if a candle closes above 106.766",
     "short": "pullback reached (extreme 106.766) - continuation if a candle closes below 106.641",
     "idea": null
   },
-  "last_candle_utc": "2026-12-11T21:55:00Z",
-  "updated_utc": "2026-12-13T00:12:32Z",
+  "last_candle_utc": "2026-12-11T21:59:58Z",
+  "updated_utc": "2026-12-13T13:30:39Z",
   "stats": {
     "filtered": {
       "closed": 0,
