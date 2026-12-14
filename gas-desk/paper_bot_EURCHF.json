@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797222900,
+  "last_bar_ts": 1797264600,
   "symbol": "EURCHF=X",
   "interval": "5m",
   "market": "EURCHF",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 1
+        "desk said stand down": 2
       }
     },
     "all": {
@@ -21,36 +21,57 @@
           "stop": 0.9297,
           "target": 0.9321,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 0.9305199980735779,
           "entry_utc": "2026-12-14T00:35:00Z",
-          "bars": 49
+          "bars": 157,
+          "exit": 0.9297,
+          "exit_utc": "2026-12-14T13:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.95
         }
       ],
-      "skipped": {}
+      "skipped": {
+        "already in a trade": 1
+      }
     }
   },
   "setup": {
-    "last_close": 0.9310600161552429,
-    "last_candle_utc": "2026-12-14T04:35:00Z",
-    "long": "pullback reached (extreme 0.930) - continuation if a candle closes above 0.931",
+    "last_close": 0.9310899972915649,
+    "last_candle_utc": "2026-12-14T16:10:00Z",
+    "long": "pullback reached (extreme 0.931) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T04:35:00Z",
-  "updated_utc": "2026-12-14T04:38:47Z",
+  "last_candle_utc": "2026-12-14T16:10:00Z",
+  "updated_utc": "2026-12-14T16:10:25Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 1
+        "desk said stand down": 2
       }
     },
     "all": {
-      "closed": 0,
-      "open": 1,
-      "skipped": {}
+      "closed": 1,
+      "open": 0,
+      "skipped": {
+        "already in a trade": 1
+      },
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -0.95,
+      "curve": [
+        [
+          "2026-12-14T13:35:00Z",
+          -1.0
+        ]
+      ]
     }
   }
 }

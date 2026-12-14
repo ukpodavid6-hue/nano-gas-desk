@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797222900,
+  "last_bar_ts": 1797264600,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -111,10 +111,15 @@
           "stop": 161.3149,
           "target": 161.6542,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 161.4250030517578,
           "entry_utc": "2026-12-14T04:05:00Z",
-          "bars": 7
+          "bars": 45,
+          "exit": 161.6542,
+          "exit_utc": "2026-12-14T07:45:00Z",
+          "how": "target",
+          "r": 2.082,
+          "usd_per_micro": 1.42
         }
       ],
       "skipped": {
@@ -123,14 +128,14 @@
     }
   },
   "setup": {
-    "last_close": 161.3780059814453,
-    "last_candle_utc": "2026-12-14T04:35:00Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 161.86500549316406,
+    "last_candle_utc": "2026-12-14T16:10:00Z",
+    "long": "pullback reached (extreme 161.854) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T04:35:00Z",
-  "updated_utc": "2026-12-14T04:38:47Z",
+  "last_candle_utc": "2026-12-14T16:10:00Z",
+  "updated_utc": "2026-12-14T16:10:25Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -140,17 +145,17 @@
       }
     },
     "all": {
-      "closed": 5,
-      "open": 1,
+      "closed": 6,
+      "open": 0,
       "skipped": {
         "already in a trade": 1
       },
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -5.0,
+      "win_rate": 16.7,
+      "avg_r": -0.486,
+      "total_r": -2.92,
       "max_dd_r": 5.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -4.47,
+      "profit_factor": 0.42,
+      "usd_per_micro": -3.05,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -171,6 +176,10 @@
         [
           "2026-12-14T00:30:00Z",
           -5.0
+        ],
+        [
+          "2026-12-14T07:45:00Z",
+          -2.918
         ]
       ]
     }
