@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797167663,
+  "last_bar_ts": 1797214272,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -78,11 +78,24 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -52.33
+        },
+        {
+          "id": 5,
+          "side": "short",
+          "signal_utc": "2026-12-13T22:10:00Z",
+          "signal_price": 47600.0,
+          "stop": 48178.9612,
+          "target": 46442.0777,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 47910.0,
+          "entry_utc": "2026-12-13T22:50:00Z",
+          "bars": 41
         }
       ],
       "skipped": {
-        "already in a trade": 3,
-        "against the desk's call": 3
+        "already in a trade": 4,
+        "against the desk's call": 4
       }
     },
     "all": {
@@ -206,30 +219,30 @@
           "status": "open",
           "entry": 47640.0,
           "entry_utc": "2026-12-12T04:40:00Z",
-          "bars": 39
+          "bars": 111
         }
       ],
       "skipped": {
-        "already in a trade": 3
+        "already in a trade": 6
       }
     }
   },
   "setup": {
-    "last_close": 47800.0,
-    "last_candle_utc": "2026-12-13T13:14:23Z",
-    "long": "pullback reached (extreme 47640.000) - continuation if a candle closes above 47890.000",
-    "short": "waiting for a bearish indication",
+    "last_close": 47280.0,
+    "last_candle_utc": "2026-12-14T02:11:12Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 47600.000 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-13T13:14:23Z",
-  "updated_utc": "2026-12-13T13:30:39Z",
+  "last_candle_utc": "2026-12-14T02:11:12Z",
+  "updated_utc": "2026-12-14T02:21:54Z",
   "stats": {
     "filtered": {
       "closed": 4,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 3,
-        "against the desk's call": 3
+        "already in a trade": 4,
+        "against the desk's call": 4
       },
       "win_rate": 50.0,
       "avg_r": 0.5,
@@ -260,7 +273,7 @@
       "closed": 6,
       "open": 1,
       "skipped": {
-        "already in a trade": 3
+        "already in a trade": 6
       },
       "win_rate": 50.0,
       "avg_r": 0.485,

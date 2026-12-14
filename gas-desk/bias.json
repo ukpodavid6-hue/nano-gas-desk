@@ -1,17 +1,16 @@
 {
-  "generated_utc": "2026-12-13T13:30:39Z",
+  "generated_utc": "2026-12-14T02:21:54Z",
   "bias": "none",
   "score": -1,
   "why": [
-    "Weather: forecast needs MORE gas than the last run (+5.6 degree days): bullish shift",
-    "Weather: next 2 weeks below normal demand (-42.0): heavy",
+    "Weather: forecast needs MORE gas than the last run (+17.2 degree days): bullish shift",
+    "Weather: next 2 weeks below normal demand (-24.8): heavy",
     "Storage: in line with our forecast (-12 expected, missed by -11)",
     "Storage: storage +4.6% ABOVE the 5-year average: plenty of gas, heavy",
     "Storage: vs-average balance rose +73 bcf this week: loosening (bearish turn)"
   ],
   "warnings": [
-    "Funds are already crowded short: take profits quicker, size smaller",
-    "Natural gas futures are closed right now (weekend or the daily 5-6 pm New York break)"
+    "Funds are already crowded short: take profits quicker, size smaller"
   ],
   "next_eia_utc": "2026-12-17T15:30:00Z"
 }
