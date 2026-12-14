@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797264600,
+  "last_bar_ts": 1797284400,
   "symbol": "USDCAD=X",
   "interval": "5m",
   "market": "USDCAD",
@@ -60,6 +60,16 @@
           "how": "target",
           "r": 1.968,
           "usd_per_micro": 2.12
+        },
+        {
+          "id": 4,
+          "side": "long",
+          "signal_utc": "2026-12-14T21:40:00Z",
+          "signal_price": 1.4428,
+          "stop": 1.4417,
+          "target": 1.445,
+          "desk_call": "long",
+          "status": "pending"
         }
       ],
       "skipped": {
@@ -177,6 +187,16 @@
           "how": "target",
           "r": 1.968,
           "usd_per_micro": 2.12
+        },
+        {
+          "id": 7,
+          "side": "long",
+          "signal_utc": "2026-12-14T21:40:00Z",
+          "signal_price": 1.4428,
+          "stop": 1.4417,
+          "target": 1.445,
+          "desk_call": "long",
+          "status": "pending"
         }
       ],
       "skipped": {
@@ -185,18 +205,29 @@
     }
   },
   "setup": {
-    "last_close": 1.4438899755477905,
-    "last_candle_utc": "2026-12-14T16:10:00Z",
-    "long": "pullback reached (extreme 1.444) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
-    "idea": null
+    "last_close": 1.4427800178527832,
+    "last_candle_utc": "2026-12-14T21:40:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 1.443) - waiting for a small swing to form",
+    "idea": {
+      "side": "long",
+      "entry": 1.4427800178527832,
+      "stop": 1.441685854015108,
+      "target": 1.4449683455281335,
+      "signal_utc": "2026-12-14T21:40:00Z",
+      "desk_call": "long",
+      "agrees": true,
+      "near_event": false,
+      "risk_per_micro_usd": 0.76,
+      "micro": "micro lot (1,000 USD)"
+    }
   },
-  "last_candle_utc": "2026-12-14T16:10:00Z",
-  "updated_utc": "2026-12-14T16:10:25Z",
+  "last_candle_utc": "2026-12-14T21:40:00Z",
+  "updated_utc": "2026-12-14T21:42:21Z",
   "stats": {
     "filtered": {
       "closed": 3,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 3,
         "desk said stand down": 3,
@@ -225,7 +256,7 @@
     },
     "all": {
       "closed": 6,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 4
       },

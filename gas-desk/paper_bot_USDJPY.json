@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797264600,
+  "last_bar_ts": 1797284400,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 7
+        "desk said stand down": 8
       }
     },
     "all": {
@@ -120,6 +120,19 @@
           "how": "target",
           "r": 2.082,
           "usd_per_micro": 1.42
+        },
+        {
+          "id": 7,
+          "side": "short",
+          "signal_utc": "2026-12-14T20:55:00Z",
+          "signal_price": 161.758,
+          "stop": 161.8944,
+          "target": 161.4852,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 161.75399780273438,
+          "entry_utc": "2026-12-14T21:00:00Z",
+          "bars": 9
         }
       ],
       "skipped": {
@@ -128,25 +141,25 @@
     }
   },
   "setup": {
-    "last_close": 161.86500549316406,
-    "last_candle_utc": "2026-12-14T16:10:00Z",
-    "long": "pullback reached (extreme 161.854) - waiting for a small swing to form",
+    "last_close": 161.78599548339844,
+    "last_candle_utc": "2026-12-14T21:40:00Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T16:10:00Z",
-  "updated_utc": "2026-12-14T16:10:25Z",
+  "last_candle_utc": "2026-12-14T21:40:00Z",
+  "updated_utc": "2026-12-14T21:42:21Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 7
+        "desk said stand down": 8
       }
     },
     "all": {
       "closed": 6,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 1
       },

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797264066,
+  "last_bar_ts": 1797283948,
   "symbol": "BZ=F",
   "interval": "5m",
   "market": "BZ",
@@ -60,6 +60,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -831.3
+        },
+        {
+          "id": 4,
+          "side": "short",
+          "signal_utc": "2026-12-14T16:20:00Z",
+          "signal_price": 85.25,
+          "stop": 85.8023,
+          "target": 84.1454,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 85.25,
+          "entry_utc": "2026-12-14T16:25:00Z",
+          "bars": 60
         }
       ],
       "skipped": {
@@ -140,6 +153,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -831.3
+        },
+        {
+          "id": 5,
+          "side": "short",
+          "signal_utc": "2026-12-14T16:20:00Z",
+          "signal_price": 85.25,
+          "stop": 85.8023,
+          "target": 84.1454,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 85.25,
+          "entry_utc": "2026-12-14T16:25:00Z",
+          "bars": 60
         }
       ],
       "skipped": {
@@ -148,18 +174,18 @@
     }
   },
   "setup": {
-    "last_close": 85.52999877929688,
-    "last_candle_utc": "2026-12-14T16:01:06Z",
-    "long": "indication at 84.090 - waiting for the pullback",
-    "short": "pullback reached (extreme 85.770) - continuation if a candle closes below 85.270",
+    "last_close": 84.69999694824219,
+    "last_candle_utc": "2026-12-14T21:32:28Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 84.840) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T16:01:06Z",
-  "updated_utc": "2026-12-14T16:10:25Z",
+  "last_candle_utc": "2026-12-14T21:32:28Z",
+  "updated_utc": "2026-12-14T21:42:21Z",
   "stats": {
     "filtered": {
       "closed": 3,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "against the desk's call": 1,
         "already in a trade": 1
@@ -187,7 +213,7 @@
     },
     "all": {
       "closed": 4,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 1
       },

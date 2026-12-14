@@ -1,6 +1,6 @@
 {
   "latest": {
-    "fetched_utc": "2026-12-14T16:10:25Z",
+    "fetched_utc": "2026-12-14T21:42:21Z",
     "source": "openmeteo",
     "models": {
       "ecmwf": {
@@ -8,37 +8,37 @@
         "first_day": "2026-12-15",
         "last_day": "2026-12-28",
         "week1_tdd": 159.9,
-        "week2_tdd": 179.8,
+        "week2_tdd": 157.7,
         "week1_hdd": 159.9,
         "week1_cdd": 0.0,
-        "delta_vs_last_run": -22.9,
-        "delta_days_compared": 13,
-        "anomaly_vs_normal": -2.3,
+        "delta_vs_last_run": -22.2,
+        "delta_days_compared": 14,
+        "anomaly_vs_normal": -24.5,
         "normal_years": "2016-2025",
-        "compared_with_run_from": "2026-12-14T04:38:47Z"
+        "compared_with_run_from": "2026-12-14T16:10:25Z"
       },
       "gfs": {
         "days": 15,
         "first_day": "2026-12-15",
         "last_day": "2026-12-29",
-        "week1_tdd": 139.8,
-        "week2_tdd": 146.3,
-        "week1_hdd": 139.1,
-        "week1_cdd": 0.8,
-        "delta_vs_last_run": -12.9,
+        "week1_tdd": 141.2,
+        "week2_tdd": 147.5,
+        "week1_hdd": 140.7,
+        "week1_cdd": 0.5,
+        "delta_vs_last_run": 2.5,
         "delta_days_compared": 14,
-        "anomaly_vs_normal": -55.9,
+        "anomaly_vs_normal": -53.4,
         "normal_years": "2016-2025",
-        "compared_with_run_from": "2026-12-14T04:38:47Z"
+        "compared_with_run_from": "2026-12-14T16:10:25Z"
       }
     },
-    "delta": -17.9,
-    "anomaly": -29.1,
+    "delta": -9.8,
+    "anomaly": -39.0,
     "signal": "bearish",
     "score": -3,
     "reasons": [
-      "forecast needs LESS gas than the last run (-17.9 degree days): bearish shift",
-      "next 2 weeks below normal demand (-29.1): heavy"
+      "forecast needs LESS gas than the last run (-9.8 degree days): bearish shift",
+      "next 2 weeks below normal demand (-39.0): heavy"
     ],
     "has_normals": true
   },
@@ -1556,6 +1556,86 @@
             "hdd": 33.61,
             "cdd": 0.0,
             "tdd": 33.61
+          }
+        }
+      },
+      {
+        "fetched_utc": "2026-12-14T21:42:21Z",
+        "series": {
+          "2026-12-14": {
+            "hdd": 18.14,
+            "cdd": 0.0,
+            "tdd": 18.14
+          },
+          "2026-12-15": {
+            "hdd": 17.69,
+            "cdd": 0.0,
+            "tdd": 17.69
+          },
+          "2026-12-16": {
+            "hdd": 22.8,
+            "cdd": 0.0,
+            "tdd": 22.8
+          },
+          "2026-12-17": {
+            "hdd": 25.28,
+            "cdd": 0.0,
+            "tdd": 25.28
+          },
+          "2026-12-18": {
+            "hdd": 25.65,
+            "cdd": 0.0,
+            "tdd": 25.65
+          },
+          "2026-12-19": {
+            "hdd": 25.18,
+            "cdd": 0.0,
+            "tdd": 25.18
+          },
+          "2026-12-20": {
+            "hdd": 22.97,
+            "cdd": 0.0,
+            "tdd": 22.97
+          },
+          "2026-12-21": {
+            "hdd": 20.34,
+            "cdd": 0.0,
+            "tdd": 20.34
+          },
+          "2026-12-22": {
+            "hdd": 19.3,
+            "cdd": 0.06,
+            "tdd": 19.36
+          },
+          "2026-12-23": {
+            "hdd": 17.91,
+            "cdd": 0.1,
+            "tdd": 18.02
+          },
+          "2026-12-24": {
+            "hdd": 19.92,
+            "cdd": 0.0,
+            "tdd": 19.92
+          },
+          "2026-12-25": {
+            "hdd": 26.62,
+            "cdd": 0.0,
+            "tdd": 26.62
+          },
+          "2026-12-26": {
+            "hdd": 26.06,
+            "cdd": 0.0,
+            "tdd": 26.06
+          },
+          "2026-12-27": {
+            "hdd": 24.27,
+            "cdd": 0.0,
+            "tdd": 24.27
+          },
+          "2026-12-28": {
+            "hdd": 23.45,
+            "cdd": 0.0,
+            "tdd": 23.45
           }
         }
       }
@@ -3158,6 +3238,91 @@
             "hdd": 20.23,
             "cdd": 0.0,
             "tdd": 20.23
+          }
+        }
+      },
+      {
+        "fetched_utc": "2026-12-14T21:42:21Z",
+        "series": {
+          "2026-12-14": {
+            "hdd": 17.13,
+            "cdd": 0.0,
+            "tdd": 17.13
+          },
+          "2026-12-15": {
+            "hdd": 17.69,
+            "cdd": 0.0,
+            "tdd": 17.69
+          },
+          "2026-12-16": {
+            "hdd": 22.37,
+            "cdd": 0.0,
+            "tdd": 22.37
+          },
+          "2026-12-17": {
+            "hdd": 21.0,
+            "cdd": 0.07,
+            "tdd": 21.07
+          },
+          "2026-12-18": {
+            "hdd": 20.46,
+            "cdd": 0.11,
+            "tdd": 20.57
+          },
+          "2026-12-19": {
+            "hdd": 21.56,
+            "cdd": 0.25,
+            "tdd": 21.81
+          },
+          "2026-12-20": {
+            "hdd": 20.15,
+            "cdd": 0.11,
+            "tdd": 20.26
+          },
+          "2026-12-21": {
+            "hdd": 17.47,
+            "cdd": 0.0,
+            "tdd": 17.47
+          },
+          "2026-12-22": {
+            "hdd": 15.44,
+            "cdd": 0.07,
+            "tdd": 15.51
+          },
+          "2026-12-23": {
+            "hdd": 17.54,
+            "cdd": 0.0,
+            "tdd": 17.54
+          },
+          "2026-12-24": {
+            "hdd": 18.67,
+            "cdd": 0.0,
+            "tdd": 18.67
+          },
+          "2026-12-25": {
+            "hdd": 24.37,
+            "cdd": 0.0,
+            "tdd": 24.37
+          },
+          "2026-12-26": {
+            "hdd": 26.56,
+            "cdd": 0.0,
+            "tdd": 26.56
+          },
+          "2026-12-27": {
+            "hdd": 23.5,
+            "cdd": 0.0,
+            "tdd": 23.5
+          },
+          "2026-12-28": {
+            "hdd": 21.32,
+            "cdd": 0.0,
+            "tdd": 21.32
+          },
+          "2026-12-29": {
+            "hdd": 21.67,
+            "cdd": 0.08,
+            "tdd": 21.75
           }
         }
       }

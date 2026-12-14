@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797264600,
+  "last_bar_ts": 1797284400,
   "symbol": "USDMXN=X",
   "interval": "5m",
   "market": "USDMXN",
@@ -152,7 +152,7 @@
           "status": "open",
           "entry": 19.87700080871582,
           "entry_utc": "2026-12-14T15:00:00Z",
-          "bars": 15
+          "bars": 81
         }
       ],
       "skipped": {
@@ -161,14 +161,14 @@
     }
   },
   "setup": {
-    "last_close": 19.841800689697266,
-    "last_candle_utc": "2026-12-14T16:10:00Z",
+    "last_close": 19.81800079345703,
+    "last_candle_utc": "2026-12-14T21:40:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 19.891 - waiting for the pullback",
+    "short": "pullback reached (extreme 19.839) - continuation if a candle closes below 19.801",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T16:10:00Z",
-  "updated_utc": "2026-12-14T16:10:25Z",
+  "last_candle_utc": "2026-12-14T21:40:00Z",
+  "updated_utc": "2026-12-14T21:42:21Z",
   "stats": {
     "filtered": {
       "closed": 1,

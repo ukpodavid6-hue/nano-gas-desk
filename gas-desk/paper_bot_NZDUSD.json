@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797264300,
+  "last_bar_ts": 1797284100,
   "symbol": "NZDUSD=X",
   "interval": "5m",
   "market": "NZDUSD",
@@ -167,10 +167,15 @@
           "stop": 0.5375,
           "target": 0.5351,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 0.536912739276886,
           "entry_utc": "2026-12-14T10:35:00Z",
-          "bars": 67
+          "bars": 79,
+          "exit": 0.5351,
+          "exit_utc": "2026-12-14T17:05:00Z",
+          "how": "target",
+          "r": 3.087,
+          "usd_per_micro": 1.81
         }
       ],
       "skipped": {
@@ -179,14 +184,14 @@
     }
   },
   "setup": {
-    "last_close": 0.5355899333953857,
-    "last_candle_utc": "2026-12-14T16:05:00Z",
+    "last_close": 0.5348451733589172,
+    "last_candle_utc": "2026-12-14T21:35:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 0.536 - waiting for the pullback",
+    "short": "pullback reached (extreme 0.535) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T16:05:00Z",
-  "updated_utc": "2026-12-14T16:10:25Z",
+  "last_candle_utc": "2026-12-14T21:35:00Z",
+  "updated_utc": "2026-12-14T21:42:21Z",
   "stats": {
     "filtered": {
       "closed": 1,
@@ -209,17 +214,17 @@
       ]
     },
     "all": {
-      "closed": 7,
-      "open": 1,
+      "closed": 8,
+      "open": 0,
       "skipped": {
         "already in a trade": 2
       },
-      "win_rate": 28.6,
-      "avg_r": -0.213,
-      "total_r": -1.49,
+      "win_rate": 37.5,
+      "avg_r": 0.2,
+      "total_r": 1.6,
       "max_dd_r": 4.09,
-      "profit_factor": 0.71,
-      "usd_per_micro": 1.8,
+      "profit_factor": 1.31,
+      "usd_per_micro": 3.61,
       "curve": [
         [
           "2026-12-10T00:40:00Z",
@@ -248,6 +253,10 @@
         [
           "2026-12-14T07:15:00Z",
           -1.488
+        ],
+        [
+          "2026-12-14T17:05:00Z",
+          1.599
         ]
       ]
     }

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797264071,
+  "last_bar_ts": 1797283972,
   "symbol": "RTY=F",
   "interval": "5m",
   "market": "RTY",
@@ -76,10 +76,15 @@
           "stop": 2634.5396,
           "target": 2717.5207,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 2662.5,
           "entry_utc": "2026-12-11T15:35:00Z",
-          "bars": 283
+          "bars": 288,
+          "exit": 2671.300048828125,
+          "exit_utc": "2026-12-14T16:25:00Z",
+          "how": "time",
+          "r": 0.315,
+          "usd_per_micro": 44.0
         }
       ],
       "skipped": {
@@ -88,14 +93,14 @@
     }
   },
   "setup": {
-    "last_close": 2672.699951171875,
-    "last_candle_utc": "2026-12-14T16:01:11Z",
+    "last_close": 2652.39990234375,
+    "last_candle_utc": "2026-12-14T21:32:52Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 2674.800 - waiting for the pullback",
+    "short": "pullback reached (extreme 2652.500) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T16:01:11Z",
-  "updated_utc": "2026-12-14T16:10:25Z",
+  "last_candle_utc": "2026-12-14T21:32:52Z",
+  "updated_utc": "2026-12-14T21:42:21Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -106,17 +111,17 @@
       }
     },
     "all": {
-      "closed": 3,
-      "open": 1,
+      "closed": 4,
+      "open": 0,
       "skipped": {
         "already in a trade": 8
       },
-      "win_rate": 66.7,
-      "avg_r": 1.154,
-      "total_r": 3.46,
+      "win_rate": 75.0,
+      "avg_r": 0.945,
+      "total_r": 3.78,
       "max_dd_r": 1.0,
-      "profit_factor": 4.46,
-      "usd_per_micro": 123.54,
+      "profit_factor": 4.78,
+      "usd_per_micro": 167.54,
       "curve": [
         [
           "2026-12-10T13:30:00Z",
@@ -129,6 +134,10 @@
         [
           "2026-12-11T08:25:00Z",
           3.463
+        ],
+        [
+          "2026-12-14T16:25:00Z",
+          3.778
         ]
       ]
     }
