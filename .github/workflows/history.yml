@@ -1,5 +1,5 @@
 # Strategy backtest on demand: brain-filtered ICC on every market over the last 30, 90 and 365 days.
-# Your MT5 markets use a full year of 5-minute candles from Dukascopy (first run downloads ~9,500 days).
+# Your MT5 markets use a full year of 5-minute candles from Dukascopy (first run downloads ~8,000 days slowly, ~45 min; later runs reuse them).
 # Rebuilds each past day's call from the data known that day. Writes gas-desk/history.json.
 name: strategy backtest
 on:
@@ -12,11 +12,11 @@ concurrency:
 jobs:
   history:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v5
       - name: Reuse Dukascopy days downloaded before
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: ~/duka-cache
           key: duka-${{ github.run_id }}
@@ -25,6 +25,12 @@ jobs:
         env:
           NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
         run: python3 -u scripts/history.py run
+      - name: Keep the downloaded days for next time (even if the run stopped)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ~/duka-cache
+          key: duka-${{ github.run_id }}
       - name: Save results to the repo
         run: |
           git config user.name "gas-desk-worker"

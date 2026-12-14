@@ -15,6 +15,7 @@ import math
 import os
 import struct
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -29,6 +30,31 @@ for _p in ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD", "USDCHF", "NZDUSD",
     INSTRUMENT[_p] = _p
 REC = struct.Struct(">iiiiif")
 CACHE = os.environ.get("DUKA_CACHE") or os.path.join(os.path.expanduser("~"), "duka-cache")
+GAP = float(os.environ.get("DUKA_GAP", "0.3"))       # seconds between requests: Dukascopy answers 429 if rushed
+_lock, _last = threading.Lock(), [0.0]
+
+
+class Unavailable(Exception):
+    pass
+
+
+def _polite_get(url):
+    """One request at a time with a gap; on 429/5xx wait longer and try again."""
+    for attempt in range(7):
+        with _lock:
+            wait = _last[0] + GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _last[0] = time.time()
+        try:
+            return http_get(url, binary=True, timeout=40, retries=0)
+        except DeskError as e:
+            msg = str(e)
+            if "HTTP 404" in msg:
+                return b""
+            if attempt == 6:
+                raise Unavailable(msg)
+            time.sleep((20 if "HTTP 429" in msg else 5) * (attempt + 1))
 
 
 def _day_raw(inst, day):
@@ -37,13 +63,7 @@ def _day_raw(inst, day):
     if os.path.exists(path):
         with open(path, "rb") as f:
             return f.read()
-    try:
-        data = http_get(FEED % (inst, day.year, day.month - 1, day.day), binary=True, timeout=40, retries=4)
-    except DeskError as e:
-        if "HTTP 404" in str(e):
-            data = b""
-        else:
-            raise
+    data = _polite_get(FEED % (inst, day.year, day.month - 1, day.day))
     if day < utcnow().date() - dt.timedelta(days=1):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path + ".part", "wb") as f:
@@ -53,7 +73,12 @@ def _day_raw(inst, day):
 
 
 def _day_minutes(inst, day):
-    raw = _day_raw(inst, day)
+    if day.weekday() == 5 and inst != "BTCUSD":      # markets shut all Saturday
+        return []
+    try:
+        raw = _day_raw(inst, day)
+    except Unavailable:
+        return None
     if not raw:
         return []
     try:
@@ -84,7 +109,7 @@ def _scale(minutes, ref_price):
     return float(10 ** k)
 
 
-def bars_5m(code, days, ref_price, workers=12, end=None):
+def bars_5m(code, days, ref_price, workers=3, end=None):
     """5-minute candles (t, open, high, low, close) for the last `days` days, through yesterday."""
     inst = INSTRUMENT.get(code)
     if not inst:
@@ -93,7 +118,10 @@ def bars_5m(code, days, ref_price, workers=12, end=None):
     span = [end - dt.timedelta(days=i) for i in range(days - 1, -1, -1)]
     with ThreadPoolExecutor(workers) as pool:
         per_day = list(pool.map(lambda d: _day_minutes(inst, d), span))
-    minutes = [m for day in per_day for m in day]
+    missing = sum(1 for d in per_day if d is None)
+    if missing > days * 0.03:
+        raise DeskError("Dukascopy refused %d of %d days for %s" % (missing, days, inst))
+    minutes = [m for day in per_day if day for m in day]
     if len(minutes) < 1000:
         raise DeskError("Dukascopy had only %d minutes for %s" % (len(minutes), inst))
     k = _scale(minutes, ref_price)

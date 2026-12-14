@@ -113,7 +113,9 @@ FX_COT = {"EUR": ("099741", "EURO FX"), "GBP": ("096742", "BRITISH POUND"), "JPY
           "CHF": ("092741", "SWISS FRANC"), "CAD": ("090741", "CANADIAN DOLLAR"), "AUD": ("232741", "AUSTRALIAN DOLLAR"),
           "NZD": ("112741", "NZ DOLLAR"), "MXN": ("095741", "MEXICAN PESO"), "ZAR": ("122741", "SO AFRICAN RAND")}
 FX_2Y = {"USD": "fred:DGS2", "EUR": "ecb", "CAD": "boc"}            # 2-year government yields we can read for free
-FX_5Y = {"USD": "fred:DGS5", "EUR": "ecb5", "GBP": "boe"}           # 5-year: the Bank of England publishes no daily 2-year
+# 5-year yields, for pairs without a free daily 2-year. The Bank of England's database (IUDSNZC, boe_5y below)
+# refuses automated downloads (HTTP 403), so "GBP": "boe" stays off until there is a source it allows.
+FX_5Y = {"USD": "fred:DGS5", "EUR": "ecb5"}
 FX_HAVEN = {"JPY": 1, "CHF": 1, "AUD": -1, "NZD": -1, "CAD": -1, "MXN": -1, "ZAR": -1, "NGN": -1}
 FX_COMMODITY = {"CAD": ("CL=F", "crude oil"), "NGN": ("CL=F", "crude oil"), "AUD": ("HG=F", "copper"),
                 "ZAR": ("GC=F", "gold")}
