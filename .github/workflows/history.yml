@@ -1,0 +1,29 @@
+# Strategy backtest on demand: brain-filtered ICC on every market over the last 30, 90 and 365 days.
+# Rebuilds each past day's call from the data known that day. Writes gas-desk/history.json.
+name: strategy backtest
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: gas-desk
+  cancel-in-progress: false
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - name: Backtest every market
+        env:
+          NANO_GAS_DESK: ${{ github.workspace }}/gas-desk
+        run: python3 -u scripts/history.py run
+      - name: Save results to the repo
+        run: |
+          git config user.name "gas-desk-worker"
+          git config user.email "gas-desk-worker@users.noreply.github.com"
+          git add gas-desk
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "strategy backtest $(date -u +%Y-%m-%d)"
+          git pull -q --rebase -X theirs || true
+          git push -q
