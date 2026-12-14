@@ -192,10 +192,10 @@ def daily_calls(code, data, first_day, last_day):
 
 
 def _pack(trades):
-    """Compact trade rows: [entry_utc_s, side(1/-1), entry, stop, target, exit_utc_s, exit, r, how]."""
+    """Compact trade rows: [entry_utc_s, side(1/-1), entry, stop, target, exit_utc_s, exit, r, how (stop/target/time)]."""
     g = lambda x: float("%.7g" % x)
     return [[int(t["entry_time"]), 1 if t["side"] == "long" else -1, g(t["entry"]), g(t["stop"]), g(t["target"]),
-             int(t["exit_time"]), g(t["exit"]), t["r"], t["how"][0]] for t in trades]
+             int(t["exit_time"]), g(t["exit"]), t["r"], t["how"]] for t in trades]
 
 
 def backtest(code, data, calls, interval, days, now, keep=None):
