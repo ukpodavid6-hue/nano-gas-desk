@@ -56,7 +56,7 @@ class HistCtx(object):
         self.now = dt.datetime.combine(day, dt.time(6, 0))
         self._known = (day - dt.timedelta(days=1)).isoformat()
         self._fred_known = (day - dt.timedelta(days=2)).isoformat()
-        self._eia_known = (day - dt.timedelta(days=5)).isoformat()
+        self._eia_known = (day - dt.timedelta(days=6)).isoformat()      # Friday's week, out the next Wednesday
         return self
 
     def daily(self, symbol):
@@ -97,7 +97,7 @@ def _cot_known(cot, day):
     """CFTC rows as known on `day` (reports come out 3 days after their date). Same for every market."""
     if day in _COT_DAY:
         return _COT_DAY[day]
-    last_ok = (day - dt.timedelta(days=3)).isoformat()
+    last_ok = (day - dt.timedelta(days=4)).isoformat()                  # Tuesday's report, out on Friday
     out = {}
     for k, rows in cot.items():
         dates = _KEYS.get(id(rows))
@@ -191,7 +191,14 @@ def daily_calls(code, data, first_day, last_day):
     return calls
 
 
-def backtest(code, data, calls, interval, days, now):
+def _pack(trades):
+    """Compact trade rows: [entry_utc_s, side(1/-1), entry, stop, target, exit_utc_s, exit, r, how]."""
+    g = lambda x: float("%.7g" % x)
+    return [[int(t["entry_time"]), 1 if t["side"] == "long" else -1, g(t["entry"]), g(t["stop"]), g(t["target"]),
+             int(t["exit_time"]), g(t["exit"]), t["r"], t["how"][0]] for t in trades]
+
+
+def backtest(code, data, calls, interval, days, now, keep=None):
     bars = data["bars"].get((code, interval))
     if not bars:
         return None
@@ -209,8 +216,11 @@ def backtest(code, data, calls, interval, days, now):
         raw.append(dict(s))
         if calls.get(when.date().isoformat()) == s["side"]:
             filtered.append(dict(s))
-    return {"strategy": icc.stats(icc.simulate(bars, filtered, p)),
-            "raw_icc": icc.stats(icc.simulate(bars, raw, p)),
+    tf, tr = icc.simulate(bars, filtered, p), icc.simulate(bars, raw, p)
+    if keep is not None:
+        keep[interval] = {"strategy": _pack(tf), "raw": _pack(tr)}
+    return {"strategy": icc.stats(tf),
+            "raw_icc": icc.stats(tr),
             "candles": interval,
             "from": iso(icc.from_ts(max(bars[0][0], start))), "to": iso(icc.from_ts(bars[-1][0]))}
 
@@ -229,8 +239,24 @@ def run(only=None, now=None, quiet=False):
             calls = daily_calls(c, data, first_day, now.date())
             row = {"name": M.MARKETS[c]["name"], "sector": M.MARKETS[c].get("sector"),
                    "call_days": {b: sum(1 for v in calls.values() if v == b) for b in ("long", "short", "none")}}
+            keep = {}
             for label, days, interval in PERIODS:
-                row[label] = backtest(c, data, calls, interval, days, now)
+                row[label] = backtest(c, data, calls, interval, days, now,
+                                      keep if label in ("30d", "365d") else None)
+            row["trades"] = keep
+            m = M.MARKETS[c]
+            if "fx" in m:
+                try:
+                    ctx = HistCtx(data).at(now.date() + dt.timedelta(days=1))
+                    row["usd_per_point_lot"] = round(100000 * B.usd_value(ctx, m["fx"][1]), 4)
+                except DeskError:
+                    pass
+            row["decimals"] = m.get("decimals", 2)
+            row["unit"] = m.get("unit")
+            row["micro"] = m.get("micro")
+            dropped = [d for d in M.MARKETS[c].get("drivers", []) if d.startswith("crop:")]
+            if dropped or m.get("brain") == "gas":
+                row["replay_note"] = "weather clue can't be replayed, so this test uses trend + funds only"
             out[c] = row
             if not quiet:
                 s = row["365d"]["strategy"] if row.get("365d") else {}
