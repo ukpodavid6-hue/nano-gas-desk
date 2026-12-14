@@ -31,7 +31,9 @@ import dukascopy
 
 PERIODS = [("30d", 30, "5m"), ("90d", 90, "1h"), ("365d", 365, "1h")]
 HOLD = {"5m": 288, "1h": 72, "duka5m": 288}
-DUKA_DAYS = int(os.environ.get("DUKA_DAYS", "368"))
+# Dukascopy throttles GitHub's servers to a trickle (429 on almost every request), so it is off unless asked
+# for, e.g. DUKA_DAYS=368 when running from a home connection.
+DUKA_DAYS = int(os.environ.get("DUKA_DAYS", "0"))
 EXTRA_DAILY = ["DX-Y.NYB", "^VIX", "CL=F", "HG=F", "GC=F", "ZC=F"]
 FRED_SERIES = ["DFII10", "DGS10", "DGS2", "DGS5", "T10YIE"]
 NG_REPLAY = {"drivers": ["trend", "cot"], "cot": ("disagg", "023651", "NAT GAS")}
@@ -128,7 +130,7 @@ def fetch_all(codes, now):
             data["fred"][f] = M.fred(f, days=820)
         except DeskError as e:
             print("  ! FRED %s: %s" % (f, e), flush=True)
-    for key, fn in (("ecb2y", M.ecb_2y), ("boc2y", M.boc_2y), ("ecb5y", M.ecb_5y), ("boe5y", M.boe_5y)):
+    for key, fn in (("ecb2y", M.ecb_2y), ("boc2y", M.boc_2y), ("ecb5y", M.ecb_5y)):
         try:
             data[key] = fn(days=820)
         except DeskError as e:
@@ -172,7 +174,7 @@ def fetch_all(codes, now):
             time.sleep(0.2)
     t0 = time.time()
     for c in codes:
-        if c not in dukascopy.INSTRUMENT:
+        if not DUKA_DAYS or c not in dukascopy.INSTRUMENT:
             continue
         closes = [v for _, v in data["daily"].get(M.MARKETS[c]["symbol"], [])[-60:]]
         ref = sorted(closes)[len(closes) // 2] if closes else None
