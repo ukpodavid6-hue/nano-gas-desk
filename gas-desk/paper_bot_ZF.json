@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797214336,
+  "last_bar_ts": 1797222502,
   "symbol": "ZF=F",
   "interval": "5m",
   "market": "ZF",
@@ -150,7 +150,7 @@
           "status": "open",
           "entry": 104.6953125,
           "entry_utc": "2026-12-13T23:25:00Z",
-          "bars": 35
+          "bars": 63
         }
       ],
       "skipped": {
@@ -160,13 +160,13 @@
   },
   "setup": {
     "last_close": 104.6953125,
-    "last_candle_utc": "2026-12-14T02:12:16Z",
+    "last_candle_utc": "2026-12-14T04:28:22Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 104.703) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 104.703) - continuation if a candle closes below 104.680",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T02:12:16Z",
-  "updated_utc": "2026-12-14T02:21:54Z",
+  "last_candle_utc": "2026-12-14T04:28:22Z",
+  "updated_utc": "2026-12-14T04:38:47Z",
   "stats": {
     "filtered": {
       "closed": 0,

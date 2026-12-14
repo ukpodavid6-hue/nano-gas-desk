@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797214800,
+  "last_bar_ts": 1797222900,
   "symbol": "EURAUD=X",
   "interval": "5m",
   "market": "EURAUD",
@@ -42,6 +42,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -2.44
+        },
+        {
+          "id": 3,
+          "side": "long",
+          "signal_utc": "2026-12-14T03:25:00Z",
+          "signal_price": 1.6562,
+          "stop": 1.6536,
+          "target": 1.6614,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 1.6561100482940674,
+          "entry_utc": "2026-12-14T03:30:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -98,27 +111,27 @@
           "status": "open",
           "entry": 1.654729962348938,
           "entry_utc": "2026-12-11T15:25:00Z",
-          "bars": 115
+          "bars": 142
         }
       ],
       "skipped": {
-        "already in a trade": 3
+        "already in a trade": 4
       }
     }
   },
   "setup": {
-    "last_close": 1.6550300121307373,
-    "last_candle_utc": "2026-12-14T02:20:00Z",
-    "long": "indication at 1.654 - waiting for the pullback",
-    "short": "pullback reached (extreme 1.657) - continuation if a candle closes below 1.651",
+    "last_close": 1.6562299728393555,
+    "last_candle_utc": "2026-12-14T04:35:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 1.657) - continuation if a candle closes below 1.655",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T02:20:00Z",
-  "updated_utc": "2026-12-14T02:21:54Z",
+  "last_candle_utc": "2026-12-14T04:35:00Z",
+  "updated_utc": "2026-12-14T04:38:47Z",
   "stats": {
     "filtered": {
       "closed": 2,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 3,
         "against the desk's call": 1
@@ -144,7 +157,7 @@
       "closed": 2,
       "open": 1,
       "skipped": {
-        "already in a trade": 3
+        "already in a trade": 4
       },
       "win_rate": 0.0,
       "avg_r": -1.0,

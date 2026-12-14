@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797214800,
+  "last_bar_ts": 1797222900,
   "symbol": "EURJPY=X",
   "interval": "5m",
   "market": "EURJPY",
@@ -133,21 +133,21 @@
           "status": "open",
           "entry": 173.9949951171875,
           "entry_utc": "2026-12-14T01:50:00Z",
-          "bars": 7
+          "bars": 34
         }
       ],
       "skipped": {}
     }
   },
   "setup": {
-    "last_close": 174.0019989013672,
-    "last_candle_utc": "2026-12-14T02:20:00Z",
+    "last_close": 174.10299682617188,
+    "last_candle_utc": "2026-12-14T04:35:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 174.047) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 174.150) - continuation if a candle closes below 173.907",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T02:20:00Z",
-  "updated_utc": "2026-12-14T02:21:54Z",
+  "last_candle_utc": "2026-12-14T04:35:00Z",
+  "updated_utc": "2026-12-14T04:38:47Z",
   "stats": {
     "filtered": {
       "closed": 1,

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797214500,
+  "last_bar_ts": 1797222900,
   "symbol": "AUDUSD=X",
   "interval": "5m",
   "market": "AUDUSD",
@@ -72,7 +72,7 @@
           "status": "open",
           "entry": 0.6523157358169556,
           "entry_utc": "2026-12-11T20:10:00Z",
-          "bars": 64
+          "bars": 92
         }
       ],
       "skipped": {
@@ -183,7 +183,7 @@
           "status": "open",
           "entry": 0.6523157358169556,
           "entry_utc": "2026-12-11T20:10:00Z",
-          "bars": 64
+          "bars": 92
         }
       ],
       "skipped": {
@@ -192,14 +192,14 @@
     }
   },
   "setup": {
-    "last_close": 0.6514658331871033,
-    "last_candle_utc": "2026-12-14T02:15:00Z",
+    "last_close": 0.6517630219459534,
+    "last_candle_utc": "2026-12-14T04:35:00Z",
     "long": "waiting for a bullish indication",
     "short": "indication at 0.652 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T02:15:00Z",
-  "updated_utc": "2026-12-14T02:21:54Z",
+  "last_candle_utc": "2026-12-14T04:35:00Z",
+  "updated_utc": "2026-12-14T04:38:47Z",
   "stats": {
     "filtered": {
       "closed": 3,

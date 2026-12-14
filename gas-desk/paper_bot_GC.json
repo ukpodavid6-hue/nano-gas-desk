@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797214337,
+  "last_bar_ts": 1797222543,
   "symbol": "GC=F",
   "interval": "5m",
   "market": "GC",
@@ -24,6 +24,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -293.7
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-14T03:25:00Z",
+          "signal_price": 3727.6001,
+          "stop": 3745.5294,
+          "target": 3691.7416,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3728.10009765625,
+          "entry_utc": "2026-12-14T03:30:00Z",
+          "bars": 13
         }
       ],
       "skipped": {
@@ -86,6 +99,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -293.7
+        },
+        {
+          "id": 4,
+          "side": "short",
+          "signal_utc": "2026-12-14T03:25:00Z",
+          "signal_price": 3727.6001,
+          "stop": 3745.5294,
+          "target": 3691.7416,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3728.10009765625,
+          "entry_utc": "2026-12-14T03:30:00Z",
+          "bars": 13
         }
       ],
       "skipped": {
@@ -94,18 +120,18 @@
     }
   },
   "setup": {
-    "last_close": 3731.5,
-    "last_candle_utc": "2026-12-14T02:12:17Z",
+    "last_close": 3725.300048828125,
+    "last_candle_utc": "2026-12-14T04:29:03Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 3738.100 - waiting for the pullback",
+    "short": "pullback reached (extreme 3726.100) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T02:12:17Z",
-  "updated_utc": "2026-12-14T02:21:54Z",
+  "last_candle_utc": "2026-12-14T04:29:03Z",
+  "updated_utc": "2026-12-14T04:38:47Z",
   "stats": {
     "filtered": {
       "closed": 1,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 5,
         "already in a trade": 2
@@ -125,7 +151,7 @@
     },
     "all": {
       "closed": 3,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 5
       },
