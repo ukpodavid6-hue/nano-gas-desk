@@ -116,6 +116,31 @@ def _ecb():
     return "\n".join(lines) + "\n"
 
 
+def _duka(path):
+    """A day of fake Dukascopy 1-minute BID candles, LZMA-packed like the real files."""
+    import lzma, struct, dukascopy, markets
+    _, _, inst, y, m, d, _ = path.split("/")
+    day = dt.date(int(y), int(m) + 1, int(d))
+    code = {v: k for k, v in dukascopy.INSTRUMENT.items()}[inst]
+    if day.weekday() >= 5 and code != "BTC":
+        return b""
+    base = BASE_PX.get(markets.MARKETS[code]["symbol"], 100.0)
+    pts = 10 ** 3 if base >= 20 else 10 ** 5
+    r, px, buf = random.Random(_seed(inst + day.isoformat())), base, bytearray()
+    for minute in range(1440):
+        o = px
+        px *= 1 + r.gauss(0, 0.0006)
+        hi, lo = max(o, px) * (1 + abs(r.gauss(0, 0.0002))), min(o, px) * (1 - abs(r.gauss(0, 0.0002)))
+        vol = 0.0 if minute % 97 == 0 else 1.5
+        buf += struct.pack(">iiiiif", minute * 60, round(o * pts), round(px * pts), round(lo * pts), round(hi * pts), vol)
+    return lzma.compress(bytes(buf), format=lzma.FORMAT_ALONE)
+
+
+def _boe():
+    r, pts = _walk("boe5y", 1.0, 270, 0.01)
+    return "DATE,IUDSNZC\n" + "".join("%s,%.4f\n" % (d.strftime("%d %b %Y"), 3.9 * v) for d, v in pts)
+
+
 def _boc():
     r, pts = _walk("boc2y", 1.0, 270, 0.01)
     return json.dumps({"observations": [{"d": d.isoformat(), "BD.CDN.2YR.DQ.YLD": {"v": "%.2f" % (2.8 * v)}}
@@ -221,6 +246,10 @@ def answer(url, binary=False, **kw):
         return _boc()
     if u.netloc == "data-api.ecb.europa.eu":
         return _ecb()
+    if u.netloc == "www.bankofengland.co.uk":
+        return _boe()
+    if u.netloc == "datafeed.dukascopy.com":
+        return _duka(u.path)
     if "eia.gov" in u.netloc and "/dnav/pet/" in u.path:
         return _crude_html()
     if "finance.yahoo.com" in u.netloc and q.get("interval") == "1d":

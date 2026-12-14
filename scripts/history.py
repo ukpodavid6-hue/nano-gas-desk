@@ -18,6 +18,7 @@ gas uses trend + funds here, and grains/softs use trend + funds only.
 import argparse
 import bisect
 import datetime as dt
+import os
 import sys
 import time
 
@@ -26,11 +27,13 @@ import brains as B
 import icc
 import markets as M
 import paper_bot
+import dukascopy
 
 PERIODS = [("30d", 30, "5m"), ("90d", 90, "1h"), ("365d", 365, "1h")]
-HOLD = {"5m": 288, "1h": 72}
+HOLD = {"5m": 288, "1h": 72, "duka5m": 288}
+DUKA_DAYS = int(os.environ.get("DUKA_DAYS", "368"))
 EXTRA_DAILY = ["DX-Y.NYB", "^VIX", "CL=F", "HG=F", "GC=F", "ZC=F"]
-FRED_SERIES = ["DFII10", "DGS10", "DGS2", "T10YIE"]
+FRED_SERIES = ["DFII10", "DGS10", "DGS2", "DGS5", "T10YIE"]
 NG_REPLAY = {"drivers": ["trend", "cot"], "cot": ("disagg", "023651", "NAT GAS")}
 
 
@@ -75,7 +78,7 @@ class HistCtx(object):
         return _cut(s, self._fred_known)
 
     def get(self, key, fn):
-        if key in ("ecb2y", "boc2y"):
+        if key in ("ecb2y", "boc2y", "ecb5y", "boe5y"):
             s = self.data.get(key)
             if not s:
                 raise DeskError("no %s history" % key)
@@ -125,7 +128,7 @@ def fetch_all(codes, now):
             data["fred"][f] = M.fred(f, days=820)
         except DeskError as e:
             print("  ! FRED %s: %s" % (f, e), flush=True)
-    for key, fn in (("ecb2y", M.ecb_2y), ("boc2y", M.boc_2y)):
+    for key, fn in (("ecb2y", M.ecb_2y), ("boc2y", M.boc_2y), ("ecb5y", M.ecb_5y), ("boe5y", M.boe_5y)):
         try:
             data[key] = fn(days=820)
         except DeskError as e:
@@ -167,6 +170,19 @@ def fetch_all(codes, now):
             except DeskError as e:
                 print("  ! %s %s: %s" % (c, interval, e), flush=True)
             time.sleep(0.2)
+    t0 = time.time()
+    for c in codes:
+        if c not in dukascopy.INSTRUMENT:
+            continue
+        closes = [v for _, v in data["daily"].get(M.MARKETS[c]["symbol"], [])[-60:]]
+        ref = sorted(closes)[len(closes) // 2] if closes else None
+        try:
+            bars = dukascopy.bars_5m(c, DUKA_DAYS, ref, end=(now - dt.timedelta(days=1)).date())
+            data["bars"][(c, "duka5m")] = bars
+            print("  %s: %d five-minute candles from Dukascopy (%.0fs so far)" % (c, len(bars), time.time() - t0),
+                  flush=True)
+        except (DeskError, OSError) as e:
+            print("  ! Dukascopy %s: %s (falling back to Yahoo)" % (c, e), flush=True)
     return data
 
 
@@ -240,9 +256,16 @@ def run(only=None, now=None, quiet=False):
             row = {"name": M.MARKETS[c]["name"], "sector": M.MARKETS[c].get("sector"),
                    "call_days": {b: sum(1 for v in calls.values() if v == b) for b in ("long", "short", "none")}}
             keep = {}
+            duka = (c, "duka5m") in data["bars"]
             for label, days, interval in PERIODS:
+                if duka:                                  # a full year of 5-minute candles: same as the add-on
+                    interval = "duka5m"
                 row[label] = backtest(c, data, calls, interval, days, now,
-                                      keep if label in ("30d", "365d") else None)
+                                      keep if label == "365d" or (label == "30d" and not duka) else None)
+            if duka:
+                keep["5m"] = keep.pop("duka5m")
+            row["long_candles"] = "5m" if duka else "1h"
+            row["prices"] = "Dukascopy spot" if duka else "Yahoo futures"
             row["trades"] = keep
             m = M.MARKETS[c]
             if "fx" in m:

@@ -103,28 +103,33 @@ def d_dollar(m, ctx):
     return 0, "US dollar steady (%+.1f%% in 2 weeks)" % ch
 
 
-def _y2(ctx, ccy):
-    src = M.FX_2Y[ccy]
+def _y2(ctx, ccy, years=2):
+    src = (M.FX_2Y if years == 2 else M.FX_5Y)[ccy]
     if src.startswith("fred:"):
         return ctx.fred(src[5:])
     if src == "ecb":
         return ctx.get("ecb2y", M.ecb_2y)
+    if src == "ecb5":
+        return ctx.get("ecb5y", M.ecb_5y)
+    if src == "boe":
+        return ctx.get("boe5y", M.boe_5y)
     return ctx.get("boc2y", M.boc_2y)
 
 
 def d_rate_gap(m, ctx):
     base, quote = m.get("fx", ("EUR", "USD"))
-    b, q = dict(_y2(ctx, base)), dict(_y2(ctx, quote))
+    years = 2 if base in M.FX_2Y and quote in M.FX_2Y else 5
+    b, q = dict(_y2(ctx, base, years)), dict(_y2(ctx, quote, years))
     days = sorted(set(b) & set(q))
     if len(days) < 25:
         raise DeskError("not enough overlapping %s/%s yield days" % (base, quote))
     gap_now = b[days[-1]] - q[days[-1]]
     ch = (gap_now - (b[days[-21]] - q[days[-21]])) * 100
     if ch >= 15:
-        return 1, "%s 2-year rates rose %.0f bp vs %s in a month: favours the %s" % (base, ch, quote, base)
+        return 1, "%s %d-year rates rose %.0f bp vs %s in a month: favours the %s" % (base, years, ch, quote, base)
     if ch <= -15:
-        return -1, "%s 2-year rates fell %.0f bp vs %s in a month: favours the %s" % (base, -ch, quote, quote)
-    return 0, "%s-vs-%s 2-year rate gap about steady (%+.0f bp in a month, now %+.2f pts)" % (base, quote, ch, gap_now)
+        return -1, "%s %d-year rates fell %.0f bp vs %s in a month: favours the %s" % (base, years, -ch, quote, quote)
+    return 0, "%s-vs-%s %d-year rate gap about steady (%+.0f bp in a month, now %+.2f pts)" % (base, quote, years, ch, gap_now)
 
 
 def _mood(ctx):

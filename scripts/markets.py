@@ -113,6 +113,7 @@ FX_COT = {"EUR": ("099741", "EURO FX"), "GBP": ("096742", "BRITISH POUND"), "JPY
           "CHF": ("092741", "SWISS FRANC"), "CAD": ("090741", "CANADIAN DOLLAR"), "AUD": ("232741", "AUSTRALIAN DOLLAR"),
           "NZD": ("112741", "NZ DOLLAR"), "MXN": ("095741", "MEXICAN PESO"), "ZAR": ("122741", "SO AFRICAN RAND")}
 FX_2Y = {"USD": "fred:DGS2", "EUR": "ecb", "CAD": "boc"}            # 2-year government yields we can read for free
+FX_5Y = {"USD": "fred:DGS5", "EUR": "ecb5", "GBP": "boe"}           # 5-year: the Bank of England publishes no daily 2-year
 FX_HAVEN = {"JPY": 1, "CHF": 1, "AUD": -1, "NZD": -1, "CAD": -1, "MXN": -1, "ZAR": -1, "NGN": -1}
 FX_COMMODITY = {"CAD": ("CL=F", "crude oil"), "NGN": ("CL=F", "crude oil"), "AUD": ("HG=F", "copper"),
                 "ZAR": ("GC=F", "gold")}
@@ -124,7 +125,7 @@ FX_PAIRS = ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD", "USDCHF", "NZDUSD"
 def _fx(pair):
     base, quote = pair[:3], pair[3:]
     drivers = []
-    if base in FX_2Y and quote in FX_2Y:
+    if (base in FX_2Y and quote in FX_2Y) or (base in FX_5Y and quote in FX_5Y):
         drivers.append("rate_gap")
     if FX_HAVEN.get(base, 0) != FX_HAVEN.get(quote, 0):
         drivers.append("fx_risk")
@@ -206,9 +207,10 @@ def fred(series, days=400):
 ECB_2Y = "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y"
 
 
-def ecb_2y(days=400):
+def ecb_2y(days=400, tenor="2Y"):
     start = (utcnow().date() - dt.timedelta(days=days)).isoformat()
-    text = http_get(ECB_2Y + "?" + urllib.parse.urlencode({"format": "csvdata", "startPeriod": start}),
+    text = http_get(ECB_2Y.replace("SR_2Y", "SR_" + tenor) + "?" +
+                    urllib.parse.urlencode({"format": "csvdata", "startPeriod": start}),
                     headers={"Accept": "text/csv"}, timeout=60)
     rows = list(csv.DictReader(io.StringIO(text)))
     out = []
@@ -218,7 +220,34 @@ def ecb_2y(days=400):
         except (KeyError, TypeError, ValueError):
             continue
     if len(out) < 20:
-        raise DeskError("ECB 2-year yield returned too little data")
+        raise DeskError("ECB %s yield returned too little data" % tenor)
+    return sorted(out)
+
+
+def ecb_5y(days=400):
+    return ecb_2y(days, "5Y")
+
+
+BOE_CSV = "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp"
+
+
+def boe_5y(days=400):
+    """UK 5-year nominal zero-coupon gilt yield, daily (Bank of England series IUDSNZC)."""
+    start = utcnow().date() - dt.timedelta(days=days)
+    q = {"csv.x": "yes", "Datefrom": start.strftime("%d/%b/%Y"), "Dateto": "now", "SeriesCodes": "IUDSNZC",
+         "CSVF": "TN", "UsingCodes": "Y", "VPD": "Y", "VFD": "N"}
+    text = http_get(BOE_CSV + "?" + urllib.parse.urlencode(q), headers={"Accept": "text/csv"}, timeout=60)
+    out = []
+    for r in csv.reader(io.StringIO(text)):
+        if len(r) < 2:
+            continue
+        try:
+            day = dt.datetime.strptime(r[0].strip(), "%d %b %Y").date()
+            out.append((day.isoformat(), float(r[1])))
+        except ValueError:
+            continue
+    if len(out) < 20:
+        raise DeskError("Bank of England 5-year yield returned too little data")
     return sorted(out)
 
 
