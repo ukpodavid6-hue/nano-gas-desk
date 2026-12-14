@@ -1,0 +1,4148 @@
+{
+  "run_utc": "2026-12-14T16:29:45Z",
+  "periods": [
+    "30d",
+    "90d",
+    "365d"
+  ],
+  "notes": {
+    "30d": "5-minute candles, held up to 24h",
+    "90d": "1-hour candles, held up to 72h",
+    "365d": "1-hour candles, held up to 72h",
+    "not_replayed": "forecast weather (gas model runs, crop outlooks)"
+  },
+  "markets": {
+    "NG": {
+      "name": "Natural gas",
+      "sector": "Energy",
+      "call_days": {
+        "long": 46,
+        "short": 0,
+        "none": 215
+      },
+      "30d": {
+        "strategy": {
+          "trades": 22,
+          "win_rate": 45.5,
+          "avg_r": 0.356,
+          "total_r": 7.83,
+          "profit_factor": 1.61,
+          "max_drawdown_r": 3.64,
+          "targets": 10,
+          "stops": 11,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 35,
+          "win_rate": 40.0,
+          "avg_r": 0.163,
+          "total_r": 5.71,
+          "profit_factor": 1.25,
+          "max_drawdown_r": 9.59,
+          "targets": 14,
+          "stops": 20,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:40Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 83.3,
+          "avg_r": 1.178,
+          "total_r": 7.07,
+          "profit_factor": 7.01,
+          "max_drawdown_r": 1.18,
+          "targets": 4,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 40.0,
+          "avg_r": 0.068,
+          "total_r": 1.02,
+          "profit_factor": 1.11,
+          "max_drawdown_r": 4.0,
+          "targets": 5,
+          "stops": 9,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 83.3,
+          "avg_r": 1.178,
+          "total_r": 7.07,
+          "profit_factor": 7.01,
+          "max_drawdown_r": 1.18,
+          "targets": 4,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 60,
+          "win_rate": 25.0,
+          "avg_r": -0.281,
+          "total_r": -16.86,
+          "profit_factor": 0.6,
+          "max_drawdown_r": 21.88,
+          "targets": 12,
+          "stops": 40,
+          "timeouts": 8
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "CL": {
+      "name": "Crude oil (WTI)",
+      "sector": "Energy",
+      "call_days": {
+        "long": 72,
+        "short": 19,
+        "none": 170
+      },
+      "30d": {
+        "strategy": {
+          "trades": 15,
+          "win_rate": 46.7,
+          "avg_r": 0.417,
+          "total_r": 6.25,
+          "profit_factor": 1.78,
+          "max_drawdown_r": 4.04,
+          "targets": 7,
+          "stops": 8,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 46,
+          "win_rate": 45.7,
+          "avg_r": 0.365,
+          "total_r": 16.77,
+          "profit_factor": 1.67,
+          "max_drawdown_r": 5.13,
+          "targets": 20,
+          "stops": 25,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:38Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 33.3,
+          "avg_r": -0.005,
+          "total_r": -0.03,
+          "profit_factor": 0.99,
+          "max_drawdown_r": 3.0,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 42.9,
+          "avg_r": 0.075,
+          "total_r": 1.04,
+          "profit_factor": 1.13,
+          "max_drawdown_r": 4.96,
+          "targets": 4,
+          "stops": 8,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 17,
+          "win_rate": 47.1,
+          "avg_r": 0.276,
+          "total_r": 4.69,
+          "profit_factor": 1.52,
+          "max_drawdown_r": 3.0,
+          "targets": 6,
+          "stops": 9,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 57,
+          "win_rate": 43.9,
+          "avg_r": 0.051,
+          "total_r": 2.92,
+          "profit_factor": 1.09,
+          "max_drawdown_r": 5.02,
+          "targets": 14,
+          "stops": 32,
+          "timeouts": 11
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "BZ": {
+      "name": "Brent crude",
+      "sector": "Energy",
+      "call_days": {
+        "long": 71,
+        "short": 19,
+        "none": 171
+      },
+      "30d": {
+        "strategy": {
+          "trades": 14,
+          "win_rate": 35.7,
+          "avg_r": 0.04,
+          "total_r": 0.56,
+          "profit_factor": 1.06,
+          "max_drawdown_r": 3.0,
+          "targets": 5,
+          "stops": 9,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 43,
+          "win_rate": 30.2,
+          "avg_r": -0.11,
+          "total_r": -4.72,
+          "profit_factor": 0.84,
+          "max_drawdown_r": 9.0,
+          "targets": 13,
+          "stops": 30,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:40Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 60.0,
+          "avg_r": 0.361,
+          "total_r": 1.8,
+          "profit_factor": 1.9,
+          "max_drawdown_r": 2.0,
+          "targets": 1,
+          "stops": 2,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 19,
+          "win_rate": 42.1,
+          "avg_r": 0.075,
+          "total_r": 1.42,
+          "profit_factor": 1.13,
+          "max_drawdown_r": 7.37,
+          "targets": 5,
+          "stops": 11,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 15,
+          "win_rate": 66.7,
+          "avg_r": 0.529,
+          "total_r": 7.94,
+          "profit_factor": 2.55,
+          "max_drawdown_r": 2.42,
+          "targets": 4,
+          "stops": 4,
+          "timeouts": 7
+        },
+        "raw_icc": {
+          "trades": 58,
+          "win_rate": 36.2,
+          "avg_r": -0.061,
+          "total_r": -3.52,
+          "profit_factor": 0.9,
+          "max_drawdown_r": 15.9,
+          "targets": 12,
+          "stops": 33,
+          "timeouts": 13
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "HO": {
+      "name": "Heating oil (diesel)",
+      "sector": "Energy",
+      "call_days": {
+        "long": 105,
+        "short": 0,
+        "none": 156
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 38,
+          "win_rate": 47.4,
+          "avg_r": 0.329,
+          "total_r": 12.5,
+          "profit_factor": 1.62,
+          "max_drawdown_r": 4.61,
+          "targets": 17,
+          "stops": 20,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:38Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 0.0,
+          "avg_r": -1.0,
+          "total_r": -3.0,
+          "profit_factor": null,
+          "max_drawdown_r": 3.0,
+          "targets": 0,
+          "stops": 3,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 17,
+          "win_rate": 17.6,
+          "avg_r": -0.418,
+          "total_r": -7.11,
+          "profit_factor": 0.46,
+          "max_drawdown_r": 10.16,
+          "targets": 3,
+          "stops": 13,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 13,
+          "win_rate": 23.1,
+          "avg_r": -0.446,
+          "total_r": -5.8,
+          "profit_factor": 0.41,
+          "max_drawdown_r": 6.8,
+          "targets": 1,
+          "stops": 9,
+          "timeouts": 3
+        },
+        "raw_icc": {
+          "trades": 59,
+          "win_rate": 30.5,
+          "avg_r": -0.249,
+          "total_r": -14.68,
+          "profit_factor": 0.63,
+          "max_drawdown_r": 20.83,
+          "targets": 9,
+          "stops": 37,
+          "timeouts": 13
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "RB": {
+      "name": "Gasoline (RBOB)",
+      "sector": "Energy",
+      "call_days": {
+        "long": 72,
+        "short": 57,
+        "none": 132
+      },
+      "30d": {
+        "strategy": {
+          "trades": 12,
+          "win_rate": 50.0,
+          "avg_r": 0.467,
+          "total_r": 5.6,
+          "profit_factor": 1.93,
+          "max_drawdown_r": 4.0,
+          "targets": 6,
+          "stops": 6,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 43,
+          "win_rate": 44.2,
+          "avg_r": 0.287,
+          "total_r": 12.34,
+          "profit_factor": 1.5,
+          "max_drawdown_r": 6.0,
+          "targets": 18,
+          "stops": 24,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:37Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 33.3,
+          "avg_r": -0.196,
+          "total_r": -1.18,
+          "profit_factor": 0.71,
+          "max_drawdown_r": 4.0,
+          "targets": 1,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 21.4,
+          "avg_r": -0.386,
+          "total_r": -5.4,
+          "profit_factor": 0.47,
+          "max_drawdown_r": 8.16,
+          "targets": 2,
+          "stops": 10,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 19,
+          "win_rate": 52.6,
+          "avg_r": 0.332,
+          "total_r": 6.31,
+          "profit_factor": 1.7,
+          "max_drawdown_r": 5.0,
+          "targets": 7,
+          "stops": 9,
+          "timeouts": 3
+        },
+        "raw_icc": {
+          "trades": 57,
+          "win_rate": 47.4,
+          "avg_r": 0.262,
+          "total_r": 14.92,
+          "profit_factor": 1.52,
+          "max_drawdown_r": 9.36,
+          "targets": 18,
+          "stops": 26,
+          "timeouts": 13
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "GC": {
+      "name": "Gold",
+      "sector": "Metals",
+      "call_days": {
+        "long": 18,
+        "short": 62,
+        "none": 181
+      },
+      "30d": {
+        "strategy": {
+          "trades": 16,
+          "win_rate": 25.0,
+          "avg_r": -0.243,
+          "total_r": -3.89,
+          "profit_factor": 0.68,
+          "max_drawdown_r": 7.02,
+          "targets": 4,
+          "stops": 12,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 36,
+          "win_rate": 38.9,
+          "avg_r": 0.168,
+          "total_r": 6.06,
+          "profit_factor": 1.27,
+          "max_drawdown_r": 7.1,
+          "targets": 14,
+          "stops": 22,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:43Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 0.992,
+          "total_r": 2.98,
+          "profit_factor": 3.98,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 10,
+          "win_rate": 60.0,
+          "avg_r": 0.516,
+          "total_r": 5.16,
+          "profit_factor": 2.29,
+          "max_drawdown_r": 2.0,
+          "targets": 4,
+          "stops": 4,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 10,
+          "win_rate": 60.0,
+          "avg_r": 0.86,
+          "total_r": 8.6,
+          "profit_factor": 3.59,
+          "max_drawdown_r": 2.0,
+          "targets": 6,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 40,
+          "win_rate": 40.0,
+          "avg_r": 0.027,
+          "total_r": 1.09,
+          "profit_factor": 1.05,
+          "max_drawdown_r": 7.87,
+          "targets": 11,
+          "stops": 20,
+          "timeouts": 9
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "SI": {
+      "name": "Silver",
+      "sector": "Metals",
+      "call_days": {
+        "long": 13,
+        "short": 64,
+        "none": 184
+      },
+      "30d": {
+        "strategy": {
+          "trades": 16,
+          "win_rate": 50.0,
+          "avg_r": 0.474,
+          "total_r": 7.59,
+          "profit_factor": 1.95,
+          "max_drawdown_r": 4.0,
+          "targets": 7,
+          "stops": 8,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 29,
+          "win_rate": 37.9,
+          "avg_r": 0.104,
+          "total_r": 3.01,
+          "profit_factor": 1.17,
+          "max_drawdown_r": 6.0,
+          "targets": 10,
+          "stops": 18,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:43Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 33.3,
+          "avg_r": -0.666,
+          "total_r": -2.0,
+          "profit_factor": 0.0,
+          "max_drawdown_r": 2.0,
+          "targets": 0,
+          "stops": 2,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 12,
+          "win_rate": 16.7,
+          "avg_r": -0.763,
+          "total_r": -9.15,
+          "profit_factor": 0.08,
+          "max_drawdown_r": 9.15,
+          "targets": 0,
+          "stops": 10,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 16.7,
+          "avg_r": -0.833,
+          "total_r": -5.0,
+          "profit_factor": 0.0,
+          "max_drawdown_r": 5.0,
+          "targets": 0,
+          "stops": 5,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 51,
+          "win_rate": 33.3,
+          "avg_r": -0.147,
+          "total_r": -7.52,
+          "profit_factor": 0.77,
+          "max_drawdown_r": 19.87,
+          "targets": 11,
+          "stops": 32,
+          "timeouts": 8
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "HG": {
+      "name": "Copper",
+      "sector": "Metals",
+      "call_days": {
+        "long": 56,
+        "short": 41,
+        "none": 164
+      },
+      "30d": {
+        "strategy": {
+          "trades": 15,
+          "win_rate": 26.7,
+          "avg_r": -0.201,
+          "total_r": -3.02,
+          "profit_factor": 0.73,
+          "max_drawdown_r": 7.0,
+          "targets": 4,
+          "stops": 11,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 40,
+          "win_rate": 30.0,
+          "avg_r": -0.107,
+          "total_r": -4.28,
+          "profit_factor": 0.85,
+          "max_drawdown_r": 11.29,
+          "targets": 12,
+          "stops": 28,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:43Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 1.143,
+          "total_r": 3.43,
+          "profit_factor": 7.56,
+          "max_drawdown_r": 0.52,
+          "targets": 2,
+          "stops": 0,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 38.5,
+          "avg_r": -0.098,
+          "total_r": -1.27,
+          "profit_factor": 0.81,
+          "max_drawdown_r": 4.0,
+          "targets": 2,
+          "stops": 6,
+          "timeouts": 5
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 16,
+          "win_rate": 37.5,
+          "avg_r": 0.159,
+          "total_r": 2.54,
+          "profit_factor": 1.3,
+          "max_drawdown_r": 7.0,
+          "targets": 5,
+          "stops": 8,
+          "timeouts": 3
+        },
+        "raw_icc": {
+          "trades": 54,
+          "win_rate": 35.2,
+          "avg_r": -0.112,
+          "total_r": -6.04,
+          "profit_factor": 0.81,
+          "max_drawdown_r": 16.46,
+          "targets": 8,
+          "stops": 29,
+          "timeouts": 17
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "PL": {
+      "name": "Platinum",
+      "sector": "Metals",
+      "call_days": {
+        "long": 15,
+        "short": 71,
+        "none": 175
+      },
+      "30d": {
+        "strategy": {
+          "trades": 13,
+          "win_rate": 53.8,
+          "avg_r": 0.593,
+          "total_r": 7.71,
+          "profit_factor": 2.26,
+          "max_drawdown_r": 3.1,
+          "targets": 7,
+          "stops": 6,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 33,
+          "win_rate": 36.4,
+          "avg_r": 0.058,
+          "total_r": 1.92,
+          "profit_factor": 1.09,
+          "max_drawdown_r": 5.41,
+          "targets": 11,
+          "stops": 21,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:46Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 50.0,
+          "avg_r": 0.523,
+          "total_r": 2.09,
+          "profit_factor": 2.05,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 16,
+          "win_rate": 50.0,
+          "avg_r": 0.197,
+          "total_r": 3.16,
+          "profit_factor": 1.39,
+          "max_drawdown_r": 2.55,
+          "targets": 5,
+          "stops": 8,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 12,
+          "win_rate": 41.7,
+          "avg_r": 0.114,
+          "total_r": 1.36,
+          "profit_factor": 1.19,
+          "max_drawdown_r": 2.96,
+          "targets": 4,
+          "stops": 7,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 55,
+          "win_rate": 41.8,
+          "avg_r": -0.025,
+          "total_r": -1.37,
+          "profit_factor": 0.96,
+          "max_drawdown_r": 10.39,
+          "targets": 13,
+          "stops": 30,
+          "timeouts": 12
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "PA": {
+      "name": "Palladium",
+      "sector": "Metals",
+      "call_days": {
+        "long": 13,
+        "short": 58,
+        "none": 190
+      },
+      "30d": {
+        "strategy": {
+          "trades": 18,
+          "win_rate": 44.4,
+          "avg_r": 0.206,
+          "total_r": 3.7,
+          "profit_factor": 1.35,
+          "max_drawdown_r": 4.72,
+          "targets": 8,
+          "stops": 10,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 37,
+          "win_rate": 43.2,
+          "avg_r": 0.207,
+          "total_r": 7.65,
+          "profit_factor": 1.36,
+          "max_drawdown_r": 4.0,
+          "targets": 15,
+          "stops": 21,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:45Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 75.0,
+          "avg_r": 0.717,
+          "total_r": 2.87,
+          "profit_factor": 3.87,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 50.0,
+          "avg_r": 0.386,
+          "total_r": 5.4,
+          "profit_factor": 1.81,
+          "max_drawdown_r": 2.0,
+          "targets": 5,
+          "stops": 6,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 12,
+          "win_rate": 50.0,
+          "avg_r": 0.312,
+          "total_r": 3.74,
+          "profit_factor": 1.62,
+          "max_drawdown_r": 4.0,
+          "targets": 5,
+          "stops": 6,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 58,
+          "win_rate": 39.7,
+          "avg_r": 0.008,
+          "total_r": 0.44,
+          "profit_factor": 1.01,
+          "max_drawdown_r": 9.49,
+          "targets": 13,
+          "stops": 32,
+          "timeouts": 13
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZC": {
+      "name": "Corn",
+      "sector": "Grains",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 24,
+          "win_rate": 29.2,
+          "avg_r": -0.157,
+          "total_r": -3.77,
+          "profit_factor": 0.78,
+          "max_drawdown_r": 8.0,
+          "targets": 6,
+          "stops": 17,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:38Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 9,
+          "win_rate": 44.4,
+          "avg_r": 0.173,
+          "total_r": 1.56,
+          "profit_factor": 1.31,
+          "max_drawdown_r": 3.0,
+          "targets": 2,
+          "stops": 5,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 43,
+          "win_rate": 37.2,
+          "avg_r": 0.042,
+          "total_r": 1.82,
+          "profit_factor": 1.07,
+          "max_drawdown_r": 6.95,
+          "targets": 10,
+          "stops": 23,
+          "timeouts": 10
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZS": {
+      "name": "Soybeans",
+      "sector": "Grains",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 25,
+          "win_rate": 36.0,
+          "avg_r": 0.07,
+          "total_r": 1.75,
+          "profit_factor": 1.12,
+          "max_drawdown_r": 6.11,
+          "targets": 8,
+          "stops": 15,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:46Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 23.1,
+          "avg_r": -0.596,
+          "total_r": -7.75,
+          "profit_factor": 0.23,
+          "max_drawdown_r": 7.81,
+          "targets": 1,
+          "stops": 10,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 48,
+          "win_rate": 31.2,
+          "avg_r": -0.181,
+          "total_r": -8.68,
+          "profit_factor": 0.73,
+          "max_drawdown_r": 12.96,
+          "targets": 11,
+          "stops": 31,
+          "timeouts": 6
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZW": {
+      "name": "Wheat (Chicago)",
+      "sector": "Grains",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 28,
+          "win_rate": 39.3,
+          "avg_r": 0.151,
+          "total_r": 4.22,
+          "profit_factor": 1.25,
+          "max_drawdown_r": 4.0,
+          "targets": 10,
+          "stops": 17,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:50Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 8,
+          "win_rate": 50.0,
+          "avg_r": -0.07,
+          "total_r": -0.56,
+          "profit_factor": 0.85,
+          "max_drawdown_r": 3.0,
+          "targets": 1,
+          "stops": 3,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 34,
+          "win_rate": 41.2,
+          "avg_r": -0.198,
+          "total_r": -6.74,
+          "profit_factor": 0.65,
+          "max_drawdown_r": 10.5,
+          "targets": 4,
+          "stops": 18,
+          "timeouts": 12
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "KE": {
+      "name": "Wheat (Kansas City)",
+      "sector": "Grains",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 29,
+          "win_rate": 24.1,
+          "avg_r": -0.29,
+          "total_r": -8.4,
+          "profit_factor": 0.62,
+          "max_drawdown_r": 8.45,
+          "targets": 7,
+          "stops": 22,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:41Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 38.5,
+          "avg_r": 0.214,
+          "total_r": 2.79,
+          "profit_factor": 1.38,
+          "max_drawdown_r": 4.49,
+          "targets": 5,
+          "stops": 6,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 47,
+          "win_rate": 48.9,
+          "avg_r": 0.258,
+          "total_r": 12.15,
+          "profit_factor": 1.51,
+          "max_drawdown_r": 4.49,
+          "targets": 15,
+          "stops": 22,
+          "timeouts": 10
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZM": {
+      "name": "Soybean meal",
+      "sector": "Grains",
+      "call_days": {
+        "long": 0,
+        "short": 2,
+        "none": 259
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 24,
+          "win_rate": 33.3,
+          "avg_r": -0.07,
+          "total_r": -1.68,
+          "profit_factor": 0.9,
+          "max_drawdown_r": 11.0,
+          "targets": 6,
+          "stops": 16,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:41Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 9,
+          "win_rate": 44.4,
+          "avg_r": -0.405,
+          "total_r": -3.65,
+          "profit_factor": 0.27,
+          "max_drawdown_r": 4.18,
+          "targets": 0,
+          "stops": 5,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "avg_r": -1.0,
+          "total_r": -1.0,
+          "profit_factor": null,
+          "max_drawdown_r": 1.0,
+          "targets": 0,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 44,
+          "win_rate": 45.5,
+          "avg_r": 0.08,
+          "total_r": 3.51,
+          "profit_factor": 1.16,
+          "max_drawdown_r": 5.59,
+          "targets": 10,
+          "stops": 22,
+          "timeouts": 12
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZL": {
+      "name": "Soybean oil",
+      "sector": "Grains",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 29,
+          "win_rate": 51.7,
+          "avg_r": 0.505,
+          "total_r": 14.64,
+          "profit_factor": 2.1,
+          "max_drawdown_r": 3.0,
+          "targets": 14,
+          "stops": 13,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:50Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 10,
+          "win_rate": 50.0,
+          "avg_r": 0.125,
+          "total_r": 1.25,
+          "profit_factor": 1.29,
+          "max_drawdown_r": 3.03,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 37,
+          "win_rate": 40.5,
+          "avg_r": -0.099,
+          "total_r": -3.68,
+          "profit_factor": 0.83,
+          "max_drawdown_r": 5.31,
+          "targets": 6,
+          "stops": 20,
+          "timeouts": 11
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "KC": {
+      "name": "Coffee",
+      "sector": "Softs",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 19,
+          "win_rate": 31.6,
+          "avg_r": -0.098,
+          "total_r": -1.86,
+          "profit_factor": 0.87,
+          "max_drawdown_r": 7.54,
+          "targets": 6,
+          "stops": 13,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:10:19Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 5,
+          "win_rate": 20.0,
+          "avg_r": -0.298,
+          "total_r": -1.49,
+          "profit_factor": 0.58,
+          "max_drawdown_r": 2.51,
+          "targets": 1,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 22,
+          "win_rate": 36.4,
+          "avg_r": -0.127,
+          "total_r": -2.8,
+          "profit_factor": 0.77,
+          "max_drawdown_r": 8.22,
+          "targets": 4,
+          "stops": 10,
+          "timeouts": 8
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "SB": {
+      "name": "Sugar",
+      "sector": "Softs",
+      "call_days": {
+        "long": 6,
+        "short": 0,
+        "none": 255
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 17,
+          "win_rate": 52.9,
+          "avg_r": 0.18,
+          "total_r": 3.06,
+          "profit_factor": 1.2,
+          "max_drawdown_r": 8.94,
+          "targets": 9,
+          "stops": 8,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:10:47Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 6,
+          "win_rate": 66.7,
+          "avg_r": 0.44,
+          "total_r": 2.64,
+          "profit_factor": 2.32,
+          "max_drawdown_r": 1.01,
+          "targets": 1,
+          "stops": 2,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 21,
+          "win_rate": 52.4,
+          "avg_r": 0.354,
+          "total_r": 7.44,
+          "profit_factor": 1.77,
+          "max_drawdown_r": 2.58,
+          "targets": 6,
+          "stops": 7,
+          "timeouts": 8
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "CC": {
+      "name": "Cocoa",
+      "sector": "Softs",
+      "call_days": {
+        "long": 76,
+        "short": 0,
+        "none": 185
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 26.7,
+          "avg_r": -0.223,
+          "total_r": -3.35,
+          "profit_factor": 0.71,
+          "max_drawdown_r": 6.29,
+          "targets": 4,
+          "stops": 11,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:10:50Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 5,
+          "win_rate": 60.0,
+          "avg_r": 0.472,
+          "total_r": 2.36,
+          "profit_factor": 2.18,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 40.0,
+          "avg_r": 0.098,
+          "total_r": 0.49,
+          "profit_factor": 1.16,
+          "max_drawdown_r": 3.0,
+          "targets": 2,
+          "stops": 3,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 21,
+          "win_rate": 38.1,
+          "avg_r": -0.104,
+          "total_r": -2.19,
+          "profit_factor": 0.83,
+          "max_drawdown_r": 6.08,
+          "targets": 5,
+          "stops": 12,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "CT": {
+      "name": "Cotton",
+      "sector": "Softs",
+      "call_days": {
+        "long": 7,
+        "short": 1,
+        "none": 253
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 9,
+          "win_rate": 22.2,
+          "avg_r": -0.34,
+          "total_r": -3.06,
+          "profit_factor": 0.56,
+          "max_drawdown_r": 5.0,
+          "targets": 2,
+          "stops": 7,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:10:50Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 3,
+          "win_rate": 33.3,
+          "avg_r": 9.819,
+          "total_r": 29.46,
+          "profit_factor": 10.34,
+          "max_drawdown_r": 3.15,
+          "targets": 0,
+          "stops": 2,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 7,
+          "win_rate": 42.9,
+          "avg_r": 4.398,
+          "total_r": 30.79,
+          "profit_factor": 6.92,
+          "max_drawdown_r": 3.15,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "LE": {
+      "name": "Live cattle",
+      "sector": "Livestock",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 6,
+          "win_rate": 83.3,
+          "avg_r": 1.409,
+          "total_r": 8.46,
+          "profit_factor": null,
+          "max_drawdown_r": 0.0,
+          "targets": 4,
+          "stops": 0,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:51Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 0.488,
+          "total_r": 1.47,
+          "profit_factor": 2.47,
+          "max_drawdown_r": 1.0,
+          "targets": 1,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 46.2,
+          "avg_r": -0.143,
+          "total_r": -1.86,
+          "profit_factor": 0.72,
+          "max_drawdown_r": 5.45,
+          "targets": 1,
+          "stops": 6,
+          "timeouts": 6
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "GF": {
+      "name": "Feeder cattle",
+      "sector": "Livestock",
+      "call_days": {
+        "long": 8,
+        "short": 40,
+        "none": 213
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 8,
+          "win_rate": 37.5,
+          "avg_r": 0.13,
+          "total_r": 1.04,
+          "profit_factor": 1.21,
+          "max_drawdown_r": 4.0,
+          "targets": 3,
+          "stops": 5,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:19Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 4,
+          "win_rate": 75.0,
+          "avg_r": 0.699,
+          "total_r": 2.8,
+          "profit_factor": 3.8,
+          "max_drawdown_r": 1.0,
+          "targets": 1,
+          "stops": 1,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 25.0,
+          "avg_r": -1.279,
+          "total_r": -5.12,
+          "profit_factor": 0.08,
+          "max_drawdown_r": 5.12,
+          "targets": 0,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 17,
+          "win_rate": 41.2,
+          "avg_r": -0.084,
+          "total_r": -1.42,
+          "profit_factor": 0.88,
+          "max_drawdown_r": 5.64,
+          "targets": 4,
+          "stops": 9,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "HE": {
+      "name": "Lean hogs",
+      "sector": "Livestock",
+      "call_days": {
+        "long": 32,
+        "short": 24,
+        "none": 205
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 10,
+          "win_rate": 50.0,
+          "avg_r": 0.606,
+          "total_r": 6.06,
+          "profit_factor": 2.4,
+          "max_drawdown_r": 1.2,
+          "targets": 5,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:04Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 1,
+          "win_rate": 100.0,
+          "avg_r": 0.468,
+          "total_r": 0.47,
+          "profit_factor": null,
+          "max_drawdown_r": 0.0,
+          "targets": 0,
+          "stops": 0,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 3,
+          "win_rate": 100.0,
+          "avg_r": 0.899,
+          "total_r": 2.7,
+          "profit_factor": null,
+          "max_drawdown_r": 0.0,
+          "targets": 1,
+          "stops": 0,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 33.3,
+          "avg_r": -0.511,
+          "total_r": -1.53,
+          "profit_factor": 0.23,
+          "max_drawdown_r": 2.0,
+          "targets": 0,
+          "stops": 2,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 50.0,
+          "avg_r": 0.009,
+          "total_r": 0.13,
+          "profit_factor": 1.02,
+          "max_drawdown_r": 5.04,
+          "targets": 2,
+          "stops": 5,
+          "timeouts": 7
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ES": {
+      "name": "S&P 500",
+      "sector": "Indices",
+      "call_days": {
+        "long": 57,
+        "short": 32,
+        "none": 172
+      },
+      "30d": {
+        "strategy": {
+          "trades": 13,
+          "win_rate": 69.2,
+          "avg_r": 1.069,
+          "total_r": 13.9,
+          "profit_factor": 4.47,
+          "max_drawdown_r": 2.0,
+          "targets": 9,
+          "stops": 4,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 32,
+          "win_rate": 46.9,
+          "avg_r": 0.353,
+          "total_r": 11.3,
+          "profit_factor": 1.69,
+          "max_drawdown_r": 3.39,
+          "targets": 13,
+          "stops": 16,
+          "timeouts": 3
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:57Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 0.991,
+          "total_r": 2.97,
+          "profit_factor": 3.97,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 17,
+          "win_rate": 41.2,
+          "avg_r": 0.26,
+          "total_r": 4.43,
+          "profit_factor": 1.52,
+          "max_drawdown_r": 5.55,
+          "targets": 6,
+          "stops": 7,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 11,
+          "win_rate": 36.4,
+          "avg_r": -0.054,
+          "total_r": -0.6,
+          "profit_factor": 0.91,
+          "max_drawdown_r": 6.0,
+          "targets": 3,
+          "stops": 7,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 56,
+          "win_rate": 32.1,
+          "avg_r": -0.147,
+          "total_r": -8.22,
+          "profit_factor": 0.77,
+          "max_drawdown_r": 18.2,
+          "targets": 11,
+          "stops": 31,
+          "timeouts": 14
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "NQ": {
+      "name": "Nasdaq 100",
+      "sector": "Indices",
+      "call_days": {
+        "long": 40,
+        "short": 43,
+        "none": 178
+      },
+      "30d": {
+        "strategy": {
+          "trades": 9,
+          "win_rate": 44.4,
+          "avg_r": 0.336,
+          "total_r": 3.02,
+          "profit_factor": 1.6,
+          "max_drawdown_r": 2.0,
+          "targets": 4,
+          "stops": 5,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 33,
+          "win_rate": 36.4,
+          "avg_r": 0.092,
+          "total_r": 3.04,
+          "profit_factor": 1.15,
+          "max_drawdown_r": 5.6,
+          "targets": 10,
+          "stops": 20,
+          "timeouts": 3
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:55Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 60.0,
+          "avg_r": 0.799,
+          "total_r": 4.0,
+          "profit_factor": 3.0,
+          "max_drawdown_r": 1.0,
+          "targets": 3,
+          "stops": 2,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 40.0,
+          "avg_r": 0.204,
+          "total_r": 3.06,
+          "profit_factor": 1.42,
+          "max_drawdown_r": 2.02,
+          "targets": 4,
+          "stops": 7,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 12,
+          "win_rate": 50.0,
+          "avg_r": 0.288,
+          "total_r": 3.45,
+          "profit_factor": 1.58,
+          "max_drawdown_r": 3.0,
+          "targets": 4,
+          "stops": 6,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 53,
+          "win_rate": 37.7,
+          "avg_r": 0.069,
+          "total_r": 3.65,
+          "profit_factor": 1.12,
+          "max_drawdown_r": 7.85,
+          "targets": 13,
+          "stops": 29,
+          "timeouts": 11
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "YM": {
+      "name": "Dow Jones",
+      "sector": "Indices",
+      "call_days": {
+        "long": 57,
+        "short": 34,
+        "none": 170
+      },
+      "30d": {
+        "strategy": {
+          "trades": 11,
+          "win_rate": 54.5,
+          "avg_r": 0.649,
+          "total_r": 7.14,
+          "profit_factor": 2.43,
+          "max_drawdown_r": 2.02,
+          "targets": 6,
+          "stops": 5,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 33,
+          "win_rate": 21.2,
+          "avg_r": -0.421,
+          "total_r": -13.89,
+          "profit_factor": 0.47,
+          "max_drawdown_r": 18.01,
+          "targets": 6,
+          "stops": 26,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:51Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 50.0,
+          "avg_r": 0.492,
+          "total_r": 1.97,
+          "profit_factor": 1.98,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 18,
+          "win_rate": 44.4,
+          "avg_r": 0.271,
+          "total_r": 4.87,
+          "profit_factor": 1.49,
+          "max_drawdown_r": 2.08,
+          "targets": 7,
+          "stops": 10,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 15,
+          "win_rate": 33.3,
+          "avg_r": 0.066,
+          "total_r": 0.99,
+          "profit_factor": 1.11,
+          "max_drawdown_r": 4.04,
+          "targets": 5,
+          "stops": 9,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 61,
+          "win_rate": 44.3,
+          "avg_r": 0.196,
+          "total_r": 11.97,
+          "profit_factor": 1.36,
+          "max_drawdown_r": 7.21,
+          "targets": 20,
+          "stops": 32,
+          "timeouts": 9
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "RTY": {
+      "name": "Russell 2000",
+      "sector": "Indices",
+      "call_days": {
+        "long": 60,
+        "short": 37,
+        "none": 164
+      },
+      "30d": {
+        "strategy": {
+          "trades": 10,
+          "win_rate": 40.0,
+          "avg_r": 0.197,
+          "total_r": 1.97,
+          "profit_factor": 1.33,
+          "max_drawdown_r": 4.01,
+          "targets": 4,
+          "stops": 6,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 31,
+          "win_rate": 32.3,
+          "avg_r": -0.096,
+          "total_r": -2.98,
+          "profit_factor": 0.86,
+          "max_drawdown_r": 9.44,
+          "targets": 8,
+          "stops": 21,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:59Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 33.3,
+          "avg_r": 0.001,
+          "total_r": 0.01,
+          "profit_factor": 1.0,
+          "max_drawdown_r": 3.0,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 16,
+          "win_rate": 37.5,
+          "avg_r": -0.036,
+          "total_r": -0.57,
+          "profit_factor": 0.94,
+          "max_drawdown_r": 4.01,
+          "targets": 4,
+          "stops": 10,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 17,
+          "win_rate": 23.5,
+          "avg_r": -0.291,
+          "total_r": -4.95,
+          "profit_factor": 0.62,
+          "max_drawdown_r": 7.96,
+          "targets": 4,
+          "stops": 13,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 57,
+          "win_rate": 35.1,
+          "avg_r": -0.087,
+          "total_r": -4.96,
+          "profit_factor": 0.86,
+          "max_drawdown_r": 12.47,
+          "targets": 13,
+          "stops": 35,
+          "timeouts": 9
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZB": {
+      "name": "30-year T-bond",
+      "sector": "Bonds",
+      "call_days": {
+        "long": 8,
+        "short": 70,
+        "none": 183
+      },
+      "30d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 25.0,
+          "avg_r": -0.25,
+          "total_r": -1.0,
+          "profit_factor": 0.67,
+          "max_drawdown_r": 2.0,
+          "targets": 1,
+          "stops": 3,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 39,
+          "win_rate": 33.3,
+          "avg_r": 0.011,
+          "total_r": 0.41,
+          "profit_factor": 1.02,
+          "max_drawdown_r": 10.09,
+          "targets": 13,
+          "stops": 26,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:55Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 25.0,
+          "avg_r": -0.28,
+          "total_r": -1.12,
+          "profit_factor": 0.63,
+          "max_drawdown_r": 3.0,
+          "targets": 1,
+          "stops": 3,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 30.8,
+          "avg_r": -0.077,
+          "total_r": -1.0,
+          "profit_factor": 0.89,
+          "max_drawdown_r": 5.0,
+          "targets": 3,
+          "stops": 9,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 15,
+          "win_rate": 33.3,
+          "avg_r": -0.036,
+          "total_r": -0.55,
+          "profit_factor": 0.94,
+          "max_drawdown_r": 3.0,
+          "targets": 5,
+          "stops": 9,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 56,
+          "win_rate": 32.1,
+          "avg_r": -0.145,
+          "total_r": -8.1,
+          "profit_factor": 0.78,
+          "max_drawdown_r": 13.1,
+          "targets": 13,
+          "stops": 35,
+          "timeouts": 8
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZN": {
+      "name": "10-year T-note",
+      "sector": "Bonds",
+      "call_days": {
+        "long": 15,
+        "short": 38,
+        "none": 208
+      },
+      "30d": {
+        "strategy": {
+          "trades": 8,
+          "win_rate": 87.5,
+          "avg_r": 1.327,
+          "total_r": 10.62,
+          "profit_factor": 11.62,
+          "max_drawdown_r": 1.0,
+          "targets": 5,
+          "stops": 1,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 31,
+          "win_rate": 41.9,
+          "avg_r": 0.141,
+          "total_r": 4.37,
+          "profit_factor": 1.24,
+          "max_drawdown_r": 5.82,
+          "targets": 9,
+          "stops": 18,
+          "timeouts": 4
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:56Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 1.114,
+          "total_r": 3.34,
+          "profit_factor": 7.14,
+          "max_drawdown_r": 0.54,
+          "targets": 1,
+          "stops": 0,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 30.8,
+          "avg_r": -0.273,
+          "total_r": -3.55,
+          "profit_factor": 0.58,
+          "max_drawdown_r": 5.9,
+          "targets": 1,
+          "stops": 8,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 8,
+          "win_rate": 62.5,
+          "avg_r": 0.918,
+          "total_r": 7.34,
+          "profit_factor": 3.89,
+          "max_drawdown_r": 1.0,
+          "targets": 4,
+          "stops": 2,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 55,
+          "win_rate": 32.7,
+          "avg_r": -0.19,
+          "total_r": -10.43,
+          "profit_factor": 0.71,
+          "max_drawdown_r": 16.89,
+          "targets": 10,
+          "stops": 34,
+          "timeouts": 11
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZF": {
+      "name": "5-year T-note",
+      "sector": "Bonds",
+      "call_days": {
+        "long": 5,
+        "short": 38,
+        "none": 218
+      },
+      "30d": {
+        "strategy": {
+          "trades": 2,
+          "win_rate": 50.0,
+          "avg_r": 0.5,
+          "total_r": 1.0,
+          "profit_factor": 2.0,
+          "max_drawdown_r": 1.0,
+          "targets": 1,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 42,
+          "win_rate": 40.5,
+          "avg_r": 0.252,
+          "total_r": 10.6,
+          "profit_factor": 1.42,
+          "max_drawdown_r": 7.55,
+          "targets": 17,
+          "stops": 25,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:59Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 2,
+          "win_rate": 0.0,
+          "avg_r": -0.098,
+          "total_r": -0.2,
+          "profit_factor": null,
+          "max_drawdown_r": 0.2,
+          "targets": 0,
+          "stops": 0,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 28.6,
+          "avg_r": -0.234,
+          "total_r": -3.27,
+          "profit_factor": 0.6,
+          "max_drawdown_r": 6.2,
+          "targets": 2,
+          "stops": 8,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 8,
+          "win_rate": 37.5,
+          "avg_r": 0.172,
+          "total_r": 1.37,
+          "profit_factor": 1.38,
+          "max_drawdown_r": 2.0,
+          "targets": 2,
+          "stops": 3,
+          "timeouts": 3
+        },
+        "raw_icc": {
+          "trades": 56,
+          "win_rate": 26.8,
+          "avg_r": -0.254,
+          "total_r": -14.24,
+          "profit_factor": 0.62,
+          "max_drawdown_r": 17.16,
+          "targets": 10,
+          "stops": 36,
+          "timeouts": 10
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "ZT": {
+      "name": "2-year T-note",
+      "sector": "Bonds",
+      "call_days": {
+        "long": 6,
+        "short": 79,
+        "none": 176
+      },
+      "30d": {
+        "strategy": {
+          "trades": 14,
+          "win_rate": 21.4,
+          "avg_r": -0.335,
+          "total_r": -4.68,
+          "profit_factor": 0.57,
+          "max_drawdown_r": 7.0,
+          "targets": 3,
+          "stops": 11,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 38,
+          "win_rate": 34.2,
+          "avg_r": 0.052,
+          "total_r": 1.97,
+          "profit_factor": 1.08,
+          "max_drawdown_r": 10.41,
+          "targets": 13,
+          "stops": 24,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:20:40Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 40.0,
+          "avg_r": 0.028,
+          "total_r": 0.14,
+          "profit_factor": 1.05,
+          "max_drawdown_r": 3.0,
+          "targets": 1,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 12,
+          "win_rate": 33.3,
+          "avg_r": -0.119,
+          "total_r": -1.43,
+          "profit_factor": 0.78,
+          "max_drawdown_r": 4.58,
+          "targets": 2,
+          "stops": 6,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 10,
+          "win_rate": 40.0,
+          "avg_r": 0.19,
+          "total_r": 1.9,
+          "profit_factor": 1.36,
+          "max_drawdown_r": 3.0,
+          "targets": 3,
+          "stops": 5,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 57,
+          "win_rate": 42.1,
+          "avg_r": 0.168,
+          "total_r": 9.58,
+          "profit_factor": 1.35,
+          "max_drawdown_r": 8.0,
+          "targets": 16,
+          "stops": 26,
+          "timeouts": 15
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "BTC": {
+      "name": "Bitcoin (CME)",
+      "sector": "Crypto",
+      "call_days": {
+        "long": 23,
+        "short": 112,
+        "none": 232
+      },
+      "30d": {
+        "strategy": {
+          "trades": 29,
+          "win_rate": 37.9,
+          "avg_r": 0.14,
+          "total_r": 4.06,
+          "profit_factor": 1.23,
+          "max_drawdown_r": 4.87,
+          "targets": 11,
+          "stops": 17,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 42,
+          "win_rate": 33.3,
+          "avg_r": -0.05,
+          "total_r": -2.09,
+          "profit_factor": 0.93,
+          "max_drawdown_r": 8.0,
+          "targets": 13,
+          "stops": 27,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:21:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 100.0,
+          "avg_r": 1.276,
+          "total_r": 6.38,
+          "profit_factor": null,
+          "max_drawdown_r": 0.0,
+          "targets": 3,
+          "stops": 0,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 16,
+          "win_rate": 43.8,
+          "avg_r": 0.093,
+          "total_r": 1.48,
+          "profit_factor": 1.17,
+          "max_drawdown_r": 4.79,
+          "targets": 5,
+          "stops": 8,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 16,
+          "win_rate": 50.0,
+          "avg_r": 0.384,
+          "total_r": 6.14,
+          "profit_factor": 1.99,
+          "max_drawdown_r": 3.37,
+          "targets": 6,
+          "stops": 5,
+          "timeouts": 5
+        },
+        "raw_icc": {
+          "trades": 58,
+          "win_rate": 37.9,
+          "avg_r": 0.001,
+          "total_r": 0.04,
+          "profit_factor": 1.0,
+          "max_drawdown_r": 8.84,
+          "targets": 14,
+          "stops": 31,
+          "timeouts": 13
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "EURUSD": {
+      "name": "EUR/USD",
+      "sector": "Forex",
+      "call_days": {
+        "long": 10,
+        "short": 36,
+        "none": 215
+      },
+      "30d": {
+        "strategy": {
+          "trades": 9,
+          "win_rate": 22.2,
+          "avg_r": -0.483,
+          "total_r": -4.34,
+          "profit_factor": 0.42,
+          "max_drawdown_r": 7.55,
+          "targets": 2,
+          "stops": 7,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 50,
+          "win_rate": 24.0,
+          "avg_r": -0.343,
+          "total_r": -17.15,
+          "profit_factor": 0.57,
+          "max_drawdown_r": 21.72,
+          "targets": 12,
+          "stops": 38,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:25:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 40.0,
+          "avg_r": -0.073,
+          "total_r": -0.36,
+          "profit_factor": 0.88,
+          "max_drawdown_r": 2.51,
+          "targets": 1,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 28.6,
+          "avg_r": -0.27,
+          "total_r": -3.79,
+          "profit_factor": 0.59,
+          "max_drawdown_r": 5.93,
+          "targets": 2,
+          "stops": 9,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 8,
+          "win_rate": 50.0,
+          "avg_r": 0.113,
+          "total_r": 0.91,
+          "profit_factor": 1.23,
+          "max_drawdown_r": 2.51,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 60,
+          "win_rate": 41.7,
+          "avg_r": 0.037,
+          "total_r": 2.21,
+          "profit_factor": 1.07,
+          "max_drawdown_r": 9.26,
+          "targets": 14,
+          "stops": 31,
+          "timeouts": 15
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "GBPUSD": {
+      "name": "GBP/USD",
+      "sector": "Forex",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 45,
+          "win_rate": 28.9,
+          "avg_r": -0.157,
+          "total_r": -7.07,
+          "profit_factor": 0.79,
+          "max_drawdown_r": 10.68,
+          "targets": 13,
+          "stops": 32,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:25:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 11,
+          "win_rate": 63.6,
+          "avg_r": 0.796,
+          "total_r": 8.76,
+          "profit_factor": 3.19,
+          "max_drawdown_r": 2.0,
+          "targets": 6,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 55,
+          "win_rate": 47.3,
+          "avg_r": 0.373,
+          "total_r": 20.53,
+          "profit_factor": 1.79,
+          "max_drawdown_r": 3.94,
+          "targets": 21,
+          "stops": 23,
+          "timeouts": 11
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "USDJPY": {
+      "name": "USD/JPY",
+      "sector": "Forex",
+      "call_days": {
+        "long": 34,
+        "short": 3,
+        "none": 224
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 40,
+          "win_rate": 27.5,
+          "avg_r": -0.16,
+          "total_r": -6.4,
+          "profit_factor": 0.78,
+          "max_drawdown_r": 9.97,
+          "targets": 11,
+          "stops": 29,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 26.7,
+          "avg_r": -0.503,
+          "total_r": -7.55,
+          "profit_factor": 0.26,
+          "max_drawdown_r": 8.92,
+          "targets": 0,
+          "stops": 10,
+          "timeouts": 5
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 33.3,
+          "avg_r": -0.214,
+          "total_r": -1.29,
+          "profit_factor": 0.68,
+          "max_drawdown_r": 3.0,
+          "targets": 1,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 63,
+          "win_rate": 31.7,
+          "avg_r": -0.208,
+          "total_r": -13.07,
+          "profit_factor": 0.68,
+          "max_drawdown_r": 15.05,
+          "targets": 11,
+          "stops": 39,
+          "timeouts": 13
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "AUDUSD": {
+      "name": "AUD/USD",
+      "sector": "Forex",
+      "call_days": {
+        "long": 84,
+        "short": 40,
+        "none": 137
+      },
+      "30d": {
+        "strategy": {
+          "trades": 30,
+          "win_rate": 36.7,
+          "avg_r": -0.154,
+          "total_r": -4.61,
+          "profit_factor": 0.83,
+          "max_drawdown_r": 13.29,
+          "targets": 11,
+          "stops": 18,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 44,
+          "win_rate": 34.1,
+          "avg_r": -0.117,
+          "total_r": -5.15,
+          "profit_factor": 0.86,
+          "max_drawdown_r": 13.77,
+          "targets": 15,
+          "stops": 28,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:25:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 50.0,
+          "avg_r": 0.544,
+          "total_r": 2.18,
+          "profit_factor": 2.09,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 60.0,
+          "avg_r": 0.59,
+          "total_r": 8.84,
+          "profit_factor": 2.47,
+          "max_drawdown_r": 3.0,
+          "targets": 7,
+          "stops": 6,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 21,
+          "win_rate": 33.3,
+          "avg_r": -0.068,
+          "total_r": -1.44,
+          "profit_factor": 0.9,
+          "max_drawdown_r": 9.6,
+          "targets": 6,
+          "stops": 14,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 64,
+          "win_rate": 53.1,
+          "avg_r": 0.235,
+          "total_r": 15.07,
+          "profit_factor": 1.5,
+          "max_drawdown_r": 9.08,
+          "targets": 18,
+          "stops": 28,
+          "timeouts": 18
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "USDCAD": {
+      "name": "USD/CAD",
+      "sector": "Forex",
+      "call_days": {
+        "long": 64,
+        "short": 90,
+        "none": 107
+      },
+      "30d": {
+        "strategy": {
+          "trades": 28,
+          "win_rate": 35.7,
+          "avg_r": 0.048,
+          "total_r": 1.35,
+          "profit_factor": 1.07,
+          "max_drawdown_r": 5.06,
+          "targets": 9,
+          "stops": 18,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 36,
+          "win_rate": 22.2,
+          "avg_r": -0.369,
+          "total_r": -13.28,
+          "profit_factor": 0.52,
+          "max_drawdown_r": 17.33,
+          "targets": 7,
+          "stops": 27,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 33.3,
+          "avg_r": -0.192,
+          "total_r": -1.15,
+          "profit_factor": 0.71,
+          "max_drawdown_r": 2.38,
+          "targets": 1,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 11,
+          "win_rate": 27.3,
+          "avg_r": -0.422,
+          "total_r": -4.64,
+          "profit_factor": 0.42,
+          "max_drawdown_r": 5.38,
+          "targets": 1,
+          "stops": 8,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 19,
+          "win_rate": 36.8,
+          "avg_r": -0.18,
+          "total_r": -3.42,
+          "profit_factor": 0.69,
+          "max_drawdown_r": 3.66,
+          "targets": 3,
+          "stops": 11,
+          "timeouts": 5
+        },
+        "raw_icc": {
+          "trades": 49,
+          "win_rate": 49.0,
+          "avg_r": 0.064,
+          "total_r": 3.12,
+          "profit_factor": 1.13,
+          "max_drawdown_r": 5.69,
+          "targets": 8,
+          "stops": 24,
+          "timeouts": 17
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "USDCHF": {
+      "name": "USD/CHF",
+      "sector": "Forex",
+      "call_days": {
+        "long": 41,
+        "short": 5,
+        "none": 215
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 43,
+          "win_rate": 30.2,
+          "avg_r": -0.115,
+          "total_r": -4.93,
+          "profit_factor": 0.83,
+          "max_drawdown_r": 11.74,
+          "targets": 11,
+          "stops": 29,
+          "timeouts": 3
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 2,
+          "win_rate": 50.0,
+          "avg_r": 0.5,
+          "total_r": 1.0,
+          "profit_factor": 2.0,
+          "max_drawdown_r": 1.0,
+          "targets": 1,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 40.0,
+          "avg_r": 0.12,
+          "total_r": 1.8,
+          "profit_factor": 1.21,
+          "max_drawdown_r": 4.18,
+          "targets": 5,
+          "stops": 8,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 7,
+          "win_rate": 28.6,
+          "avg_r": -0.348,
+          "total_r": -2.43,
+          "profit_factor": 0.51,
+          "max_drawdown_r": 3.43,
+          "targets": 1,
+          "stops": 5,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 58,
+          "win_rate": 37.9,
+          "avg_r": -0.009,
+          "total_r": -0.51,
+          "profit_factor": 0.99,
+          "max_drawdown_r": 9.96,
+          "targets": 16,
+          "stops": 34,
+          "timeouts": 8
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "NZDUSD": {
+      "name": "NZD/USD",
+      "sector": "Forex",
+      "call_days": {
+        "long": 56,
+        "short": 13,
+        "none": 192
+      },
+      "30d": {
+        "strategy": {
+          "trades": 13,
+          "win_rate": 46.2,
+          "avg_r": 0.281,
+          "total_r": 3.65,
+          "profit_factor": 1.51,
+          "max_drawdown_r": 3.0,
+          "targets": 5,
+          "stops": 7,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 56,
+          "win_rate": 33.9,
+          "avg_r": -0.088,
+          "total_r": -4.93,
+          "profit_factor": 0.87,
+          "max_drawdown_r": 17.99,
+          "targets": 18,
+          "stops": 37,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:25:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 2,
+          "win_rate": 0.0,
+          "avg_r": -0.55,
+          "total_r": -1.1,
+          "profit_factor": null,
+          "max_drawdown_r": 1.1,
+          "targets": 0,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 28.6,
+          "avg_r": -0.449,
+          "total_r": -6.29,
+          "profit_factor": 0.45,
+          "max_drawdown_r": 7.47,
+          "targets": 2,
+          "stops": 8,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 0.0,
+          "avg_r": -0.788,
+          "total_r": -4.73,
+          "profit_factor": null,
+          "max_drawdown_r": 4.73,
+          "targets": 0,
+          "stops": 4,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 49,
+          "win_rate": 44.9,
+          "avg_r": 0.137,
+          "total_r": 6.73,
+          "profit_factor": 1.25,
+          "max_drawdown_r": 7.47,
+          "targets": 13,
+          "stops": 22,
+          "timeouts": 14
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "EURGBP": {
+      "name": "EUR/GBP",
+      "sector": "Forex",
+      "call_days": {
+        "long": 0,
+        "short": 0,
+        "none": 261
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 44,
+          "win_rate": 25.0,
+          "avg_r": -0.206,
+          "total_r": -9.07,
+          "profit_factor": 0.73,
+          "max_drawdown_r": 12.0,
+          "targets": 11,
+          "stops": 33,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 10,
+          "win_rate": 60.0,
+          "avg_r": 0.1,
+          "total_r": 1.0,
+          "profit_factor": 1.23,
+          "max_drawdown_r": 2.0,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 62,
+          "win_rate": 33.9,
+          "avg_r": -0.15,
+          "total_r": -9.33,
+          "profit_factor": 0.75,
+          "max_drawdown_r": 11.33,
+          "targets": 10,
+          "stops": 37,
+          "timeouts": 15
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "EURJPY": {
+      "name": "EUR/JPY",
+      "sector": "Forex",
+      "call_days": {
+        "long": 25,
+        "short": 17,
+        "none": 219
+      },
+      "30d": {
+        "strategy": {
+          "trades": 13,
+          "win_rate": 23.1,
+          "avg_r": -0.284,
+          "total_r": -3.69,
+          "profit_factor": 0.63,
+          "max_drawdown_r": 6.0,
+          "targets": 3,
+          "stops": 10,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 39,
+          "win_rate": 41.0,
+          "avg_r": 0.161,
+          "total_r": 6.28,
+          "profit_factor": 1.27,
+          "max_drawdown_r": 5.0,
+          "targets": 14,
+          "stops": 23,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "avg_r": -1.0,
+          "total_r": -1.0,
+          "profit_factor": null,
+          "max_drawdown_r": 1.0,
+          "targets": 0,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 15.4,
+          "avg_r": -0.556,
+          "total_r": -7.22,
+          "profit_factor": 0.3,
+          "max_drawdown_r": 7.22,
+          "targets": 1,
+          "stops": 10,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 16.7,
+          "avg_r": -0.521,
+          "total_r": -3.12,
+          "profit_factor": 0.25,
+          "max_drawdown_r": 3.12,
+          "targets": 0,
+          "stops": 4,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 50,
+          "win_rate": 36.0,
+          "avg_r": -0.165,
+          "total_r": -8.26,
+          "profit_factor": 0.74,
+          "max_drawdown_r": 11.67,
+          "targets": 8,
+          "stops": 31,
+          "timeouts": 11
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "GBPJPY": {
+      "name": "GBP/JPY",
+      "sector": "Forex",
+      "call_days": {
+        "long": 34,
+        "short": 5,
+        "none": 222
+      },
+      "30d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 1.01,
+          "total_r": 3.03,
+          "profit_factor": 4.03,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 39,
+          "win_rate": 48.7,
+          "avg_r": 0.563,
+          "total_r": 21.94,
+          "profit_factor": 2.1,
+          "max_drawdown_r": 5.94,
+          "targets": 19,
+          "stops": 20,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 12,
+          "win_rate": 58.3,
+          "avg_r": 0.495,
+          "total_r": 5.94,
+          "profit_factor": 2.36,
+          "max_drawdown_r": 2.0,
+          "targets": 5,
+          "stops": 4,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 6,
+          "win_rate": 50.0,
+          "avg_r": 0.25,
+          "total_r": 1.5,
+          "profit_factor": 1.5,
+          "max_drawdown_r": 3.0,
+          "targets": 2,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 52,
+          "win_rate": 40.4,
+          "avg_r": 0.005,
+          "total_r": 0.27,
+          "profit_factor": 1.01,
+          "max_drawdown_r": 10.95,
+          "targets": 13,
+          "stops": 29,
+          "timeouts": 10
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "AUDJPY": {
+      "name": "AUD/JPY",
+      "sector": "Forex",
+      "call_days": {
+        "long": 72,
+        "short": 35,
+        "none": 154
+      },
+      "30d": {
+        "strategy": {
+          "trades": 27,
+          "win_rate": 29.6,
+          "avg_r": -0.11,
+          "total_r": -2.98,
+          "profit_factor": 0.84,
+          "max_drawdown_r": 10.04,
+          "targets": 8,
+          "stops": 19,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 42,
+          "win_rate": 26.2,
+          "avg_r": -0.218,
+          "total_r": -9.17,
+          "profit_factor": 0.7,
+          "max_drawdown_r": 17.03,
+          "targets": 11,
+          "stops": 31,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 25.0,
+          "avg_r": -0.644,
+          "total_r": -2.58,
+          "profit_factor": 0.14,
+          "max_drawdown_r": 2.58,
+          "targets": 0,
+          "stops": 3,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 13,
+          "win_rate": 30.8,
+          "avg_r": -0.42,
+          "total_r": -5.46,
+          "profit_factor": 0.36,
+          "max_drawdown_r": 5.46,
+          "targets": 1,
+          "stops": 8,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 19,
+          "win_rate": 47.4,
+          "avg_r": 0.026,
+          "total_r": 0.49,
+          "profit_factor": 1.05,
+          "max_drawdown_r": 6.34,
+          "targets": 1,
+          "stops": 10,
+          "timeouts": 8
+        },
+        "raw_icc": {
+          "trades": 52,
+          "win_rate": 36.5,
+          "avg_r": -0.102,
+          "total_r": -5.29,
+          "profit_factor": 0.83,
+          "max_drawdown_r": 14.84,
+          "targets": 7,
+          "stops": 27,
+          "timeouts": 18
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "EURCHF": {
+      "name": "EUR/CHF",
+      "sector": "Forex",
+      "call_days": {
+        "long": 44,
+        "short": 21,
+        "none": 196
+      },
+      "30d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 60.0,
+          "avg_r": 0.495,
+          "total_r": 2.48,
+          "profit_factor": 2.24,
+          "max_drawdown_r": 1.0,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 26,
+          "win_rate": 38.5,
+          "avg_r": 0.029,
+          "total_r": 0.76,
+          "profit_factor": 1.05,
+          "max_drawdown_r": 5.48,
+          "targets": 7,
+          "stops": 15,
+          "timeouts": 4
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 4,
+          "win_rate": 0.0,
+          "avg_r": -1.0,
+          "total_r": -4.0,
+          "profit_factor": null,
+          "max_drawdown_r": 4.0,
+          "targets": 0,
+          "stops": 4,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 15,
+          "win_rate": 33.3,
+          "avg_r": -0.188,
+          "total_r": -2.81,
+          "profit_factor": 0.7,
+          "max_drawdown_r": 4.32,
+          "targets": 1,
+          "stops": 9,
+          "timeouts": 5
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 11,
+          "win_rate": 45.5,
+          "avg_r": -0.205,
+          "total_r": -2.26,
+          "profit_factor": 0.62,
+          "max_drawdown_r": 4.0,
+          "targets": 1,
+          "stops": 6,
+          "timeouts": 4
+        },
+        "raw_icc": {
+          "trades": 56,
+          "win_rate": 48.2,
+          "avg_r": 0.002,
+          "total_r": 0.13,
+          "profit_factor": 1.0,
+          "max_drawdown_r": 11.68,
+          "targets": 8,
+          "stops": 26,
+          "timeouts": 22
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "EURAUD": {
+      "name": "EUR/AUD",
+      "sector": "Forex",
+      "call_days": {
+        "long": 30,
+        "short": 91,
+        "none": 140
+      },
+      "30d": {
+        "strategy": {
+          "trades": 27,
+          "win_rate": 25.9,
+          "avg_r": -0.299,
+          "total_r": -8.07,
+          "profit_factor": 0.6,
+          "max_drawdown_r": 11.12,
+          "targets": 5,
+          "stops": 20,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 39,
+          "win_rate": 28.2,
+          "avg_r": -0.214,
+          "total_r": -8.34,
+          "profit_factor": 0.7,
+          "max_drawdown_r": 13.26,
+          "targets": 9,
+          "stops": 28,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 8,
+          "win_rate": 75.0,
+          "avg_r": 0.519,
+          "total_r": 4.15,
+          "profit_factor": 3.08,
+          "max_drawdown_r": 1.0,
+          "targets": 1,
+          "stops": 2,
+          "timeouts": 5
+        },
+        "raw_icc": {
+          "trades": 17,
+          "win_rate": 47.1,
+          "avg_r": 0.041,
+          "total_r": 0.7,
+          "profit_factor": 1.08,
+          "max_drawdown_r": 3.0,
+          "targets": 2,
+          "stops": 9,
+          "timeouts": 6
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 23,
+          "win_rate": 47.8,
+          "avg_r": 0.112,
+          "total_r": 2.58,
+          "profit_factor": 1.22,
+          "max_drawdown_r": 4.61,
+          "targets": 5,
+          "stops": 11,
+          "timeouts": 7
+        },
+        "raw_icc": {
+          "trades": 58,
+          "win_rate": 43.1,
+          "avg_r": -0.053,
+          "total_r": -3.09,
+          "profit_factor": 0.9,
+          "max_drawdown_r": 9.32,
+          "targets": 9,
+          "stops": 30,
+          "timeouts": 19
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "GBPCHF": {
+      "name": "GBP/CHF",
+      "sector": "Forex",
+      "call_days": {
+        "long": 52,
+        "short": 7,
+        "none": 202
+      },
+      "30d": {
+        "strategy": {
+          "trades": 0
+        },
+        "raw_icc": {
+          "trades": 33,
+          "win_rate": 42.4,
+          "avg_r": 0.171,
+          "total_r": 5.63,
+          "profit_factor": 1.3,
+          "max_drawdown_r": 4.87,
+          "targets": 12,
+          "stops": 19,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 2,
+          "win_rate": 50.0,
+          "avg_r": -0.484,
+          "total_r": -0.97,
+          "profit_factor": 0.03,
+          "max_drawdown_r": 1.0,
+          "targets": 0,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 11,
+          "win_rate": 45.5,
+          "avg_r": 0.081,
+          "total_r": 0.89,
+          "profit_factor": 1.19,
+          "max_drawdown_r": 2.66,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 5
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 13,
+          "win_rate": 38.5,
+          "avg_r": -0.088,
+          "total_r": -1.15,
+          "profit_factor": 0.86,
+          "max_drawdown_r": 6.97,
+          "targets": 3,
+          "stops": 8,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 57,
+          "win_rate": 40.4,
+          "avg_r": -0.084,
+          "total_r": -4.79,
+          "profit_factor": 0.84,
+          "max_drawdown_r": 7.25,
+          "targets": 7,
+          "stops": 27,
+          "timeouts": 23
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "CADJPY": {
+      "name": "CAD/JPY",
+      "sector": "Forex",
+      "call_days": {
+        "long": 57,
+        "short": 24,
+        "none": 180
+      },
+      "30d": {
+        "strategy": {
+          "trades": 10,
+          "win_rate": 50.0,
+          "avg_r": 0.49,
+          "total_r": 4.9,
+          "profit_factor": 1.98,
+          "max_drawdown_r": 3.0,
+          "targets": 5,
+          "stops": 5,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 39,
+          "win_rate": 35.9,
+          "avg_r": 0.101,
+          "total_r": 3.92,
+          "profit_factor": 1.16,
+          "max_drawdown_r": 7.11,
+          "targets": 14,
+          "stops": 24,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "avg_r": -1.0,
+          "total_r": -1.0,
+          "profit_factor": null,
+          "max_drawdown_r": 1.0,
+          "targets": 0,
+          "stops": 1,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 12,
+          "win_rate": 33.3,
+          "avg_r": -0.37,
+          "total_r": -4.44,
+          "profit_factor": 0.45,
+          "max_drawdown_r": 4.44,
+          "targets": 1,
+          "stops": 8,
+          "timeouts": 3
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 14,
+          "win_rate": 21.4,
+          "avg_r": -0.457,
+          "total_r": -6.4,
+          "profit_factor": 0.42,
+          "max_drawdown_r": 6.4,
+          "targets": 2,
+          "stops": 11,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 57,
+          "win_rate": 45.6,
+          "avg_r": 0.058,
+          "total_r": 3.3,
+          "profit_factor": 1.11,
+          "max_drawdown_r": 5.43,
+          "targets": 13,
+          "stops": 29,
+          "timeouts": 15
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "USDZAR": {
+      "name": "USD/ZAR",
+      "sector": "Forex",
+      "call_days": {
+        "long": 53,
+        "short": 81,
+        "none": 127
+      },
+      "30d": {
+        "strategy": {
+          "trades": 26,
+          "win_rate": 26.9,
+          "avg_r": -0.213,
+          "total_r": -5.54,
+          "profit_factor": 0.71,
+          "max_drawdown_r": 6.96,
+          "targets": 6,
+          "stops": 19,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 36,
+          "win_rate": 19.4,
+          "avg_r": -0.481,
+          "total_r": -17.3,
+          "profit_factor": 0.4,
+          "max_drawdown_r": 17.3,
+          "targets": 5,
+          "stops": 29,
+          "timeouts": 2
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 66.7,
+          "avg_r": 0.506,
+          "total_r": 1.52,
+          "profit_factor": 2.94,
+          "max_drawdown_r": 0.78,
+          "targets": 1,
+          "stops": 0,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 35.7,
+          "avg_r": -0.094,
+          "total_r": -1.31,
+          "profit_factor": 0.8,
+          "max_drawdown_r": 3.28,
+          "targets": 2,
+          "stops": 5,
+          "timeouts": 7
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 17,
+          "win_rate": 58.8,
+          "avg_r": 0.196,
+          "total_r": 3.33,
+          "profit_factor": 1.49,
+          "max_drawdown_r": 3.6,
+          "targets": 3,
+          "stops": 6,
+          "timeouts": 8
+        },
+        "raw_icc": {
+          "trades": 60,
+          "win_rate": 51.7,
+          "avg_r": 0.217,
+          "total_r": 12.99,
+          "profit_factor": 1.51,
+          "max_drawdown_r": 3.49,
+          "targets": 14,
+          "stops": 24,
+          "timeouts": 22
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "USDMXN": {
+      "name": "USD/MXN",
+      "sector": "Forex",
+      "call_days": {
+        "long": 20,
+        "short": 40,
+        "none": 201
+      },
+      "30d": {
+        "strategy": {
+          "trades": 17,
+          "win_rate": 29.4,
+          "avg_r": -0.119,
+          "total_r": -2.02,
+          "profit_factor": 0.83,
+          "max_drawdown_r": 5.09,
+          "targets": 5,
+          "stops": 12,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 45,
+          "win_rate": 22.2,
+          "avg_r": -0.338,
+          "total_r": -15.19,
+          "profit_factor": 0.57,
+          "max_drawdown_r": 16.72,
+          "targets": 10,
+          "stops": 35,
+          "timeouts": 0
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T16:30:00Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 33.3,
+          "avg_r": 0.025,
+          "total_r": 0.08,
+          "profit_factor": 1.04,
+          "max_drawdown_r": 2.0,
+          "targets": 1,
+          "stops": 2,
+          "timeouts": 0
+        },
+        "raw_icc": {
+          "trades": 11,
+          "win_rate": 72.7,
+          "avg_r": 1.006,
+          "total_r": 11.06,
+          "profit_factor": 6.33,
+          "max_drawdown_r": 1.07,
+          "targets": 6,
+          "stops": 1,
+          "timeouts": 4
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 10,
+          "win_rate": 20.0,
+          "avg_r": -0.381,
+          "total_r": -3.81,
+          "profit_factor": 0.46,
+          "max_drawdown_r": 6.03,
+          "targets": 1,
+          "stops": 7,
+          "timeouts": 2
+        },
+        "raw_icc": {
+          "trades": 56,
+          "win_rate": 46.4,
+          "avg_r": 0.184,
+          "total_r": 10.32,
+          "profit_factor": 1.39,
+          "max_drawdown_r": 12.71,
+          "targets": 15,
+          "stops": 23,
+          "timeouts": 18
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T16:00:00Z"
+      }
+    },
+    "USDNGN": {
+      "name": "USD/NGN",
+      "sector": "Forex",
+      "call_days": {
+        "long": 28,
+        "short": 78,
+        "none": 155
+      },
+      "30d": {
+        "strategy": {
+          "trades": 7,
+          "win_rate": 28.6,
+          "avg_r": -0.164,
+          "total_r": -1.15,
+          "profit_factor": 0.78,
+          "max_drawdown_r": 5.15,
+          "targets": 2,
+          "stops": 4,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 9,
+          "win_rate": 22.2,
+          "avg_r": -0.352,
+          "total_r": -3.17,
+          "profit_factor": 0.56,
+          "max_drawdown_r": 7.17,
+          "targets": 2,
+          "stops": 6,
+          "timeouts": 1
+        },
+        "candles": "5m",
+        "from": "2026-11-14T16:29:45Z",
+        "to": "2026-12-14T15:55:28Z"
+      },
+      "90d": {
+        "strategy": {
+          "trades": 3,
+          "win_rate": 33.3,
+          "avg_r": 0.267,
+          "total_r": 0.8,
+          "profit_factor": 1.67,
+          "max_drawdown_r": 1.2,
+          "targets": 1,
+          "stops": 1,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 6,
+          "win_rate": 50.0,
+          "avg_r": 0.224,
+          "total_r": 1.34,
+          "profit_factor": 1.48,
+          "max_drawdown_r": 1.61,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2026-09-15T16:29:45Z",
+        "to": "2026-12-14T15:00:00Z"
+      },
+      "365d": {
+        "strategy": {
+          "trades": 5,
+          "win_rate": 40.0,
+          "avg_r": 0.307,
+          "total_r": 1.54,
+          "profit_factor": 1.62,
+          "max_drawdown_r": 1.26,
+          "targets": 2,
+          "stops": 2,
+          "timeouts": 1
+        },
+        "raw_icc": {
+          "trades": 14,
+          "win_rate": 50.0,
+          "avg_r": 0.203,
+          "total_r": 2.84,
+          "profit_factor": 1.3,
+          "max_drawdown_r": 4.12,
+          "targets": 6,
+          "stops": 6,
+          "timeouts": 2
+        },
+        "candles": "1h",
+        "from": "2025-12-14T16:29:45Z",
+        "to": "2026-12-14T15:00:00Z"
+      }
+    }
+  }
+}
