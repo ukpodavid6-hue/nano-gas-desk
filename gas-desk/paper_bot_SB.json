@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797271199,
+  "last_bar_ts": 1797348406,
   "symbol": "SB=F",
   "interval": "5m",
   "market": "SB",
@@ -111,10 +111,15 @@
           "stop": 17.5106,
           "target": 19.3088,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 18.100000381469727,
           "entry_utc": "2026-12-14T08:35:00Z",
-          "bars": 115
+          "bars": 134,
+          "exit": 17.5106,
+          "exit_utc": "2026-12-15T10:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -660.13
         }
       ],
       "skipped": {
@@ -123,14 +128,14 @@
     }
   },
   "setup": {
-    "last_close": 17.760000228881836,
-    "last_candle_utc": "2026-12-14T17:59:59Z",
+    "last_close": 17.290000915527344,
+    "last_candle_utc": "2026-12-15T15:26:46Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 17.840) - waiting for a small swing to form",
+    "short": "indication at 17.440 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-14T17:59:59Z",
-  "updated_utc": "2026-12-14T21:42:21Z",
+  "last_candle_utc": "2026-12-15T15:26:46Z",
+  "updated_utc": "2026-12-15T15:46:19Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -140,17 +145,17 @@
       }
     },
     "all": {
-      "closed": 5,
-      "open": 1,
+      "closed": 6,
+      "open": 0,
       "skipped": {
         "already in a trade": 1
       },
       "win_rate": 0.0,
-      "avg_r": -1.789,
-      "total_r": -8.94,
-      "max_dd_r": 8.94,
+      "avg_r": -1.657,
+      "total_r": -9.94,
+      "max_dd_r": 9.94,
       "profit_factor": 0.0,
-      "usd_per_micro": -1013.71,
+      "usd_per_micro": -1673.84,
       "curve": [
         [
           "2026-12-10T12:10:00Z",
@@ -171,6 +176,10 @@
         [
           "2026-12-14T08:30:00Z",
           -8.943
+        ],
+        [
+          "2026-12-15T10:00:00Z",
+          -9.943
         ]
       ]
     }

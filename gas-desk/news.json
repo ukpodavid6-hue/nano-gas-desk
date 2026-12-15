@@ -1,477 +1,501 @@
 {
-  "fetched_utc": "2026-12-14T21:42:21Z",
+  "fetched_utc": "2026-12-15T15:46:19Z",
   "items": [
     {
-      "title": "Michigan gas prices climb again with mixed forecasts for the new year",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXhmcGFTNzZUWFRyZGhsWHN4WFh6NkhIbTJNdFB1MWZOTWhmVW1GVXdmeF9LdXNnT0VwMm1iUjJvTTd3NGRfRzk4Si1wU1V4LVNhYzBnZWlJdEM2bGdUVl82T1JZcy1KN3FycWdjemVaVUZ1dE12LWtGSS1kdXRzRUVXSWhVVVdyYkl3OFlVTVBESkI0dUNncUQ2TmNRdlVxWHZNYWZvVFc?oc=5",
-      "source": "Detroit Free Press",
-      "published_utc": "2026-12-14T21:35:00Z",
-      "tags": [
-        "weather"
-      ]
-    },
-    {
-      "title": "Enbridge or Canadian Natural: Where I\u2019d Invest My Next $1,000",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZjBNeFp0Wk50cEdmLXpIVWtHYXgwSy12cjlNZjlsTm5TLUp5RllIVllpQWlhTlItOUl2bmtEQnQ0QVdXU095cGFBZk00cF9haVM5Tnp0V1hnMkZ2VHZwZjZxYzM4cDc3dXljR2dzRFZpcmlrM0tEOElNLUdnRXFPekhFaFB1T09Yd0JlblFRMUJERzU2dndjT1ZLRDVnWkxMVTNDcy1HNkhKbTYxS21pNHVyRG9HMTlsOFlSQ21UUmQxNDM1TFhRZWk5cVE1aFRDbDFjMk1fWGVsOUl4?oc=5",
-      "source": "The Globe and Mail",
-      "published_utc": "2026-12-14T21:27:35Z",
-      "tags": []
-    },
-    {
-      "title": "Natural Gas Futures Price Forecast \u2014 NG ($3.881) $4.10 Upside Target on Record 20 Bcf/d LNG Feedgas",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZEJxbUFLWFA3YzVaY0RYTS1oaHRRRW42R2NTMGRCcWZKQ2FmS2I0VHpJU0dnc2ZIaGFVYUVXYW80YmdFN3BFUmUyMENESjFjczBNUi12SWR2Wm5LU1YwNmJnVW1GVkJoVUdWNkYyZjhlMGh5bU85TnRoT09sWFlINWt5QWE2aUJjaEp3c0xWLXJSR3V4eVU4b1gtR2tLbk9LcjJpM012UDFpLXNvNmVuM0xJX2pZOUZrXzQ0QkhEUQ?oc=5",
-      "source": "TradingNEWS",
-      "published_utc": "2026-12-14T21:02:04Z",
-      "tags": [
-        "weather",
-        "LNG"
-      ]
-    },
-    {
-      "title": "Wyoming\u2019s average gas prices fall by more than 10 cents a gallon",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUm51OVJ6dmJjNkRPVFBRbndoMk0tbzVOeW1pXzRBUEI3LU1OTVMtX0N0cDJqcVZ2Uk95c0pad19kZC1DcGg1ZWFTRjJmbDE4VmlkYm9WUHRhR2F1dkRjRGg0SUZmY09vaUU4dHVkeXlTOWRnSU83ay1Ha0pPaXpmWEdteElGMDU2SWJ1Yjk2cThrU0pKNGlXbkl2Rm11REctZ2NKSHN5THhIVEVQRUQ2TGcxbkN2cWxJNk9NREJqcVdnWExCaUZSdEVoZU1hUl94ZkI2QXNOaWpIWG03VUpNd3Y2UlBkSlBQNzhhZEtJZw?oc=5",
-      "source": "WyomingNews.com",
-      "published_utc": "2026-12-14T20:55:40Z",
-      "tags": []
-    },
-    {
-      "title": "Gas prices keep dropping ahead of holiday season travel",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3VTY3poVTU3VFZWbHd4RU9RdUhfREhtNVJuU3RXUlJXc3c5Y0VXRGNMUkFUcWxEbmwzNkpCbkxVSFY0VVppaFE2NlVCcHkyS0ViU2lJUEF0V28wb0Jmb2dCM3puSmgtc1RqcDVOMDVGMGYzY2V0VDJheVNtUDlYVmE2S1FoS2xyZGdpOEpwOGZGYld6S2RrZ3VxSXl1Y3Y5MU9lOFI1ZDU1SDRrcEdoMVJ30gHGAUFVX3lxTE04VG9rVHQxS1lyeTdkWmtNWHpJd1ZBeFVSUXJlcG5tSDY0OTh5TnNKTUNXU3pZU0hkdENPc1B5YU12cUJpcS1ROFVfeXplMjhFZlFQWmR4MU1sVHFSSURKMnZuUG1iVE5Sckw4eHlNWHZ3a24tVXhqYXpOYXFqVGxGZUk3NVBSa3dKMmdVWGNOdFZJWlR6OVVtUTdYYTI5NVlURk5BQnphaEtVMEdiQnhXelE1eHJGakp1RlRUQk15NjZtaUlydw?oc=5",
-      "source": "WPXI",
-      "published_utc": "2026-12-14T20:35:00Z",
-      "tags": []
-    },
-    {
-      "title": "What Lies Beneath? Modest Storage Draw May Mask Additional \u2018Virtual\u2019 Gas Supplies",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFBrM3VOUFczVXVZRVAxMnZyYWVsTFF6aC00SmdpZm84V1hfc1BTVE1TTkc0VjFGVmtBRk94TmVla0VmZEpVeU1tXzhrVm45Z3JDWXhJNFlLLTFMcG9YMGc5d2hFQ252c1J3dWxjSTFqajJ4c1haWFVER2FYQkxDeXBwN2N0b3NRRFViVDJWSlpZTzgxeUVyaElxSklSNGdjZ283cmE1RXFMZnZNTmpJb0RILUJtdlU?oc=5",
+      "title": "South Central Natural Gas Stocks Close in on Year-Ago Levels",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkZEbTZGbFhWa0pFUXVqYnNZSGZ0MWEwZVdXeGVNc09wazBRQWJMS3RlOUdqRHVJSDJ4a1JyNmpOWV8xT29uemE3ODZyMVNhLUEzUERtbEZ2V283MUtIckNhVGVCOVFOSl82QmtIakwyQnJRc0JLVXoxX2F2bTdvSWpZdHFWTkxQdGNSaDRKYkh1aG9mc3pBUVdLeFJZUQ?oc=5",
       "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T20:22:25Z",
-      "tags": [
-        "storage"
-      ]
-    },
-    {
-      "title": "NNPC revives $12bn Olokola LNG project, targets 2028 investment decision",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG1GOEV5cjBTTEVGTXhxR0VrYlotaFBjV2ZaQXl2dUtIcGRZMV9fT1dwZ1FvOFZzVHhfNVZsZDhPNkUwa2ViVVBJMmtRMjFVdDkwYVN1REt0dlJSZkFrZVljRmFfTjB6VjJaajdrT2tBS1hoazVSRWNLa2tDQjZRLUJET0dkMTJEeHF4bjRBVDk4VDhVZWc?oc=5",
-      "source": "Punch Newspapers",
-      "published_utc": "2026-12-14T20:22:16Z",
-      "tags": [
-        "LNG"
-      ]
-    },
-    {
-      "title": "Natural Gas Rally Hits Wall of Supply",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rTnZPZ0dLVXpObDAxaGlwMUE5T1RHUndmWEVHNWJzQ2JVMXE4c3BWZUwtajRXLUQ3RTduMmp1UjV4a1RmME9oVlFGeFpkRF9TUkx0MnhXLUZzQ0hkdDZpb0hQazNEdDF0bmdTZE1pUkRMMWZiNEM0czdBTQ?oc=5",
-      "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T20:17:55Z",
+      "published_utc": "2026-12-15T15:32:23Z",
       "tags": []
     },
     {
-      "title": "Gem State gas prices fall lower than the national average",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb01ZZGpFWUJUWXFjTjZKdGZRSmNYWU5fQkpxbDlFbUNiSjVrS0xwVjl6TllSb3JMaER2Z1FOZmZnTk0xdWhUMnZVN1RGdTV3NjZtMTVyenNxY1BYWXNIWUF0NG9OUXBiOXdnOTNwd2Y5YzBXVldzbHh2aGhzZDVmUzRpYS02eHQwdE9MTU1IRVJwaEFONjFvY2F3?oc=5",
-      "source": "KMVT",
-      "published_utc": "2026-12-14T20:13:12Z",
+      "title": "Powering Egypt\u2019s Energy Future: Upstream Expansion, Market Reforms, and Regional Leadership",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTYyTzFCdnpIUGJCZTNQUDh6NVJyaTl4S19COFRjdjdGV2plWVRRRWJiR1BiTC1JVXFfNUNkTUItR05NZ1l3WmRhTjhOSmJNcWlIZmtzRVNtMjBsR2VlNWhuZVJRR0JSVVpYbzlUTHR4WHdiM3ZqYWR5V0ZOaTdvRF83Z01IOHhzRm1VVUpieV9LVkNuZVUzNndwQkF6aWI1RWc0UlZKbExNcjlzN1FDZlRoUVFnRU85SmplZ1J1UQ?oc=5",
+      "source": "Egypt Oil & Gas",
+      "published_utc": "2026-12-15T15:16:15Z",
       "tags": []
     },
     {
-      "title": "Nat-Gas Prices Fall Back as Forecasts Turn Mixed",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYTRXb2VaQVBUejBMNGRXdzgtcVhBZnpTV1JMOV8wUjNLM29nQzhWYkdhRFBDbFFrek1mSUt3SUtxV2RlQ3ZzX2t1UEloM01oSTY2MGZrSmpnMWNoMXBuVVp6SkIxNG5sWl9WWFF0Wmt5ZzQ5RzFDbHVXR1lmRTgzRkota3JhcklsY0d2NjRUbmJFbDlYYXo4?oc=5",
-      "source": "Barchart.com",
-      "published_utc": "2026-12-14T19:57:00Z",
-      "tags": [
-        "weather"
-      ]
-    },
-    {
-      "title": "Azerbaijan\u2019s SOCAR Deepens Haynesville Bet With BP Deal",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1gzTGVMOGRYWURHbF9LX2pQa0w4Z3ltcTdaOHA1Rkcxc3RJR0dzS3V6Zmt0OGc0SFlEOEZtNnJUWTYxWXhiN2VJa2lNNXRVcXkwNGdPQndUalFPbU1wOHllRmlnNWRkTG5xZE9rWml4R0FLeFpVRXc3UHg0RnI1UmF5c1d3YlA3cDdBQUVGMk40TEJKQlJB?oc=5",
-      "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T19:53:28Z",
-      "tags": [
-        "supply"
-      ]
-    },
-    {
-      "title": "CVR Partners: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnBmQ0lIc2E5MnI4Qm5uTVNiaGZPNzZKVEFQbklOYTllYjFZMDc1SkJWbnozLTN6dDVmY1lGOUNqei1xN0d5SGlHMXRRdGdpVWpZUjlqN21QWUs2NG5NZ3VxQk9LOU52WTZVX1Z4S2NMR2k1UFVhYVNvNmwtUExGaVlZMlViNG8?oc=5",
-      "source": "Nasdaq",
-      "published_utc": "2026-12-14T19:50:00Z",
+      "title": "IEA Outlook Highlights Durable Demand for US Energy",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDB3YUJWZ0huYXJDc2d0V25sWGxRQThwc21RMUpOV3F1M1JQVEpZUkxnRmNSQTBHX0xOZUxNVzcxb2xKeThxZGFvRlQ0Sk1KdkJzbWZDdXF0Y1ZobWdiV3lzaVBCSEtFZ2xxRDJCMmExeG9iT21JOVJsaFhPaEIyNlJxMXp4SFlMUmUxYmV2ZjBpckhidnA3X0FfU1FOdWFxVHc?oc=5",
+      "source": "ETF Database",
+      "published_utc": "2026-12-15T15:14:47Z",
       "tags": []
     },
     {
-      "title": "Ohio gas prices defy the usual December trend. Here\u2019s why",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3dDU3hWZElfdVF1LTRHQWpJNTQzS0V4MXFjRmJEYzloVHJNZXVxYklGYlFvQkxZMUN2aFJTY0NCandVV3JRMGdxNENDZndxWXlDMUM3dXFBNDFuT2dWTzctVGVjZ2d3NklEa0tkSDUwbExCWWxLRkRYMTkyb2NiRXhtSjJQWmVma2hzZnZDTDFxc1FwQlIyOUlaME9nZDRB0gG0AUFVX3lxTE50TW5aQ0llb29JamZkbHhjX1Q5dUdBSkFIamZPUE1TTGNfRVlDeHdBWk1ZZjF6Q2diZHBNeG1XVFdITjJxc3FaR1Npc1hDamduV1FicDVISzVGOEYwTTZYTVhzTHlhaEFMTXMtS2FldzJqaEhFNjA4ek14LUxrbXI5Z3Zma3pPUmxBMEJkZmZ3bzNZNFFxN0t1MF9LVWgydUhlYnJUV1V0bGhVVkVrTVBxN3YtdQ?oc=5",
-      "source": "Cleveland.com",
-      "published_utc": "2026-12-14T19:42:00Z",
+      "title": "Italian ceramics fears \u20ac1bn energy bill as gas surges",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGJmbDJWcDVrN3FyeTJnQ2xVS2l6a0FmcVZnODZ4aHVPMzFPeFB0a3lWTUs2Q25kOFRkMzlRbjBDNFIyVkFIUFpIbzc1MENaNFZVanJOM1VVT2J0dDZSd1ptbFZTalE0Tm9wNUUtcUpHZG16OS11R3IyRmdmX2NBX0UzTnNjMzdhVE9ydU8yYUdUcE10am52eTF6N0ppOVRhTmxyeklR?oc=5",
+      "source": "montelnews",
+      "published_utc": "2026-12-15T14:55:19Z",
       "tags": []
     },
     {
-      "title": "AAA: Idaho Gas Prices Drop 22 Cents in a Week, Lewiston Average Falls to $3.17",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnlCVF81bGJHd1dhQWdVeHZkeGx3amhZVnVWTDhMSGprU1RoRXNvT2pyUnZKNjV6bnRZQXNpUWFMWHNYMktnWWJtTEROQWpQbmwtaGdqX2JvNloyajdQZF9ZNFEzTDVtTGVKZGNaMDdQd2gzcl9jZFZuVGNFUDYxUDIzV1lmQlNGeHVvWE9mNWNnd01RT3ZzeWpXYjhzUWJISnZWVzBNeWw1UGFTUnl3elJB?oc=5",
-      "source": "Dailyfly News",
-      "published_utc": "2026-12-14T19:31:56Z",
-      "tags": []
-    },
-    {
-      "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5",
-      "source": "CBC",
-      "published_utc": "2026-12-14T19:26:29Z",
+      "title": "2026 US Midterms: What the New Democratic Congressional Majority Means for Energy Policy",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwZDBhWXlDdWxmOHhTWlg5Q1BKWjU1YkFtQXVVY2hoVUlYb3dTbmkybzdTVERTanpjS1BMQXJnZ0hQTzhZX25ldVZBdUQwU3AxUkIwMVdFZHRqb3IxVjZvY3gxc2VXQl85aGVXbFI3VFNGN3JKeFNTbVI4aEM?oc=5",
+      "source": "JD Supra",
+      "published_utc": "2026-12-15T14:27:49Z",
       "tags": [
         "policy"
       ]
     },
     {
-      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts \u2013 Oil Rebounds As Tankers Hit Mines In Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3R1WTNmbV9wNFgzeUJ0clNva01ObDlrZl9PS0pqcVRCUnoybUZyd1NFZ3d1SENSNFRYZDQtZGlGS0plemVUdVp2dUhRb0M3N2pjOVJDbTZDTFFwd1dFM05NdlFuSTZ2N1lUOU5LMmxWOTIzR1dvbU1WQ29lTzRiSnBFUHlrbzZfSVQ5VGppblVIb1pTMGNkTlRXckdQZkpJQUdsUkpnRE85RWZuUXdWMnlBQ09NSFBJRy1VS2psYzNzZW43Zkc1NjNHbjRUZFk?oc=5",
-      "source": "FXEmpire",
-      "published_utc": "2026-12-14T19:15:24Z",
-      "tags": [
-        "weather"
-      ]
-    },
-    {
-      "title": "ERCOT Clears 180 GW of Large Loads for Further Study in Key Audit for Data Centers",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOakpnaG5fRHpjbHJzenREUm4weFJKNVhSQlNWZ09pWktaelItTDRhOEd5N1RBNEhzamoyT1RHSnBaTXgwUzFWUktkbnNRcTkzLTZ2NS1BTnNGZ3F2T24teVNYMml1NHZFWGRjOWktV254MFBWUy1uV3VOYVdJLUJSTTFTRTlLdW91MEFWMjNQTmJXaGQyQ3ZkY1lha3N3RlRSYm9LRUJiTFF1ZGkzU1pQVVA4VktSNTQ?oc=5",
-      "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T19:05:01Z",
-      "tags": []
-    },
-    {
-      "title": "Map Shows States Where Average Gas Price Is Under $3",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelpuaVZhZXVoOXF1WXN5Sm01ZHJVLUg3MGRwcEVnMnhsdExwU3JSRlZwN19ic2xVQ2s2dk15Y0FwQnVXQldUd25tSWpvQnVIbzhPaUU3V2hOUFpMLXc0OVNGbHoyV2pCeVJ1ZWJxbDNTTHhManRCZ0kyZTdZT1hkak02WlFvLWJRLUZHOW1R?oc=5",
-      "source": "Newsweek",
-      "published_utc": "2026-12-14T19:03:00Z",
-      "tags": []
-    },
-    {
-      "title": "Weaker methane rules put Pennsylvanians' health at risk | Letter",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZllSVk05NGhCUDZ5S0M0S3NCRzc3dEpRd3hvakFJU2NyR1NQOUlLbUtmbmwxTk5Tai1NMXhYYjlFSWF3alQ1U0h0R25rQ1ZfUVQ1MlpwUlA1aVZ5OW5FUEN6dE1wUWpkeW1sZE94bUxJVEhDUVMxTWR0Vnozc3RmanIwbUxyR0lGbkFVeEh5RWl1YUFPTTU0WktMeEp3eFduUWRyWXpiUGR6dG1ad3VZbG8yb3ExU3lJaVFfZDJNUDBYcFJ2cXBxSHh5dkFHdw?oc=5",
-      "source": "Erie Times-News",
-      "published_utc": "2026-12-14T19:01:00Z",
-      "tags": []
-    },
-    {
-      "title": "LNG Investor EIG to Change Hands as MidOcean Eyes US Gulf Coast Expansion",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekRXdTF2M2gteUQ3aThDUVdTNzFCalo5UU5Wamh6VkVXYmhwbG5lQ2Y0cHFkeFoyZlprS1ZEN3Zrc2RxQkNxWlluQjZEQ1pyd0ZzOEgxXzhnbmdDVm5OTmRRTEFuMXhhQzNSaXRySFhGX1NRejRSQ1JLSnJGNHYwaVJaa3BxbjlOQkNiREtRS1B4ZFRXSTN4eHR0eFREWU5Vbm5pMWd2YXl6U0U?oc=5",
-      "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T18:54:16Z",
+      "title": "Pakistan, Qatar finalize revised LNG deal with new Brent-linked pricing",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb296RDRzUjNsZ0JtUmZMQlU3bF8tTVdDT21ZZlhOaVpGZ0RGZnF5MWFEay1Ed3pnRVBBMFV6UnFlTEZxU0dvSkRiSnBkelFtMVotVlk2bUJaSlNoTVg3dEs5QUVaMlE2SGRYY0J6TFpXMGk4bm9GUWxFQmw1WHJ6R1JEeVk4MFFycnNfNGJqX2s0QUk?oc=5",
+      "source": "ARYnews.tv",
+      "published_utc": "2026-12-15T14:22:00Z",
       "tags": [
         "LNG"
       ]
     },
     {
-      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
-      "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T18:49:03Z",
-      "tags": []
-    },
-    {
-      "title": "Appalachian Gas Prices Hit Decade Low for December",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOER4RHdqSDhmanZJTTZ0UGJjNzlSYlRKMDF1UWtMM2psRk9EOEtDZVk2LXNUMWlmZHd0V1BGNFJrMWZtZ1g1ZHk1dXFOWXpRaU1uRGRpLW1WQTBSUk5UUmFNeVhPMnd0M1M1ZmZHQXlnRWxnbUhTWnlRclBnWXBJV0NOcnBsdDA?oc=5",
-      "source": "IndexBox",
-      "published_utc": "2026-12-14T18:24:05Z",
+      "title": "BP to resume buybacks, cut costs and boost oil and gas production",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlhNblJUVERTMlAyVW9FSEx6TnpiTHVrWlFIRWxDMXBzNUkzcmpyM0VFODA5cUdSalZnRWVrTkJxLWhTeDMwVDU0d0d0dUVwSTdTSktGSmdEaEdVTkliTDFyOE1CaHFCeWFCVE1talBkSEtDc0dTdXQ0VlZDYnA5T25vR3lVQnpVN0F0bi16V2VNNzVyeUltemh4NHcta181WFd4RXIzN25rOGZFSW5KMDVNbkxGUUJtQVU5aVNwNnRES1FtdE9lekFzRVQ?oc=5",
+      "source": "The Times",
+      "published_utc": "2026-12-15T14:13:22Z",
       "tags": [
         "supply"
       ]
     },
     {
-      "title": "New York Utility Bills Rise Despite Lower Energy Use",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTEJKU2d6ZHVfQjJ4aDBvaGNoQWw0c2VRSGhobjlvTWxGVWQ5UWtsaXpGbXZZc2FnU2s2VjgyUGhiRVZvRTV6aTBMQ3dDZVUybXd5WmRnQno5ZzNVYkJ4RWExVFpQUXhabnZZRzZWbVcyMEluNl9lWi1EWWJvWmZWanNXcThhakgwbXFNRGY1MjNQQkhKU1RZd2RpTFdMY3k1QVBRNlpWTQ?oc=5",
-      "source": "BKReader",
-      "published_utc": "2026-12-14T18:17:18Z",
-      "tags": []
-    },
-    {
-      "title": "Opinion: Natural gas development: Having a resource is not enough",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXdVQzc1WVhEODF4WHNOb2RzeVgzWGdjcXNIbkEwSGp6Z2RuMlM4SVc5VmowVXdjODgtY2JJejZKM0VsQ19EN2dET0IyeHdQc01RYTkzTWV2NUNfd3BpQ0Q3Q3d4amJ6bW1sZHJ6dW03aVVNZTVULUFRLTdXelI2T0dTdVR0Ulk1UkIzeDRRbEdXOTU4Xzd0dw?oc=5",
-      "source": "Telegraph-Journal",
-      "published_utc": "2026-12-14T18:12:58Z",
-      "tags": []
-    },
-    {
-      "title": "Will new incentives finally force oil and gas producers to plug methane leaks?",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGZacXlNUjJ0S0k1REJ2R29oNHVOYVVTRndYTEE0X0FURlg1UGt0TUo4RTdRcWRVYm1tbno2Q25IX04ydXV1dXZWNWNDb25PTlVyeExwODBxZlo1dFllR2VlUDRlWF90V1Nkekdqc0JGYkZva1ZkRlZhR2pJMU15dGF4MUlua1duSHJrMkNHempCV05wcDI4Y0o3bG52a2g3RkYzanNaUVYtbTkwU1dGWVg2NTVfOGdsM01FcklNRV8?oc=5",
-      "source": "New Scientist",
-      "published_utc": "2026-12-14T18:12:42Z",
-      "tags": []
-    },
-    {
-      "title": "Seattle gas prices drop more than 60 cents in a month; average now $4.42 per gallon",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dBZnBHZTd0NFdMcWNCRl9IOHY2ZmNWTTk0TU14QUxsbXNFcTJBb01tRWVSdkhWRDJJMXlEN3E1NXhZMVRJY281MGM0TUs0R090MUhDam4talQ5VUNpU0pnYmhJQjFIeWprZld3bms3RVNRNWhBR0hudkt5cms0X1hlT3VSdHZuVmIycERlWUxuZnhUMklHMmVReVM4dVRoVUU1ZTRrcmFOX1B4TjV3bXB0LUdvNkMtRmwxLVdWTHFPU3hWSUJ5RG1weEdsOGtNdldfOW9XRmpxVUFNc3BWTEJXYTl1dUt1MTlWR0sxMm9sVjFGQ1VMNGlTNGh6MjJ3cjZSdV9xaVlLbFZZSnhLWUxILUVudi1FcGNrNk5GZ3FPQk1TQ1BJMF80OTFOUjBmWVUzY2YtdVhoV1ZicloyNmJR?oc=5",
-      "source": "KOMO",
-      "published_utc": "2026-12-14T17:57:36Z",
-      "tags": []
-    },
-    {
-      "title": "Global Natural Gas Prices Extend Slide as LNG Supplies Swell, Winter Demand Falters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVBQVkc0d3RCcklhdWRwWUw2TTNRdVpXdlFTODlDU1RrTkZXbzFnVDRVQTNjR2kzNzVJZ1V1cVUtVFdWOGk2Nm1HbUE1YVpLNXNzWkFTcU4tQV9STFBwX1cwVGNYUWllWDVocWRzb2J2dUNNemlxSVFkamtaYmFfeUlSeXFXSGhENE1NeUtfcm9YWUhfYjdYclNfQm5lak9jUTNIc3RlbGViSm9WYkcyWktUMmZjVUU?oc=5",
+      "title": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2JnTHNnMFlsNVRpYTlnX3daQXdtYWU1TmNqSlFlUzFoVHVmR0NKeUpvZjNiRUFMSngwUWtLSzJPb1FpYUF2S2pUNWdmOS1jWGtqN2Q1TDN4el91YUk0NVFfTjJTUThVY0tmQ0tGMmdWaTl6MmNLcnZPNE1DOWpVLUFTVnlqMFJ6SC1lM2RZLUZyNHh4TDdLZkJpVEFIMmo2QnIyRmY3V3VWekQtOEM3cGFtTUptM1hNRlM1QURtSQ?oc=5",
       "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T17:31:11Z",
+      "published_utc": "2026-12-15T14:09:56Z",
       "tags": [
-        "weather",
         "LNG"
       ]
     },
     {
-      "title": "U.S. electricity rates have increased 43% since 2020 \u2014 and your bill is subsidizing data centers",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFRQTUhKYUctVUY2WEU1UUhVTVFmVHMzTFpQZkl4ek5HWjJyVFpuTXJaTUg4UWpSQnVpWlo5NWFpSkZUOVdLbjBnWjVSWEVGdmZpOUx0MTJ0bVg3V0cwMXF2eFRvLUVWdF9EbGdVb0NsMG9faVV0bVh5UlhLUHk5RkNvRFRxRkhKQ2N6aHkzSk9ZT3lKbi1V?oc=5",
-      "source": "Fortune",
-      "published_utc": "2026-12-14T17:23:00Z",
+      "title": "Egypt's electric motorbike market boosted by fuel price hikes",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnhCdWVxMnBhamVCQm1ncC1waVVzelFJUW5CclBscTh1SjZKZlVxcmM0dEM1V3FPei1DT1JkVXE2S09rLTM3M0FUYlRsTFg3QTFKcENpdEZxZ3VuZXJwUGdBOWxqdElGZFd6d09wU1FBMkU5eG5adzNFeU1wcUZqRllVbWdfczJkQjZtVmtsTXBUSEpjQ00tRXpkaHcyeEItTmhhSmllT0FTZVYwQlE?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-12-15T14:05:00Z",
       "tags": []
     },
     {
-      "title": "European Gas Drops Below \u20ac70 for First Time Since September",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGFvWVFuc0xhZ3JaMmlfeE84YUwxUDNSNVVuSDg0eHFFUERVU1ljNE1jVGxZTF9mTWFNZ294MFhwdWtScWFWa3k3UjFEVFNsRm92eUUwOVk1SG9TUW5sdDFTMjc4c3NBNkNaM29adlY5cE5tbUtBOEJ4N1hEMjB2RXJIMEZ3Wi1QV09iWUhFSlNHVmhZdmhNc0F1ZUtHYWJFMFVNQW9zeGo4VmtWUnc?oc=5",
-      "source": "Bloomberg",
-      "published_utc": "2026-12-14T17:15:37Z",
-      "tags": []
+      "title": "Canada Sees Scope for France LNG Partnership, Minister Says",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTFlXzVkUTdwdjBTTGxuWF9la2EwN1lQWWh3MGt5UER4Q1hCanlUT3JicFNsSExWSlVFaXVfZmdMZmgwOE5WYTFVT1JtbExwMGJjREZzVENDS2lYcHBWc1lSdnJUSGE4aXJIUHFTNTZOSHlPMGdianNMZDE5ZXlMNms2RFJheFN3OHhfWmVxa1hOQQ?oc=5",
+      "source": "EnergyNow",
+      "published_utc": "2026-12-15T14:01:52Z",
+      "tags": [
+        "LNG"
+      ]
     },
     {
-      "title": "Natural Gas Futures, Henry Hub Cash Prices Diverge as December Cold Snap to Fade",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkVuOFhtVno1eC01TzhMX1pnd3d0MC1hTTlobk1CdHNWeFlVMkRtNDBnbzAwWTF6Z1ZFaFp4Umg4WTRUa3ZieHVBazkxVGM0ay1fWV9EenNpa2VVYnhaZUtjNXhDZFUxQ3lsMEdqOFJYUVp6X3ZHMkVwenlYX1NPUlBScGZUdkxTbFhYVWFacTVaU1VHd2RXdFMzVHdiVFZ5bkNVekpYQzd3akdMZm05Nkxjdw?oc=5",
+      "title": "Can Natural Gas Make Another Run at $4?",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0ZuM0FTVHVNYTZicm5Na2RrcGdXamo1MGlveTF6bkJPWFh2akdFQUJnQm1DRmFzbDlwblpULXZ2ZzQxLWNTWDdBR2s5UjJ5VXJYSVA0NUw0MWV3V2w2V1RYOHh1UnBZRTNsOGV0TnRHY3dtYmdUUWhXWG1SelhsWQ?oc=5",
       "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T17:06:02Z",
+      "published_utc": "2026-12-15T13:44:15Z",
+      "tags": []
+    },
+    {
+      "title": "B.C.\u2019s cheap natural gas in question as LNG exports rise",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTZQWl9tRWo3Q0oxY1N4N1FFWUlOclMzTnhfUWhBZVhUVXJXRlhRLUI0M0hNU01iRkwwZnZobFN1dUJCVXZ3NFlNZ3poSzgxaFZhT2ZUeWFWZ0hQWEtOaENMVi16NWhWZzBoXzdDQmFUTjJlYmN2c2s4QnNKMjE5SmNpMjhDcVA4VWxmLU93c04?oc=5",
+      "source": "Business in Vancouver",
+      "published_utc": "2026-12-15T13:00:00Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "Norsk Hydro increases loss estimate due to dispute over gas supply in Brazil",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaWtSQjR3ZXJXSmM4T2JkQVVrVTB1RXZWUEhsWm14XzAtOU8xalBaUE81N3pkMFdyVHM3Q2N5Sk9CdUg0YnNBZVkzOG5Gam4xYUFyem5KVGd0V0FIVmNuLWJtVGxmeERGS2x0MkQwbHdZRlFQaXhDcTdDSUt2cHlPNkw3TzRPUEVuZlZwLUstcmpCeU1Wb0pobl9BeWN4dzJRVVFXUWdnVGVWdXVQZEV0dw?oc=5",
+      "source": "BNamericas",
+      "published_utc": "2026-12-15T12:12:00Z",
+      "tags": []
+    },
+    {
+      "title": "Current price of oil as of December 15, 2026",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fTHNnX0VYdlJPUEs1NkxqTFZDalJweG5XM3NPZ3dsLW9waHZUa244ZER2dDZDWGZGVDNic0xFYWVraHVQVHN0cHQ2SllkQWlxMmJEalIyNERWaWtZVjd1aERn?oc=5",
+      "source": "Fortune",
+      "published_utc": "2026-12-15T12:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Qatari LNG tanker attacks raise concerns over Gulf shipping",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWJsd3BtS25xUGFMUEJ6bXZyXzQtaGJfbDFNbDJ6ZjhDa0pSTlFreElOTDFkWmJzaU1fZVR6Q0hCNXlrelFWSFVZc3NPdFF2Qld0emlqZmljRmR6eGRYR1FkT2hIY3VCaTZrbm1zYWxPZDBHcXR6V1NzdFFmSmkyQjZvZThDVDgzbnVnbkJhS0s3VldYdmc?oc=5",
+      "source": "NewzTodays",
+      "published_utc": "2026-12-15T11:39:31Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "U.S. natural gas prices could extend rally toward $5.90",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW5YSzJWVkNVYXZyNWJja0NRZGphYjJSRnVyZm13eFlSczZnWkNGb0h3LXZ5WndNSVZDN05uNmlWVWF4YjhpeGNfajk2MS1oeUFaYWlUNFU1QzlTTG5jUVRBd2FPcUhwalE1amNGOGpSNFVmRU5Za05kelpDdzdDazV2ZnY5Z1g0eG5B?oc=5",
+      "source": "Traders Union",
+      "published_utc": "2026-12-15T11:11:38Z",
+      "tags": []
+    },
+    {
+      "title": "GAS PRICE DROP CONTINUES",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44NnVyMXQ5Nkw5Nlh5MnhYSTRENTh4Mi1QX3lEcGkwYXpMcEJtdUhYS3ZvcTJLSXliRzRTVS1vb09SdmdYR3lnOUVOZU9zbkYwTW83TktZMnFNWGdWcTRUZUNlZHRhMHF4QnJVSjhwajhRZw?oc=5",
+      "source": "WCCS AM1160 & 101.1FM",
+      "published_utc": "2026-12-15T11:11:09Z",
+      "tags": []
+    },
+    {
+      "title": "European Gas Prices Stabilise Near Two-Month Lows as Reduced Storage Levels Offset Strong LNG Supplies",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVGtxWlVTRm1UMUFHdUlTaFduVnppdXBrSVdBcXBrT20zSVJsaEN6Y1A3V1pQemFERmsxNWJZQ3NMVWdzSjZoZFVhQk4yazJFSDhtNm1keVJUSG5uWUhOZUlGVWpfZVpTTlhZY2pkbk5SNEpKVFpkeG9WZGZzOE95VXoxcUpQNWx0Nzlj?oc=5",
+      "source": "Yahoo Finance UK",
+      "published_utc": "2026-12-15T11:04:51Z",
+      "tags": [
+        "storage",
+        "LNG"
+      ]
+    },
+    {
+      "title": "Mapping the Market: US natural gas prices may be set to rise further",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTG1uc0I2OE00cXEwZl9Ccnh6MjRsaWExZlAzT1FSendTeUpra1lSdDBzcHh2blQxNVROemhVVDYzN2cxQzg3eEJQY05KX1pDQzV0MEZNR1JDcnV2cjZGaHhjcGtHWGlpeC1vQ05DQnBTd1ZuSnljdE1aRU1sOWR2SWhNTQ?oc=5",
+      "source": "Reuters",
+      "published_utc": "2026-12-15T11:04:02Z",
+      "tags": []
+    },
+    {
+      "title": "Kwik Trip, other chains allegedly collude to fix gas prices, suit says",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZC1MSm1LZXhzOUlyWGhJNVlGY3Y2VW16XzlxVUhzNzZTS1Bya2FjN3lVcVM4T3U0Mlpud1g3SU9UbWZRdmpvWGtaMGVvc0xlTVNZbU04Y1I5cGlDN2tBRVdrZlNWcVRCZUdhUjBxNjFGbkNHNzRySEhQQTE1ekg2c013Z0hjNzVJeHhqQ053czQydUtmbmxGeGRKazRsVl9rNEU3UWdROE41MUpVZnR4UEdkelNFaVVPbDBKTGd4SjFRRk14UFVGcEdQZUx2YTdOYVpNWQ?oc=5",
+      "source": "Milwaukee Journal Sentinel",
+      "published_utc": "2026-12-15T11:04:00Z",
+      "tags": []
+    },
+    {
+      "title": "I spent 30 years in the oil business. Texas should suspend the gas tax.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZER0RDBvTkJjQWNfU0RLNDI4NjdmZ0lpdFplZUozSVhvRG9STTJ6bjRJNFZKWHFoUFBiaXJaMFZRUmJ1OU5hV2MxR3lhS0FxQzdTcjJ1dHZhYWJ0c2tKQ1pmLXMzSEs5SEVLRmV0ZDVmWnBjWTQ3LXJsQWVrSU1PVXNKbjNZWkRFTGs2V3FfN1RvbXpTZnBrckpGRQ?oc=5",
+      "source": "Dallas News",
+      "published_utc": "2026-12-15T11:02:39Z",
+      "tags": []
+    },
+    {
+      "title": "European gas steadies near two-month lows as thin storage meets LNG surge",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3IyQTJENUpibHIzRHJJTnNTLVdURXhOM3E2T29FZGxVTWU0bmZGeXoxUVUtLVRXbzdSamtpbV9KOTFBakdVejlYWEo2Mkp5NUxlODlpNDd0TUg0bEozZXI4YTkxajRnMUNUZmU5cm1wb3FzQmo0OGZlM3VHY0JvV1NKRkFhVkJFUU1xNkgwdGhTUHNBbnQyLVllOU5IQ1pMTFE?oc=5",
+      "source": "PrimeXBT",
+      "published_utc": "2026-12-15T11:02:02Z",
+      "tags": [
+        "storage",
+        "LNG"
+      ]
+    },
+    {
+      "title": "Feds accuse Kwik Trip, other companies of gas price-fixing",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2hjbnhlejJFd3JwaEZLOXk2MDJTbWtOMFYwaXA4WGFrYXo1MUVMVWJsXy0zWXdvQ21lNHM4RDlld1hKZlNwTTh6OHhMVkxWZldqTUIzMjlKeFJpRl8wU1ZUR1dEbnViY0QxMjhZaTB4RGFGSnJ4ZWJJSGVhWlpUZGl3NllnWU0tdzJqY3NGdWFpX2RVUjYwTUZHVDBodw?oc=5",
+      "source": "La Crosse Tribune",
+      "published_utc": "2026-12-15T11:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDJjS3RXal9vbXhOc1ZwYzBEVGhuN05ncFh6MXFzczNwQmdZOGthdUhzT19BVFBaNVRqeDBUSjdxSGZWb0VUT3pfV0pRcTQzNURlZkc5WGF0eGM5TkhVdjFua1FoWTdleUp0TzRtRGN3bUp5SVRfRDdydU4zMWRHdFhR0gGHAUFVX3lxTFAzTDhSb0NqamZLT2Q3VU1YTmVIYTVrTTdVYXB2Qm92OWxZQkczOEQ1TjYtdjlnVVlZZWJZNVA5OVM1WnRCVWVUQTRLbDdpVXgtczhSbnZibTNsVGJHM2hyMGViV1lNT1BHY1BvWkR4UlhnRWIxcHNIWFdMSi1wTEVmeVRGX0sxNA?oc=5",
+      "source": "CNBC",
+      "published_utc": "2026-12-15T10:00:01Z",
+      "tags": []
+    },
+    {
+      "title": "European gas prices fall below \u20ac70 for first time since late September",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhdFpUdUM5dGtpcERfcFhkb3h2M2lzTVQyZUd0ZllhaHloREZiWGswS3ZKQTl6OGFmN1RnZnJ1WUpuZjMyT3BhaEt1VUlvdWlLZHFoZUJJNWVHSDg?oc=5",
+      "source": "AzerNews",
+      "published_utc": "2026-12-15T09:36:00Z",
+      "tags": []
+    },
+    {
+      "title": "Qatar LNG Tanker Damaged after Hormuz Strike",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2ItTFR2X1pIUHRCSjJ0cUxJSUJHbzdsTUwwcWNic2Zna0s5WEl3ZHEydUZRZkhEU2o4Sm5iUEprVndzNlB4eTdkTTlzQVdaUkxGMVdoV0dSRUY1Vm9CeGluUXpaelNubVVJUnZxTmtEY0tSWFBkWmZ0NnBlc1dmb3FoV1E2VF9NbXoxdlNJdTJWb3lNcEx0dDd6eHZJYUhkaXdHZVhUellBUQ?oc=5",
+      "source": "Rigzone",
+      "published_utc": "2026-12-15T09:28:00Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "High Natural Gas Prices Elicit Divergent Responses in Global LNG Market",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHLVlEZS1TeVFULWdfTlQ5bkxOb1Jsb1E5Yy1MUlhCQzE5WXpWZ2ZkZ0hBLWZPTVZyVVg1RmxCNHY2MlhybUJtNGw0WTlRUFoydnZiMFpBZG5QQjBrb0E?oc=5",
+      "source": "Sunsirs",
+      "published_utc": "2026-12-15T09:19:50Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "NNPC, Renaissance Target 2028 Investment Decision for $12 Billion Olokola LNG Project",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXg5UHpiZnNUZUlPVUxtYmJ6TkRDal9QakdhV3E1a0ZYZU0tMzBwdkF0d280UHR2VjhUVFI3NXNlRXBvMUl0NFN1OC1pRWJBbHVnbEhUcUhNREI3V1FWSno5WlJjUmhuXzdGdW5adnVNZUpxZWFhaGpHbnB2VFlNZ2NGRTdnNGV6MTdpdU9rcDR1WVBpRDltR0psR2JaRW54OWNsMHBjZS1hQTE5VktjNVdWQzJvdkhoVVN0QTln0gHDAUFVX3lxTE51Z2xzbHVYMDBlVzZ6YWtpSVRpQmJCOGcxUjdyeUVfbnFVQU5rTlA1czFFTlJUMDF0TVZhOUxFeGVVTzNVWTY2VzdYOHAtR0FqTWVsejE2SWNRQ282SmRoN28yajhDREFibDQ1ZHZDUW5oM0dMRlBJQWY5VkdINHoyUVZ2a19WaWY2N1NiUlNzbVRQU2lEMkN4N0FWeWJ6b21NbXVwdlpmbTZ5WUh0ZWxGZk51N2xPaEVOT1pKa0p3SXF3SQ?oc=5",
+      "source": "Investors King",
+      "published_utc": "2026-12-15T09:06:32Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "Global LNG Supply Challenges To Spill Into 2027",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDM3o4VW5kZmVfcF9TcTBXQ29hZDNVajlMX0xHbGt5ZzczRkJHR0xJelVFRlhvYTM1Y0hKdUNhOFVvT1pXMndHV1UzRl9pN3JlZU9OMTdGUG9Ic0pENy1pLVJ6cEF0UW4tbXVwNHlLUVVNVzROdFhtWktR?oc=5",
+      "source": "LEADERSHIP Newspapers",
+      "published_utc": "2026-12-15T08:23:15Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "Are Demand Pressures Straining U.S. Natural Gas?",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjgwczJYeFNRZVh3LTRzbWlNaDdGaU9ycEV6c05OT013Zlc1RTBlSlI3Qjhseml0dzNsS1lpRXgzREVraWM3OGROOUI0TjItbEpSVk5UWlIxaGhRdk91TWdTVDJkclJySDNfUDM3YjJ4dDVGdWhDOHhnTnJoc0x4NW50MkltM1p0cFNVTzJOZjNEem1iNFlYR2otSmE1UQ?oc=5",
+      "source": "Industrial Info Resources",
+      "published_utc": "2026-12-15T08:21:48Z",
+      "tags": []
+    },
+    {
+      "title": "NNPC, Renaissance Africa, sign MoU to advance Olokola LNG project",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTVOOE0ydWFSRWp6OHRRc3NxalhvUDRfcGNGY25nVDBSNzFPSTk1akk1OWtEUGZJZHBBRnExam94LWxXa0N6UGNmWWlYSXpRWTBrWHBVeGV0WEtZUk5XVmhxV1pac2E4R3AzYnQ4NS0xbFRDVmcxcndSRk16ckhyS0U4NTdWYzVhZUJpM2hCdl9DS3M?oc=5",
+      "source": "SundiataPost",
+      "published_utc": "2026-12-15T08:06:54Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "Supertanker rates topped $1 million a day in 2026. Shipping's war-driven chaos isn't over yet",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXlJbFUtV0NFVzFUdHpNLVMzZGZfZE5MMFFxOUpiejlOS0t6XzYweGtPVEFJelNkcGMxUEZlYktVcW1FVEhoMnpNYWRHVHpaa3hSY0RWekk3bXNUMFVXNS1FejNQYzFENE5WWWF3V2tOcjB5M1BaWUlldVFWU2dpYm5ab1Z4WU1zbGZoYmJ0QVBKZw?oc=5",
+      "source": "Fortune",
+      "published_utc": "2026-12-15T08:01:00Z",
+      "tags": []
+    },
+    {
+      "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRE16Y3RKb1hpVHB3b2lEdGY5RVJXTVNaT2htVjR6Skx6eFFLeWktdEJ3U01HZklZS1UxSjI4ZEI2djNTaFlTN3NYUzg4YWhseU1YWGJlSG1VcE5wSUpNODBYZHlhX3NpOE5INDlSV01JUkx4MzA1RkkxRGxkOHVMdVZGQWVZNnM0N2E4bU9fQm4zUG5DalZBMVB3eTQwZ1VRdnFmQnpIbHdOTEw3UlQ3Z0Y5emRYUQ?oc=5",
+      "source": "Bloomberg",
+      "published_utc": "2026-12-15T07:38:00Z",
+      "tags": [
+        "LNG",
+        "supply"
+      ]
+    },
+    {
+      "title": "Trump Demands Lower Gas Prices From Oil Companies, Chides Chevron CEO",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFJ6YmgybVVRNmhHYmszYmhFVkw0T1JFQVFNUWk0SlRVMk12T3dZQzl5UmcxX1U0TGVqajI2WUJfRnhJOVhzdWt1XzBoQ3BXQXNuREhoZTg0eExLQjNLenYzd3pJeXZiZkExbG92UGFEbEU3Z2FmbWRTdGRYVURfVVl2NC1EYkIwaDl4V3JaQmRtb3ZHX05yYmRYZklwUEpy?oc=5",
+      "source": "EnergyNow.com",
+      "published_utc": "2026-12-15T07:30:07Z",
+      "tags": []
+    },
+    {
+      "title": "British Columbia\u2019s LNG moment is taking shape",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVBqUTVrZC1raVRkb3kxdC1aWko1WkNZQ3NORDBrUzh0bW5uVEQ0SURyNlpQRlVFUUZyRnFPelU4NzBNNjhSWl9iSmM1OG5xQmtRcThWNHpGME5yakdfLWNCX3NBdWQ0ZEU4WFlLTENYcDJybnNRUjRSYl9VcXhuYUhLYzI3ZmdtT1RhMDlKaDVxOFl5bzNQOUxHSm9aTkY3a1c0aHJHVnB6MFpiV2c0clJ4RV9LUlV3Y293?oc=5",
+      "source": "Enbridge Inc.",
+      "published_utc": "2026-12-15T06:22:24Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "NNPC, Renaissance Advance $12bn Olokola LNG Project, Target FID In Q4 2028",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZlRSVDZheUJ2N0N1cjh2M2swMG9YZDRoTUMyUWotbDJLZThad1VoakVDSGFiMTZDeDlFblQ3SDhzejZRWklVM2JNbncxVi1RdVl0RldELUQ3QWkwVXFPNndzTkxKR1ZRaHRlRWY5NEhlZllSYW9aYjFxODRpcS14WFZQWHZHeEUxVm14YnhMUlphMUFmYjViTw?oc=5",
+      "source": "Arise News",
+      "published_utc": "2026-12-15T06:18:01Z",
+      "tags": [
+        "LNG"
+      ]
+    },
+    {
+      "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
+      "source": "FXEmpire",
+      "published_utc": "2026-12-15T06:07:00Z",
       "tags": [
         "weather"
       ]
     },
     {
-      "title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDd3WFZjeHlOYUlCNmRYekUyRlpRSDI2VFY2b1NGTmRUQTY5MVZoWUZDd1AzRzRleXhvaTlaOFdLT1dBMmNCRXU0VUZhaTV5VWlHQjNiQ0EyNng0Y3VqMWx3bWt2UWpJQUhMY3VqY1B2eG9FNmVBSFVULTByVDlhMzM1aS02bTRzZEpFUHNXaHJKU00yenNYVEJDMVk2el82bFlr0gGoAUFVX3lxTE1zWExfd0hnWE5zaWFMZ0Izb011VlNjM1JpdkdMUFNoTHZhN1hManN3enhnUGU2Rlk1SkNsT1FaYndONFczSDBkWHJZMDlDREVQdEVLRDkyUDhxX0pfT3F3OXhsa2pnSUFMQWlJWHd0YXN0V1NBaDZRYWptNFV5em5pbXZNZU9KdlVINU1GRWE5M2ZITjhRMlJ1cVk0SWxKb0xMdzM4ckc4aQ?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published_utc": "2026-12-14T17:00:00Z",
+      "title": "Natural gas production impact in Trinidad LNG sector",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1hmUEFfYjRhR3NjdFdWSGJPeHBmWUFBTzFZS3Y3R3lTVy1CUVlXa29MYzhOeEdlaUxQNkFQdnVxaTM1Y19wQjJVUzdoNGRTamFSYU4xM0k4WDBtVHptbzRNdmZYendYQVI2b0JubWdvMXN3Ti1MUmVyZFptOHZZd3BMMjFTUzRvSzZZbmFTbDlwaGM?oc=5",
+      "source": "NewzTodays",
+      "published_utc": "2026-12-15T05:52:41Z",
+      "tags": [
+        "LNG",
+        "supply"
+      ]
+    },
+    {
+      "title": "Attacks in the strait are spiking. So why are US gas prices dropping?",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yMDZGXzN0b3J2UzM1Qm5iTzFVLWdPQ2VTbGwtQTZtM082M0UtUi1iSW9xLW03UEZHVnFidXA3ZHJISHFEU2ViUmZwNktXdFVrcVhVSVhleXBlbmVLQVJvS2FfYlk?oc=5",
+      "source": "Responsible Statecraft",
+      "published_utc": "2026-12-15T05:06:37Z",
       "tags": []
     },
     {
-      "title": "Roanoke gas prices down slightly over the last week",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZlU5WTcxMHBieDlYSWk1V0ZIdWp5SzJvbE5RdFI2V3NrZjl4aTFLSlBCT0ZTVjJIR3VXQWN1VUh6c2RuaTA5OGt3NFFIMUJrRjdyYjBpYk96WjJBeFZEWmRMMExIOUVhU0YxZERvQkM0cjczQTVOZEFiU0xNTFFYMnl2YXpsLXow0gGcAUFVX3lxTE9Bd3VoX0RsZ1IyeHlYSFJrdmFQRFV5ZGg1Y2ZrR29udVFldEpVSzdUZzQ1WmxiN3BINGs0a1NtelJ4RGxtMXF5TlA1eGRRbldFN1Q4Zk83Q1ZMTmdsVXNTTEFUS0ZOdDVKTTZBbDJCX3FjYlR6ZHZibjNUNlpBZE5aZkZORmh4RlJCQlNFaGlPdEwzalFfdFV6cEJEag?oc=5",
-      "source": "WDBJ7",
-      "published_utc": "2026-12-14T16:54:00Z",
+      "title": "European Gas Prices Hit Two-Month Low Amid Winter Supply Risks - News and Statistics",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzZ3Q01kZlVjU1c2VEFMb3lrZUVLZVRnenVtYTZYYk1QQXh2VVZlNTBiX2lhV2NlajdVYXdIMUR4MVJuVkFlRFJpcmVfeDVYdllqQnJzVWdMUjdGX2taVDVVaFFhT1BuNFNSanktQXBHSW1paWk1bTZia244NWZvZ19YWVZpc1ZCT0RPV0Z4MA?oc=5",
+      "source": "IndexBox",
+      "published_utc": "2026-12-15T04:50:34Z",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "title": "Natural gas prices continue to fall on New York exchange",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhfSUg5YUNVUmx3S3NvSFhjekFTT3FmMGJ3NkJua1hDSmNKNUN5bThmY19SbWd2Z0ZsOXEyTnFUQ294T0E0R0VXWGFrSjNLQmNLU1FDWjU4RXZJSTVBZGEyTG55dGV0TDJCS19mNmZpTTBFX1YyZXpsc3lxOGpoSGVQTkxZOHRUQVUwMVlldTNfMXpXaC0yd3pJQ0hlYURDN2gw?oc=5",
+      "source": "Apa.az",
+      "published_utc": "2026-12-15T04:50:00Z",
       "tags": []
     },
     {
-      "title": "Merced County gas prices continue to dip as Middle East outlook improves",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBZmZSdUNIWG0zaDZndHgtRlVQVmxvUDNFdjl0UjBRa1Q1Qkt4YXNvVnlkQzN3bDlVQUNQODJDdC1KNUpiNTNxYm5za1B5Tzg2cHFOS1BSRFZBNEhwbmJlbWZUVGNEVHNlQVFsbjVzVdIBb0FVX3lxTE5UakFSeVBJc0FWSGs1R1lxRWxDMFZ5WFNnR2tHVm1XUDg3N0RUNlNfNmZ4VHBONEUxSFgzd1JZaVF6eldPajg1d2V0ZnVGX1NzQTZwMUtuem5TNlpQYno3Z19OUWlXUFhMR18yLW1GOA?oc=5",
-      "source": "Merced Sun-Star",
-      "published_utc": "2026-12-14T16:51:00Z",
+      "title": "Gas prices fall as food assistance needs rise in North Dakota",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjNWVjNGUmxtTmJMUWIwY0JKVkJhUVRfVXlBYWpENEdhZTdxUEFyZjFFcjlFT0lNYmtGWkhIcXZlMV9IVHljUUI3YXg0dWFCWEZ2T1F1TktVam50LVcyTjBYM0hFR2VvT1dCcFVfWjVKS2FGMXlBX29QUUR1cXRDSjlCUTM1QUdKM2ZfSHZIS3o5Nkx10gGoAUFVX3lxTE9Mb2lWM3BhMUVidEpmNzZpTkYyY1R0U3kxdzZMZzVpMnl3Rzc0SzNaeHNqODNWdWtQQjFrbkRXV2Z2eVNwNV94NlVaYnotTGNEMmRtQk5jZU9TeFZ2ZVcxVFNYck82MXE3TVYzRWVzakhxOVlibDhnWlpIenB2QnI3eXVqYzYxblh0Z2tnekhaZ1A3bWo2Zk9NREdBTWNld0U5SzN0YWtlaQ?oc=5",
+      "source": "KFYR-TV",
+      "published_utc": "2026-12-15T04:41:00Z",
       "tags": []
     },
     {
-      "title": "Oman's gas trajectory in focus as LNG expansion and GECF outlooks shape energy plans",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2pfd0FrZVY5bGJfa2FwaGpoakFKd2FkeWhFWE9rMHlhUXlWZkc4WTJlTGpoajBSTGxfZVdZRWJyVVhlUmd6RHZkMDljQ1ZEcWRCRjZDQ2FFRXp2YU9PMjJJUkVSV2EyWk1CWXpBc0taN0ZIYU1YVGdCNDRwQzlHekI2dkhEa0I5R1JkM0d5WW1raF96UUdFQklEMkp0NzBVZTM4Xw?oc=5",
-      "source": "ARYnews.tv",
-      "published_utc": "2026-12-14T16:47:38Z",
+      "title": "NNPC, Renaissance Advance Olokola LNG, Target FID in Q4, 2028",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEh5X1RRaGRPOEY5NXdITFpfNzE2aW83NHlPaUxTZ2ZTQ2dwRHp3S2Z5LU1LaDJ3dlFpTXQ3Y2FmSC1aMzc1d3AzUmlFVk9aY3J2VWhpWDVFU0V0Z1pQNU1SOHhNVEYyWHZJT3JJRHFOanVyT2FfcDBHU2dnWU9UODFZRjBlOE9zMG9uQVpZamZMNXhtS2FKX2JXQlFlcGs?oc=5",
+      "source": "THISDAYLIVE",
+      "published_utc": "2026-12-15T03:38:43Z",
       "tags": [
         "LNG"
       ]
     },
     {
-      "title": "Gas prices are falling. Why is airfare still so expensive?",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlhZZUVSVmx2c0loUHFBcGhlUVYyUnkwZlMxaEtfeEJTQ0lvS3I3N1FYMEIxWGhXOTYwSEdyMjdmelNZV3BXRG9ENURZZVlNd0J4V2lnOGstZENrZWptY2VqT0tlOXl5SXNLMVBkUlJVQUpsTE1WeEY5cndOQkhDX0d5bTRMU3N5SzBsYmVEc1pFQQ?oc=5",
-      "source": "Stacker",
-      "published_utc": "2026-12-14T16:38:16Z",
+      "title": "GAIL Shares Rally 43%, But JPMorgan Downgrades To Neutral On March Quarter Margin Risk",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UOFhQOFRNYnpIbzVUTFNka2xJT2RXcmY3M1l0dWZZOUhuTFE4TWhWcUQzVFJXVjV1ekZOSWhYWVNiUXpVVElCMnZGbEItR1pWYVVz?oc=5",
+      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "published_utc": "2026-12-15T03:31:52Z",
+      "tags": []
+    },
+    {
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts \u2013 Oil Rebounds As Tankers Hit Mines In Hormuz",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3R1WTNmbV9wNFgzeUJ0clNva01ObDlrZl9PS0pqcVRCUnoybUZyd1NFZ3d1SENSNFRYZDQtZGlGS0plemVUdVp2dUhRb0M3N2pjOVJDbTZDTFFwd1dFM05NdlFuSTZ2N1lUOU5LMmxWOTIzR1dvbU1WQ29lTzRiSnBFUHlrbzZfSVQ5VGppblVIb1pTMGNkTlRXckdQZkpJQUdsUkpnRE85RWZuUXdWMnlBQ09NSFBJRy1VS2psYzNzZW43Zkc1NjNHbjRUZFk?oc=5",
+      "source": "FXEmpire",
+      "published_utc": "2026-12-15T03:00:00Z",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "title": "Natural gas price on Dec 15, 2026 at 5:00 PM EST?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tN1ZvOEFCZUthOHRZY2RMVFpObmNoMThqSUtFMzQ3b1A1NWNLM2o0OXFhQ3ViOVFrMUNSeVVtbm1IdFV2Qjc0cExmcExwSEVBVWlxaEY3d3I3NTd1ZzJmT2k1NTUtVlU3RGM3QVFROA?oc=5",
+      "source": "Coinbase",
+      "published_utc": "2026-12-15T02:50:00Z",
       "tags": []
     },
     {
       "title": "Analysts say developments in Congress, Israel contributing to lower gas prices",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEJ5bjJmak1LOFZWUGNJdlkzOHAtVWVSMlBxRXlSZlRvblg4VUJOeXFLWjhYdmdXdmdHMUhkZllMSWlGWDNhS21DODJLX3Q2REVjSUQwVzFlUXZReGM4SGg1NzhvRTVuZDdNWVRnU2UwTXA1b1licDJqY0dIbmd0X3BwQXh1MWtpaklia3J2Yzd3QmFZN1hyN0E1R0wtd282b1BsUDVWTXB2SGMteElodlFiRFdGaUNRQUY2R3JjR1ZvWU1OSHduUFJHMDdfMnc?oc=5",
       "source": "WLUK",
-      "published_utc": "2026-12-14T16:25:14Z",
+      "published_utc": "2026-12-15T02:11:46Z",
       "tags": [
         "policy"
       ]
     },
     {
-      "title": "Petronet LNG supply cut raises India\u2019s gas risks",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KYU4wdnNPS3FDSGpaX0Q4RnZrVTk2ZmQ5YjVfVU5KaS1faGZnaUctbVZKaUEtMkZFWlNEcWlOVWNOWmlqYnBoaTdGdzRvMkxXOUcyQ2I2bEV6a1VPNTd1TzRIZ096eGRSZHA5TnpCV3NxSDJVSG1YeA?oc=5",
-      "source": "urbanacres.in",
-      "published_utc": "2026-12-14T16:10:43Z",
+      "title": "Gas prices below $3 bring holiday cheer to Burlington, NJ motorists",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YeFprcWdWVk1CTzRmOEdlcUZGeG9yQS0wOG9YU0M5b2htYkFnd3VsOUpOUVhudnk4Nm1GeVo2UmRFQm1ESjVZVXNqMGnSAVJBVV95cUxPb1RlZVNhM1Vkb0FQYjdRWHFucGphS3ZTOG9QX0hVbjNSMkFMX1ZuZ0NIcU1XLW9ac3hXT3hlWmVKSmJWUGwycE04OWNobHY4a0R3?oc=5",
+      "source": "6abc Philadelphia",
+      "published_utc": "2026-12-15T01:21:00Z",
+      "tags": []
+    },
+    {
+      "title": "NNPC revives $12bn Olokola LNG project with Renaissance",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkZ1SEhLbnhrUi1PR3pCeU5wNEFNVGpNSHJYX0g1YmN3ZWg4VWVGeVRlSXhxclI4d3czaldqZ0ZNYndhdk9rUmhIOGRVUUUycmlJSGNiRGRaZGFHdDhOelFpdTQzb25mVjZqWVoza201WDZldVNBejVIVVZBdE5qLQ?oc=5",
+      "source": "Punch Newspapers",
+      "published_utc": "2026-12-15T01:06:22Z",
       "tags": [
         "LNG"
       ]
     },
     {
-      "title": "LNG Strength, Doses of Wintry Chills Power Up Weekly Natural Gas Spot Prices",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzI5c0NvQ19RUGxoMFVKNFJVSXFzRTVjYW5tWUJMdG5IR0lmajBuTnVfcXQxZzNSZTFVMkoyT0JMRXFFMlJ6S09pY1B2QVZBeW54Uy02ejBKSHNuWWdyTEo3RE9TaG5NYS1xaV82QVVLLUplTHBQQkJ6cDctZ0ZaOW1fT18xSGUzeldteVlfT1psOG5MMmJKcERMOVpVdUVWa2Y5ak0wR2M3OXZGVkE?oc=5",
-      "source": "Natural Gas Intelligence",
-      "published_utc": "2026-12-14T16:06:00Z",
+      "title": "Idaho gas prices drop to $3.25 a gallon",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGo5SVlmTVpjTU1mSWxaYnJKUDNWNFJhTm5WWE5YeGJ3NTR1UG1VdXV6WDJ6SHdBOGZsQXlpUkp0MkZsTjg0dXRqREJSOEx5aFByWHJ1azZlbVhKY1NrOHNMMjlBN0JIdzRzekNsQjBCU0xkcUhJWXlVZ1pMamI4bUNqdw?oc=5",
+      "source": "East Idaho News",
+      "published_utc": "2026-12-15T01:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Petrobras considers starting LNG exports as Asian demand surges",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWhCczN1ODNZdS1UWG9ibGViUnhwaDlTRFc5N2ZsTUs0YTVYM3NmaS1NVXM4a3hVcGM5bmdyMHh6MHZyRTZGZGJhTUVtdFR4YUxCNUVvbjd6dnZaZGN1SmZ1Qzg4bFdzVnNLNEV1WUoyUWRqNlA4MEw2SEJNTjhoX3NzY0ItQjdOVjQ2cU9UeHFPMmtzOWprTENiTDZNS1hDRm9XSTRrOUxuUFd4X2RWUFZmaHNyNzZZ?oc=5",
+      "source": "scanx.trade",
+      "published_utc": "2026-12-15T00:34:12Z",
       "tags": [
         "LNG"
       ]
     },
     {
-      "title": "Class action lawsuit claims gas stations used AI to fix fuel prices",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0FKSE5nZ3FmWlpjWGVRMzRBbkJnMy1Qbi1zMmdsZlRfVmw4djJYdkFadUNHLUQzS2pJOEY3LVBXTUJ1NkJZR1pMSEFLTHZXYXZjQzBsclZ1dXhNS0ZqRm9aM3BVV2wzWmlHdjRMaHE5aHgxZnE1eFRLaDdjNTkwVWRfUXIzS0cyQW81ZnV3WTVRSkFuMXJiemU0LXdrZzlnaEF3MjNGa3Z5T2lRY09tX0h5ODI1X214TEtpcnBTRF9zUUZkS3JieA?oc=5",
-      "source": "Top Class Actions",
-      "published_utc": "2026-12-14T16:04:45Z",
+      "title": "Over a million Kansans expected to travel this Christmas as gas prices lower",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGtCbTd2UGpwMV8wSm5PU21NRl9LbnRDWnlZdFpNZEQ3enp3dUg5Y0NsWlNwU3FMc0ltQkpCNV91MXFHY3U5OV9FNS1WU3Y4RDl3TlB4My1GU0RDVUtzaG1pZ21ranZpQ3k5REdhbjJSbXB1amZaOUd0ampVZ18zTlgtMWUwakpJVEtKZGVZNmg2UnRpLWNWWVEwRkxtVEFwR09DYnh6eHRZbWc?oc=5",
+      "source": "WIBW",
+      "published_utc": "2026-12-15T00:24:00Z",
       "tags": []
     },
     {
-      "title": "Shell\u2019s ARC Deal Seen as Win for Mark Carney\u2019s Pro-Oil Pivot",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWR2UUUyM1BNNmdwdDB1T1VicDRyVkhTdEFtRVNtbUpicW9JRU5iZW9OQ3pCR0YxZE14M2dqWUJPM2wycEFWY291UFdXNG9qZkdXSkNGbUJtbnZROExraFlOYlY3TWZkeUtJVjdNWEdEVEM1dGZ2T3JVQjFXMWFLREhQOWhyeW1FR2dXcE44aVlvZDA?oc=5",
-      "source": "EnergyNow.com",
-      "published_utc": "2026-12-14T16:01:29Z",
-      "tags": []
-    },
-    {
-      "title": "Cheniere Swings to Quarterly Loss as Iran War Hits LNG Derivative Contracts",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1lGbHV0bE05eTVGdXE1cXd6RlZ2MFltZ1hKOHFhandrNVJEektLb3o1VGt2LW56Mk4tYlZJU1dHQmRBYTRld1FLTFpKQ0lwa3FhckdEY0ZUSWIwVHFJU1BySTRodS1qeXBjbHBzNVVuckNnWmFEdkhtdTlLdjNCUXRJNENBelVGUVFGRXJ1eDJ2bDdtYUI0UndYV2xVV2NIeGNyZjlCX1NXZw?oc=5",
-      "source": "EnergyNow.com",
-      "published_utc": "2026-12-14T15:49:05Z",
+      "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlBEeTA3YVE0ZWZSUS1fMEV4R080ZDdwak9PZG5FcFRxdTJxdE54TnNEQXFOQlRuT2EwQ1FRSjNZbU91WFBvc09vZ1NKdW14bVA4bkc3WFQ0YmhCZENhOGZoM1VwQ2tybGhwVzk5YUs5TVFtSGM1Z3R0QWtKMjd5RnNmWWUzV3FBNGJQT2ktVlFHNXNkeFVXd3BaNEItRXJ3RHFsaHJTVFlqdjBYdjN3dUhQVdIBuAFBVV95cUxOTEFvSzZkM2VUa1R0LWFCZ0xET3pXbVJSUHQ2MTMxTk9JVjBhVDJKMW1QLU96YmpTU2pwd2VpX3JNVVliY1Fwa0JmamRQdk9OeXRnVUUwTkNpTDBBVVQwYjY3cTBwZVgwQnlHeWhURFRUY2lFdnhPRm5qV0EtOTFmUW9zS1VOcHRJSXgyd3RPRjRkUVlwSTFmYWo1M1lWeEJZdGtnMDdRV240Rm1wRzQ2NzIySzNXMlJQ?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published_utc": "2026-12-15T00:00:00Z",
       "tags": [
         "LNG"
       ]
     },
     {
-      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHd1cDZxMlE1R21OTV83anNHRk9abEg4ZE9Vdm1QZ0xRNGxmdng5MEdwbVhRYXg2M0dhZjFjb2l5dm5NS2hDMktZVy1heDJPRV9KM0RxRXBiblBnd1FzSlpZamJSM0FWTzdCemFRS09ZWnRUWHFYNXdwTVpuQ0RiQldvd2tkZmluTlVqbFFuZEgyMEttUFhuNWNBbHlnU0hWVlJr?oc=5",
+      "title": "Adnoc Gas Exploring New LNG Export Plant to Avoid Hormuz",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWx1RFpvTnpJei1USFNPWWVzcmRHVlE5WVQzb3cyYzN0S3RSOW1YM1ItdTdUVGo5Skp3VjZka2JucXV5UUNSeXNJMThBQzZkUHIwWkgwTkIxM0RpV0FFY3QwSEVqN2ZESmR3cFJndVZmLWdla2NsaVRhYms2VEVfbFFfMFhVbUdNNWNOLWxDYzA?oc=5",
       "source": "EnergyNow.com",
-      "published_utc": "2026-12-14T15:42:03Z",
-      "tags": []
-    },
-    {
-      "title": "An end to savings at the gas pump for Ohio drivers is quickly approaching | Gas Price Patrol",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSG4yUnQzNnVQSXZleXl4Z3IzcF9EbGx6bGRsclZtMjZ3dFA4V1VUMlA2VWtPOW5lZUo1WjVPU3lZN0lraHc0V3luSDJQYkZYZm4yQU9wcU4wdDVybW12OUlEWGlJQ2Nnc1dDekFuSDY2NkZmUUwwWmN2M2wycFA0bzc4a0toZmZvUDdDc1FIX21aMHJkUXFVaFdPZUhhZ1dfZGhMVFR5M0lFdnF0dFI0?oc=5",
-      "source": "WTVG",
-      "published_utc": "2026-12-14T15:40:00Z",
-      "tags": []
-    },
-    {
-      "title": "Natural Gas: Winter squeeze to persist before 2027 easing - Rabobank",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQblItb1g5LXBHbUthYW9Fa2dUcFN3LXlJekFnYmtNMG9taGk5T3M3QlBCWi1yQ0NvY0hKSTkyckIyb1lFdi10dG1nSGxqRWc0eTBoLUprTzBrZ3FvZ3R2c2cyLXlrNXdLblpCMXlweW9XNDJZcmk2dFN5NEYzdVBWZmRVTQ?oc=5",
-      "source": "Mitrade",
-      "published_utc": "2026-12-14T15:34:20Z",
+      "published_utc": "2026-12-14T23:33:17Z",
       "tags": [
-        "weather"
+        "LNG"
       ]
     },
     {
-      "title": "US Inflation Drops To 3.7% In November, Driven By Falling Gas Prices",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSEJpY0VWTTNIS2xUWGd5NUdEWWZJb2ozVll0S1dJWjZSN2dWMlpCZmlaVVZwanBDd0pJNEEwaVlzUHdaalNKTzhONjFSWkE3aVBFNDBoNDdTaW1xVGRNLTB5QkpwT3dDTXlPQm9SRGVvZFpvWmZZU0JPOXZycW9qUjdSektscUdNSENmZF9WSjJ4S1FpNHQtZE5NeFVFSzlWZnRJYkxLOWNEQQ?oc=5",
-      "source": "InkFreeNews.com",
-      "published_utc": "2026-12-14T15:30:00Z",
-      "tags": []
-    },
-    {
-      "title": "How gas prices have changed in Madison in the last week",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNU1DZUdvNTdnMFV5ZVlGUUpBVThSckhIMlpfMkp5bEZSaTBlUHhiUDhtd3dZSExtQkVTckNoYWU0cXlSSEZxeG1Vb01FbjJFbTJrUGtnOWZtSmxqNkk5WW1SN0IwNThjVzJEMFFGb0ktdHlheFJuOXVnaTBGYndPejlkRGJ4VG96b21FdXFsbXlnS180dkU0M2NwLW43bzhFN0xORHdLSnVOaUdMUUFuajlURGhScVVKbGVDc20tSENMR2Eyd204WHNEd2tISTktSlkxRzhsNA?oc=5",
-      "source": "wjfw.com",
-      "published_utc": "2026-12-14T15:15:59Z",
-      "tags": []
-    },
-    {
-      "title": "Regular Gas Averaged $3.46 a Gallon in Early December, Down From $4.50 in May but Still Above $2.99 a Year Earlier",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMmJhREJmNmp6eGRaMEVrZHd2cHZLTEpyUTBpVkN3Sk9pSVhwMFZzcjVxVVNpeURUR0duSV9oX0hiaWFnY2tmc2xNeTlKSFF2MjdRUHlZLTNVY21sZ2k3cmFOQ1hBOVBJc0xwS19WYUxLbTdfeG0wQnVUSnFjYXpsSzNhVm5nT3p5bkNlcXlLOXEtaEpaa0s0MFBtV001b0ZnZzdsNDR6VEJmbW9mN0p6ZHZad0JWR2FmOHpDRmxYSnJ0RDBQZHlHajRZQzYtb1AtdG0yRzNSOGJxUzVOMC0taUg0R0tzRmUxY1Y5WGEyM1BwU2M?oc=5",
-      "source": "24/7 Wall St.",
-      "published_utc": "2026-12-14T15:05:00Z",
-      "tags": []
-    },
-    {
-      "title": "Natural Gas: Winter squeeze to persist before 2027 easing \u2013 Rabobank | FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tdzNIY0tlR1h2Q0dxQzVUbGd1UVphaUNVbVV3b0pUa0w1ZnVWd1RxUTVhZV9xamRGeEVJdlRPclFjZlpsZWhZZUR1cHE4bk1teXNB?oc=5",
-      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "published_utc": "2026-12-14T15:02:57Z",
+      "title": "US LNG Exports Hit Second-Highest Monthly Level on Record as Europe Demand Surges",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXN6XzVOLTBpOG5yV1JfR21FdFdQUGdyR1lkTWxPem9YMFltUEsyQ3lPSnp4dXM2eVhYWWZ2S1lUQ1FCcXJFOWpUZnJNdk5nZkZMMjlwNUNrT3g3VUFSTU1KVFlBUlNpcDJRQnpwc2cwWUlRVnZsVUQ0WGdEQ05wM2RydWoxZkRhNnprbzd5bzVHSVR3cVVsMFZTcHUzQTg0S1BtTnUxSXFqQjBpVTVWbE5n?oc=5",
+      "source": "EnergyNow.com",
+      "published_utc": "2026-12-14T23:32:51Z",
       "tags": [
-        "weather"
+        "LNG"
       ]
     },
     {
-      "title": "2027 easing in Natural Gas to follow persistent winter squeeze - Rabobank",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVRCNnVRWEh2REpGTXltV1l6TUU0X2I0SzNsbFRkUUpOSldCQnhwWFdlNzZLMWwySXZPOTUzX20xR1BfTGExSm80MUFuQmdxc0E1NXhxby1fOHZvVGhzeGVJUDd5UkxlSndnNFowNDIzelA5TC1kTVVJYjZWX0JtMlJrMTgxM2l1cUhxOHdMZVByQnhOeThNNk5IVmdWU3lPMTRjRndEV3VPY2xzek1Gcm1hRDdmYWtYd25zcFpfaDlEYkRQTC1HNUhXUk0?oc=5",
-      "source": "www.tmgm.com",
-      "published_utc": "2026-12-14T15:01:01Z",
+      "title": "California is suing companies for gas price manipulation. How does this impact drivers at the pump?",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbzdvT2FiWjU5RzVLNUU1aWRwTWZNQXFZUW5CR3ljWm1OWkJ4ZGJ6NVhySGdrNEpsdWpXSUhZbDlCcmI1QXBNUEZ0QnhTaEdiSk1YOVVCbEgyWFRhT3dEdG4yc2FZVFBzU3N6MG1Dd2hSQ3hJMGQxNl9UeUo0SGFPaDNPay1EdUpXalFsd2ZiWlUtMkNENHcxbndXNW9sZVJiN0hUaFAzbGFGc2FxMTlyOWk2Um9Ha3loTHVYVmlSNVl4WWhrNlNlOGJhWUMxV1ltTFNoM0o1ZjhKMGM?oc=5",
+      "source": "capradio.org",
+      "published_utc": "2026-12-14T23:30:18Z",
       "tags": [
-        "weather"
+        "policy"
       ]
     },
     {
-      "title": "Gas Prices Fall 9 Cents Across New York",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOalJtWm1LVnFDTFpmV09tbFZua0theUR1ZzlZZmQweldUZmJWMm5FQ2NabjBDQkFCUEtyN3NRY3hCODRqUGNkcHJXdG9iWjI2RlNEdllNeVUxQTZvaUV3TVp3cnYzbU9Mc1pVLUl6dEkxOWFLem9Hai1UVHVIMXdIT1dycEp2ZDlwM21Z?oc=5",
-      "source": "Finger Lakes Daily News",
-      "published_utc": "2026-12-14T14:58:53Z",
-      "tags": []
-    },
-    {
-      "title": "Natural Gas: Winter tightness set to continue ahead of relief in 2027 - Rabobank",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYllaM3I5ZlVSelo0S3BUY2NxWFhrTEFpcGpSeUg3SC0xVlpNQXlZalFNN1FMVl9rZkptZFBNVzc2MGJPR1R0bGcwWmRlR0RFVXJDRXNIaVJJalh6cnMzRjBNY0R3cEktZEFYbzk3eWxCaHlGbFFJX1k1eFJ2bmxiamFQLU9UTlRxbXY4bGVuMnpKRlFSbk81S2pZZnZEMUVKM2JsaEc2OWMxVEVDZHRqUnZPNEZ3SkJqQXhEaHQ0eDF6S3JWU2dCejYzbUd2NkE?oc=5",
-      "source": "www.tmgm.com",
-      "published_utc": "2026-12-14T14:56:52Z",
+      "title": "TC Energy Could be Open to Return to B.C. LNG Pipeline Project as Global Gas Crunch Threatens",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3ZaVE5YekxXRjEyV3RCb0p5eGlzaVhSQXdFdl9NVGFTbkVvZTcybVZhbnhmWXpITHVtRjh3TE4wcXRsRXJIbUhZa2NYVFlYNERTdGpzbU9rcmlnbDd6d2gyc2lWTlpHbEoyNS1EZjFDSHVwb2NXbVB6OERUSjBZVXFxelU2U1pjZVFCdGRnWFRtcW4wWi1NZHBiTGxkQmM3aXR5aHRVWFAzVEY2Y05acVh1dmJwa1h5X3pJa1hEa0Y?oc=5",
+      "source": "EnergyNow.com",
+      "published_utc": "2026-12-14T23:23:45Z",
       "tags": [
-        "weather"
+        "LNG",
+        "supply"
       ]
     },
     {
-      "title": "Michigan gas prices increase 11 cents from last week, AAA says",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRy1XckxMWFUtb1FLZk1QUkJUSHc4cC1Ga01mcHp3djJMaGJ1WU9CaERpbnk0U3VhaWxFd2dUMEJ4VkhDamRKY2FWWXRMMFgtWWRsck9jdDlINmhlbW9ud2UzQ3V3bkQxZFBhX1BhdjNid2FnZGxqVnlRZEhIb1A4VTNNYnBzNjAxZm5oSA?oc=5",
-      "source": "CBS News",
-      "published_utc": "2026-12-14T14:36:48Z",
-      "tags": []
+      "title": "Qatar Brings LNG Tankers Into Hormuz Despite Shipping Slowdown",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVFmSDFRemJEREhkQVBYZzN6VUhYeEh3QUUtY1A0VVQzcS12RVhDb2pXYnp1dVMwdnFOVEhiVUw4QUVIalhLc1pQeXl4em5RTTJ1NHlfbnFtQlByTUtPc0xra0gxbUhjd0MxRGxSS25KejdoN1R4Y3JsRm9FRnhqSGQ2Tnhyc3Nsc21YNFdiRC1SOUpXa2c0Ug?oc=5",
+      "source": "EnergyNow.com",
+      "published_utc": "2026-12-14T23:21:37Z",
+      "tags": [
+        "LNG"
+      ]
     },
     {
-      "title": "Des Moines gas prices tumble more than 50 cents in a month",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2EwSVpxY0doNmQxeE9wWmowamVmdk5zOE01bTl1ajRMOHN6V241cHVWU19rd3hJOHhXZXBVSVZBd2E5OG5RcDVHbW16N0lRRTEyNjVyUlNmMVBJeXNxNDl6QktsSHllUTEyZ1F4ay1fdnBpaFM1bmVVVDNBdURKM0VuRDhZRWkzQzAzRGhmS3RMVWJwWWpSQtIBngFBVV95cUxPZG1aVUNFOFJWWEtiY1VjYUZiWEppTkV4azJ1bUN0LV9fdENjNnB3TElEbldET3lQdUN3WDVMV3FDblV2NGpEbFBSSEFvVDJEYzZlQXlaZlVRTFRCd1ZxYXBwclIxTElUNnc4M0FPZGwtb3FZbEFkaDJ2ZVlubWtiSHFNdjJZRlJaSlBac190OTRrSHNrbGNlekNjZDQzQQ?oc=5",
-      "source": "WHO13.com",
-      "published_utc": "2026-12-14T14:35:50Z",
-      "tags": []
+      "title": "US LNG Exports to Europe Decline as Asia Prices Surge",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTEwa0duaFFia2doY00zNmg4MTdQOVdObHlvWEx0dnBiMjRDZkgxU0IyOFBqVmRKcmFVZ0p5cTBKSV9TWEwtbU1zckNlMHBmQnJGSURmU01vWjFwc1ZKcVFPOExfd3FLQWV5MFZOTE9DYmp4VXJJZlJDd3pHTExxSHAyZ0Z0YXZzTGMwNA?oc=5",
+      "source": "EnergyNow.com",
+      "published_utc": "2026-12-14T23:16:02Z",
+      "tags": [
+        "LNG"
+      ]
     },
     {
-      "title": "Average Baltimore area gas prices fall for fifth straight week",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWTdidlRNaTlCSFYtWl9YTVV0WTBaQXhxSVR1bFJQcWc1WFdZWFZHYWt2YkpYM2R0a2FaaThsOTZLNnVVOUxqd3gwa3pFZk5HbHFxWkg5eUZWS2hWd2FTbWZoZXFWMnJCbC1SeUM0bldmRVVBWUNacGk3YkYwVEFKQW94ZkdySFhTY2NRWUR3N2VIdkhUaUE0a0lKVHBuc3lhWC1kY2Job2hsek1kZEhpZ25YVGZ5V0pNZXM0ZmxSN1ozdjN3aUdaRDh1cUs5QjMtY3lpN2xvX2tkZ2JDUU15RXYwcUpUZEE?oc=5",
-      "source": "Dundalk Eagle",
-      "published_utc": "2026-12-14T14:30:00Z",
-      "tags": []
-    },
-    {
-      "title": "Florida gas prices fall 11 cents as 6.4M Floridians gear up for holiday road trips",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUQtOWk3ajROUzN2TG12NGk4Q0FhcXdULXlodWFfUDF5M3lNb2Nfd3JWa3poNDVic1ZQbzZOOWNYUU5ucHpKU3YtMzVwNkJ1ZmZfb3JXRVBfVnRUU3lCUEFIaVM1UXNpUWdrMjhRTi1Bc0k2ZGEtZ0dZb1pzRXhfWVQ2MWc1X1V6enJrOGhsRVBqVWlURFI2alNma0c1dUE0eGtOMUVLNnZQNlNYaEpCNF9TbVdySzE0YlI4NnV1ZTE2RGNPN2c?oc=5",
-      "source": "Florida Politics",
-      "published_utc": "2026-12-14T14:26:43Z",
-      "tags": []
-    },
-    {
-      "title": "Natural Gas Extends Weekly Gains, Hits Highest Since January",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkZCdUpHUG1nRmRvVXRiX2loTUhSX2YxUWVidXJYd3VxZV9ZTXpHRDRVZkR0T1I1eVVkQW5QY3MydWw1d1dfX0drZUJsS29EZ0FNSVBhZkFjbWdScWpYZ2N2VVEzUnhTWVAzWm55TXFUckNNU0U3Q24tUnNNZHZrTjl2VkdVTUVQcEtGMTVzdzlOWV8xYnplUEh2M3YyT29NSGIyU20wWXJOZEhhRWIzN1EzdERTUQ?oc=5",
-      "source": "TradingView",
-      "published_utc": "2026-12-14T14:24:00Z",
-      "tags": []
-    },
-    {
-      "title": "Fuel prices roll back on December 15 \n\nDiesel, kerosene, and gasoline prices are set to roll back starting Tuesday, December 15.\n\nFull story: https://www.rappler.com/business/consumer-issues/fuel-prices-adjustments-december-15-2026/",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMGlVelE0OVhqNFdIQzhTdERENUVlQUx5V0xKLU9LV3lDM2gtV3h3UFUzbm1QX0VKRGNaQTBfRG9CajRQV09MUzdVVkVSTzd3a0M1V1BkRzVCU25SOUZLV1ZxN1JEYU52OEZ2dUlCZC05NU02Ulgtb0NUNlZGeW42VG5lNUxWempiV0Zvc2ZSc0JPbmtNQWpZQ2NPUEFsdXh6dTJDaVdQRFdFUXRrU0twRVJTc2RldHl5MV9VSDR5aGg2OHdIb0ZoSTZrekxiR3VMWG1TRXZJdlppVnJV?oc=5",
-      "source": "Facebook",
-      "published_utc": "2026-12-14T14:20:10Z",
-      "tags": []
-    },
-    {
-      "title": "Current price of oil as of December 14, 2026",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HWDRudXNaZnh4NGp4SmpWN0VpaGx6MHlPdVlxX09vcnA2LV9BZUp0dmozWXJFTmI2eVltYVU0VHp0NG5oWDA4amJjWkhOS1M5dG1JUTlMNGt2OHVtTmp0Rzdn?oc=5",
-      "source": "Fortune",
-      "published_utc": "2026-12-14T14:17:25Z",
-      "tags": []
-    },
-    {
-      "title": "Inflation falls sharply to 2.4% in November on lower gas prices",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlBrbkpnakFMMEpTa0M0Q0JaSEZPR3JVQ29LUDAxREdEZllLMkx3TnJQeEllRGpZUFNTdDFVUDV3WkItVklMQjJ1anZkUVVxcTB1bjhuUUp3Z2tKVUFlaFdiT2JOblBVbWstRHIyQ3lxNzBQODhuMWVSTWVFbDRvb2wzT0tGWVluVTlRYWdET0RFLVhNcmNtTTJqNFEyVC12UzYyUlNRYmhJMUE5TExPYnFR?oc=5",
-      "source": "Investment Executive",
-      "published_utc": "2026-12-14T14:13:44Z",
-      "tags": []
-    },
-    {
-      "title": "Inflation fell to 2.4% in November amid lower gas prices, says StatCan",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fTDdka3BOdnAwVHpyV1EtMDhQTzZjSXZPSXZPbXpZRDJNRE5VcF9GZW9SZkdva1JSaUY5TGRGMTZaVGJpNFJJVUtqNk1aWVV6ZmlGcWg0MVVDMkRpVThQSG9DZUtoaVRlUk5aOWtESndhb25tR0szS2l1MA?oc=5",
-      "source": "Global News",
-      "published_utc": "2026-12-14T14:08:59Z",
+      "title": "US Natural Gas Falls as Iran Pressure Plan Pulls Down Energy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlJhdExTMS0zbFNNWnBSd1NINlNPaUhOSGNfX0tPUWRZUXBXMk0tcXpVaWV0bDV3bHFhRUtTRzZIN3lXSW4tY2dxZUhQeFN0WUsyRW5RdG9pd2dfWTNmR0xRTURKdlNGa2xJZkdxbUpFVGFQQWdINnZ3eDJzRERvSXlDWVJnLVNVcEZUWWJueDlESERVQnc?oc=5",
+      "source": "EnergyNow.com",
+      "published_utc": "2026-12-14T23:14:26Z",
       "tags": []
     }
   ],
   "tag_counts": {
-    "weather": 6,
-    "LNG": 4,
-    "storage": 1,
-    "supply": 2,
-    "policy": 1
+    "policy": 1,
+    "LNG": 11,
+    "supply": 1,
+    "storage": 2
   },
   "errors": []
 }
