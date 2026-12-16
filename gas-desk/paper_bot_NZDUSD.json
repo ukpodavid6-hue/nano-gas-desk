@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797405900,
+  "last_bar_ts": 1797445200,
   "symbol": "NZDUSD=X",
   "interval": "5m",
   "market": "NZDUSD",
@@ -27,7 +27,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 15,
+        "desk said stand down": 16,
         "against the desk's call": 1
       }
     },
@@ -284,6 +284,24 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.64
+        },
+        {
+          "id": 15,
+          "side": "short",
+          "signal_utc": "2026-12-16T13:35:00Z",
+          "signal_price": 0.5335,
+          "stop": 0.5341,
+          "target": 0.5324,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 0.5336748957633972,
+          "entry_utc": "2026-12-16T13:40:00Z",
+          "bars": 28,
+          "exit": 0.5324,
+          "exit_utc": "2026-12-16T15:55:00Z",
+          "how": "target",
+          "r": 2.999,
+          "usd_per_micro": 1.27
         }
       ],
       "skipped": {
@@ -292,20 +310,20 @@
     }
   },
   "setup": {
-    "last_close": 0.5345878601074219,
-    "last_candle_utc": "2026-12-16T07:25:00Z",
+    "last_close": 0.531745195388794,
+    "last_candle_utc": "2026-12-16T18:20:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 0.535 - waiting for the pullback",
+    "short": "indication at 0.534 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T07:25:00Z",
-  "updated_utc": "2026-12-16T07:30:27Z",
+  "last_candle_utc": "2026-12-16T18:20:00Z",
+  "updated_utc": "2026-12-16T18:24:33Z",
   "stats": {
     "filtered": {
       "closed": 1,
       "open": 0,
       "skipped": {
-        "desk said stand down": 15,
+        "desk said stand down": 16,
         "against the desk's call": 1
       },
       "win_rate": 0.0,
@@ -322,17 +340,17 @@
       ]
     },
     "all": {
-      "closed": 14,
+      "closed": 15,
       "open": 0,
       "skipped": {
         "already in a trade": 3
       },
-      "win_rate": 28.6,
-      "avg_r": -0.121,
-      "total_r": -1.69,
+      "win_rate": 33.3,
+      "avg_r": 0.087,
+      "total_r": 1.31,
       "max_dd_r": 5.01,
-      "profit_factor": 0.83,
-      "usd_per_micro": 1.84,
+      "profit_factor": 1.13,
+      "usd_per_micro": 3.11,
       "curve": [
         [
           "2026-12-10T00:40:00Z",
@@ -389,6 +407,10 @@
         [
           "2026-12-15T23:35:00Z",
           -1.693
+        ],
+        [
+          "2026-12-16T15:55:00Z",
+          1.306
         ]
       ]
     }

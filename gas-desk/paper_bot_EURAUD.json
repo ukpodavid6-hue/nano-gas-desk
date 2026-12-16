@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797406200,
+  "last_bar_ts": 1797445200,
   "symbol": "EURAUD=X",
   "interval": "5m",
   "market": "EURAUD",
@@ -144,11 +144,11 @@
           "status": "open",
           "entry": 1.6726800203323364,
           "entry_utc": "2026-12-16T05:45:00Z",
-          "bars": 22
+          "bars": 152
         }
       ],
       "skipped": {
-        "already in a trade": 5,
+        "already in a trade": 6,
         "against the desk's call": 1
       }
     },
@@ -309,29 +309,29 @@
           "status": "open",
           "entry": 1.6726800203323364,
           "entry_utc": "2026-12-16T05:45:00Z",
-          "bars": 22
+          "bars": 152
         }
       ],
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       }
     }
   },
   "setup": {
-    "last_close": 1.6741600036621094,
-    "last_candle_utc": "2026-12-16T07:30:00Z",
-    "long": "pullback reached (extreme 1.674) - waiting for a small swing to form",
-    "short": "pullback reached (extreme 1.675) - continuation if a candle closes below 1.674",
+    "last_close": 1.671929955482483,
+    "last_candle_utc": "2026-12-16T18:20:00Z",
+    "long": "pullback reached (extreme 1.671) - continuation if a candle closes above 1.673",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T07:30:00Z",
-  "updated_utc": "2026-12-16T07:30:27Z",
+  "last_candle_utc": "2026-12-16T18:20:00Z",
+  "updated_utc": "2026-12-16T18:24:33Z",
   "stats": {
     "filtered": {
       "closed": 7,
       "open": 1,
       "skipped": {
-        "already in a trade": 5,
+        "already in a trade": 6,
         "against the desk's call": 1
       },
       "win_rate": 42.9,
@@ -375,7 +375,7 @@
       "closed": 8,
       "open": 1,
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       },
       "win_rate": 37.5,
       "avg_r": 0.133,

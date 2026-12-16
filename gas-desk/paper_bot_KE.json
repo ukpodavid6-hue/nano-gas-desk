@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797405646,
+  "last_bar_ts": 1797444899,
   "symbol": "KE=F",
   "interval": "5m",
   "market": "KE",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 14
+        "desk said stand down": 15
       }
     },
     "all": {
@@ -111,46 +111,51 @@
           "stop": 596.2397,
           "target": 621.0206,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 604.5,
           "entry_utc": "2026-12-15T17:55:00Z",
-          "bars": 93
+          "bars": 198,
+          "exit": 596.2397,
+          "exit_utc": "2026-12-16T16:55:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -413.02
         }
       ],
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 9
       }
     }
   },
   "setup": {
-    "last_close": 604.75,
-    "last_candle_utc": "2026-12-16T07:20:46Z",
-    "long": "indication at 604.000 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 592.25,
+    "last_candle_utc": "2026-12-16T18:14:59Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 598.250 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T07:20:46Z",
-  "updated_utc": "2026-12-16T07:30:27Z",
+  "last_candle_utc": "2026-12-16T18:14:59Z",
+  "updated_utc": "2026-12-16T18:24:33Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 14
+        "desk said stand down": 15
       }
     },
     "all": {
-      "closed": 5,
-      "open": 1,
+      "closed": 6,
+      "open": 0,
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 9
       },
       "win_rate": 0.0,
       "avg_r": -1.0,
-      "total_r": -5.0,
-      "max_dd_r": 5.0,
+      "total_r": -6.0,
+      "max_dd_r": 6.0,
       "profit_factor": 0.0,
-      "usd_per_micro": -734.56,
+      "usd_per_micro": -1147.58,
       "curve": [
         [
           "2026-12-11T01:05:00Z",
@@ -171,6 +176,10 @@
         [
           "2026-12-15T15:00:00Z",
           -5.0
+        ],
+        [
+          "2026-12-16T16:55:00Z",
+          -6.0
         ]
       ]
     }

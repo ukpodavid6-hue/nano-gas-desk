@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797406200,
+  "last_bar_ts": 1797445200,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -159,15 +159,33 @@
           "stop": 104.1872,
           "target": 103.7217,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 104.03199768066406,
           "entry_utc": "2026-12-16T05:40:00Z",
-          "bars": 23
+          "bars": 40,
+          "exit": 103.7217,
+          "exit_utc": "2026-12-16T08:55:00Z",
+          "how": "target",
+          "r": 1.999,
+          "usd_per_micro": 1.92
+        },
+        {
+          "id": 10,
+          "side": "short",
+          "signal_utc": "2026-12-16T11:15:00Z",
+          "signal_price": 103.719,
+          "stop": 103.895,
+          "target": 103.367,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 103.71900177001953,
+          "entry_utc": "2026-12-16T11:20:00Z",
+          "bars": 85
         }
       ],
       "skipped": {
         "against the desk's call": 4,
-        "already in a trade": 3
+        "already in a trade": 5
       }
     },
     "all": {
@@ -342,40 +360,58 @@
           "stop": 104.1872,
           "target": 103.7217,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 104.03199768066406,
           "entry_utc": "2026-12-16T05:40:00Z",
-          "bars": 23
+          "bars": 40,
+          "exit": 103.7217,
+          "exit_utc": "2026-12-16T08:55:00Z",
+          "how": "target",
+          "r": 1.999,
+          "usd_per_micro": 1.92
+        },
+        {
+          "id": 11,
+          "side": "short",
+          "signal_utc": "2026-12-16T11:15:00Z",
+          "signal_price": 103.719,
+          "stop": 103.895,
+          "target": 103.367,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 103.71900177001953,
+          "entry_utc": "2026-12-16T11:20:00Z",
+          "bars": 85
         }
       ],
       "skipped": {
-        "already in a trade": 6
+        "already in a trade": 8
       }
     }
   },
   "setup": {
-    "last_close": 103.95500183105469,
-    "last_candle_utc": "2026-12-16T07:30:00Z",
-    "long": "pullback reached (extreme 103.876) - continuation if a candle closes above 103.993",
+    "last_close": 103.46800231933594,
+    "last_candle_utc": "2026-12-16T18:20:00Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T07:30:00Z",
-  "updated_utc": "2026-12-16T07:30:27Z",
+  "last_candle_utc": "2026-12-16T18:20:00Z",
+  "updated_utc": "2026-12-16T18:24:33Z",
   "stats": {
     "filtered": {
-      "closed": 8,
+      "closed": 9,
       "open": 1,
       "skipped": {
         "against the desk's call": 4,
-        "already in a trade": 3
+        "already in a trade": 5
       },
-      "win_rate": 50.0,
-      "avg_r": 0.503,
-      "total_r": 4.02,
+      "win_rate": 55.6,
+      "avg_r": 0.669,
+      "total_r": 6.02,
       "max_dd_r": 4.0,
-      "profit_factor": 2.01,
-      "usd_per_micro": 2.69,
+      "profit_factor": 2.5,
+      "usd_per_micro": 4.61,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -408,21 +444,25 @@
         [
           "2026-12-16T00:15:00Z",
           4.021
+        ],
+        [
+          "2026-12-16T08:55:00Z",
+          6.02
         ]
       ]
     },
     "all": {
-      "closed": 9,
+      "closed": 10,
       "open": 1,
       "skipped": {
-        "already in a trade": 6
+        "already in a trade": 8
       },
-      "win_rate": 33.3,
-      "avg_r": -0.007,
-      "total_r": -0.06,
+      "win_rate": 40.0,
+      "avg_r": 0.194,
+      "total_r": 1.94,
       "max_dd_r": 5.0,
-      "profit_factor": 0.99,
-      "usd_per_micro": -5.03,
+      "profit_factor": 1.32,
+      "usd_per_micro": -3.11,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -459,6 +499,10 @@
         [
           "2026-12-16T00:15:00Z",
           -0.063
+        ],
+        [
+          "2026-12-16T08:55:00Z",
+          1.936
         ]
       ]
     }

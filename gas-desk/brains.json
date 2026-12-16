@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T07:30:27Z",
+  "updated_utc": "2026-12-16T18:24:33Z",
   "markets": {
     "CL": {
       "name": "Crude oil (WTI)",
@@ -35,14 +35,14 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "GC": {
       "name": "Gold",
       "symbol": "GC=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Real rates",
@@ -51,8 +51,8 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.5% in 2 weeks: a headwind for gold"
+          "score": 0,
+          "text": "US dollar steady (+1.0% in 2 weeks)"
         },
         {
           "name": "Trend",
@@ -74,7 +74,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "EURUSD": {
       "name": "EUR/USD",
@@ -111,19 +111,19 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "NQ": {
       "name": "Nasdaq 100",
       "symbol": "NQ=F",
       "sector": "Indices",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Fear",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6 (+6% in a week)"
+          "score": -1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: risk-off"
         },
         {
           "name": "Yields",
@@ -150,7 +150,7 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZC": {
       "name": "Corn",
@@ -162,7 +162,7 @@
         {
           "name": "Weather",
           "score": -1,
-          "text": "Argentina pampas next 2 weeks: rain 261% of normal, -0.4 C (wet: good for crops)"
+          "text": "Argentina pampas next 2 weeks: rain 254% of normal, -0.3 C (wet: good for crops)"
         },
         {
           "name": "Trend",
@@ -184,7 +184,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZS": {
       "name": "Soybeans",
@@ -196,7 +196,7 @@
         {
           "name": "Weather",
           "score": -1,
-          "text": "Brazil soy belt next 2 weeks: rain 90% of normal, +1.3 C; Argentina pampas next 2 weeks: rain 261% of normal, -0.4 C (wet: good for crops)"
+          "text": "Brazil soy belt next 2 weeks: rain 89% of normal, +1.2 C; Argentina pampas next 2 weeks: rain 254% of normal, -0.3 C (wet: good for crops)"
         },
         {
           "name": "Trend",
@@ -218,7 +218,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZW": {
       "name": "Wheat (Chicago)",
@@ -252,7 +252,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "BZ": {
       "name": "Brent crude",
@@ -286,7 +286,7 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "HO": {
       "name": "Heating oil (diesel)",
@@ -320,7 +320,7 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "RB": {
       "name": "Gasoline (RBOB)",
@@ -354,14 +354,14 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "SI": {
       "name": "Silver",
       "symbol": "SI=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Real rates",
@@ -370,8 +370,8 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.5% in 2 weeks: a headwind for silver"
+          "score": 0,
+          "text": "US dollar steady (+1.0% in 2 weeks)"
         },
         {
           "name": "Trend",
@@ -395,7 +395,7 @@
       "unit": "$/oz",
       "decimals": 3,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "HG": {
       "name": "Copper",
@@ -406,13 +406,13 @@
       "drivers": [
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.5% in 2 weeks: a headwind for copper"
+          "score": 0,
+          "text": "US dollar steady (+1.0% in 2 weeks)"
         },
         {
           "name": "Fear",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6 (+6% in a week)"
+          "score": -1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: risk-off"
         },
         {
           "name": "Trend",
@@ -434,14 +434,14 @@
       "unit": "$/lb",
       "decimals": 4,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "PL": {
       "name": "Platinum",
       "symbol": "PL=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Real rates",
@@ -450,8 +450,8 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.5% in 2 weeks: a headwind for platinum"
+          "score": 0,
+          "text": "US dollar steady (+1.0% in 2 weeks)"
         },
         {
           "name": "Trend",
@@ -473,19 +473,19 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "PA": {
       "name": "Palladium",
       "symbol": "PA=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.5% in 2 weeks: a headwind for palladium"
+          "score": 0,
+          "text": "US dollar steady (+1.0% in 2 weeks)"
         },
         {
           "name": "Trend",
@@ -509,7 +509,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "KE": {
       "name": "Wheat (Kansas City)",
@@ -543,7 +543,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZM": {
       "name": "Soybean meal",
@@ -555,7 +555,7 @@
         {
           "name": "Weather",
           "score": -1,
-          "text": "Brazil soy belt next 2 weeks: rain 90% of normal, +1.3 C; Argentina pampas next 2 weeks: rain 261% of normal, -0.4 C (wet: good for crops)"
+          "text": "Brazil soy belt next 2 weeks: rain 89% of normal, +1.2 C; Argentina pampas next 2 weeks: rain 254% of normal, -0.3 C (wet: good for crops)"
         },
         {
           "name": "Trend",
@@ -577,7 +577,7 @@
       "unit": "$/short ton",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZL": {
       "name": "Soybean oil",
@@ -589,7 +589,7 @@
         {
           "name": "Weather",
           "score": -1,
-          "text": "Brazil soy belt next 2 weeks: rain 90% of normal, +1.3 C; Argentina pampas next 2 weeks: rain 261% of normal, -0.4 C (wet: good for crops)"
+          "text": "Brazil soy belt next 2 weeks: rain 89% of normal, +1.2 C; Argentina pampas next 2 weeks: rain 254% of normal, -0.3 C (wet: good for crops)"
         },
         {
           "name": "Trend",
@@ -611,7 +611,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "KC": {
       "name": "Coffee",
@@ -623,7 +623,7 @@
         {
           "name": "Weather",
           "score": 2,
-          "text": "Brazil coffee belt next 2 weeks: rain 38% of normal, +2.6 C (dry: crop stress) (heat stress)"
+          "text": "Brazil coffee belt next 2 weeks: rain 42% of normal, +2.5 C (dry: crop stress) (heat stress)"
         },
         {
           "name": "Trend",
@@ -645,7 +645,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "SB": {
       "name": "Sugar",
@@ -657,7 +657,7 @@
         {
           "name": "Weather",
           "score": 0,
-          "text": "Brazil cane belt next 2 weeks: rain 104% of normal, +0.8 C"
+          "text": "Brazil cane belt next 2 weeks: rain 109% of normal, +1.1 C"
         },
         {
           "name": "Trend",
@@ -679,7 +679,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "CC": {
       "name": "Cocoa",
@@ -715,7 +715,7 @@
       "unit": "$/tonne",
       "decimals": 0,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "CT": {
       "name": "Cotton",
@@ -749,7 +749,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "LE": {
       "name": "Live cattle",
@@ -780,7 +780,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 2,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "GF": {
       "name": "Feeder cattle",
@@ -814,7 +814,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "HE": {
       "name": "Lean hogs",
@@ -850,19 +850,19 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ES": {
       "name": "S&P 500",
       "symbol": "ES=F",
       "sector": "Indices",
       "bias": "short",
-      "score": -2,
+      "score": -3,
       "drivers": [
         {
           "name": "Fear",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6 (+6% in a week)"
+          "score": -1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: risk-off"
         },
         {
           "name": "Yields",
@@ -889,19 +889,19 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "YM": {
       "name": "Dow Jones",
       "symbol": "YM=F",
       "sector": "Indices",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Fear",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6 (+6% in a week)"
+          "score": -1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: risk-off"
         },
         {
           "name": "Yields",
@@ -928,19 +928,19 @@
       "unit": "index points",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "RTY": {
       "name": "Russell 2000",
       "symbol": "RTY=F",
       "sector": "Indices",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Fear",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6 (+6% in a week)"
+          "score": -1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: risk-off"
         },
         {
           "name": "Yields",
@@ -967,14 +967,14 @@
       "unit": "index points",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZB": {
       "name": "30-year T-bond",
       "symbol": "ZB=F",
       "sector": "Bonds",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Fed path",
@@ -988,8 +988,8 @@
         },
         {
           "name": "Safe haven",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6: no rush into safe bonds"
+          "score": 1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: money runs to Treasuries"
         },
         {
           "name": "Trend",
@@ -1013,14 +1013,14 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZN": {
       "name": "10-year T-note",
       "symbol": "ZN=F",
       "sector": "Bonds",
       "bias": "long",
-      "score": 3,
+      "score": 4,
       "drivers": [
         {
           "name": "Fed path",
@@ -1034,8 +1034,8 @@
         },
         {
           "name": "Safe haven",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6: no rush into safe bonds"
+          "score": 1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: money runs to Treasuries"
         },
         {
           "name": "Trend",
@@ -1057,14 +1057,14 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZF": {
       "name": "5-year T-note",
       "symbol": "ZF=F",
       "sector": "Bonds",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Fed path",
@@ -1078,8 +1078,8 @@
         },
         {
           "name": "Safe haven",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6: no rush into safe bonds"
+          "score": 1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: money runs to Treasuries"
         },
         {
           "name": "Trend",
@@ -1101,14 +1101,14 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "ZT": {
       "name": "2-year T-note",
       "symbol": "ZT=F",
       "sector": "Bonds",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Fed path",
@@ -1122,8 +1122,8 @@
         },
         {
           "name": "Safe haven",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6: no rush into safe bonds"
+          "score": 1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: money runs to Treasuries"
         },
         {
           "name": "Trend",
@@ -1147,7 +1147,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "BTC": {
       "name": "Bitcoin (CME)",
@@ -1158,13 +1158,13 @@
       "drivers": [
         {
           "name": "Fear",
-          "score": 0,
-          "text": "fear gauge (VIX) at 24.6 (+6% in a week)"
+          "score": -1,
+          "text": "fear gauge (VIX) at 25.4, +16% in a week: risk-off"
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.5% in 2 weeks: a headwind for bitcoin (cme)"
+          "score": 0,
+          "text": "US dollar steady (+1.0% in 2 weeks)"
         },
         {
           "name": "Trend",
@@ -1186,7 +1186,7 @@
       "unit": "$",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "GBPUSD": {
       "name": "GBP/USD",
@@ -1216,19 +1216,19 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "USDJPY": {
       "name": "USD/JPY",
       "symbol": "USDJPY=X",
       "sector": "Forex",
       "bias": "none",
-      "score": 1,
+      "score": 0,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the JPY"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the JPY"
         },
         {
           "name": "Trend",
@@ -1251,19 +1251,19 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1819,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "AUDUSD": {
       "name": "AUD/USD",
       "symbol": "AUDUSD=X",
       "sector": "Forex",
       "bias": "short",
-      "score": -2,
+      "score": -3,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the USD"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the USD"
         },
         {
           "name": "Commodities",
@@ -1291,14 +1291,14 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "USDCAD": {
       "name": "USD/CAD",
       "symbol": "USDCAD=X",
       "sector": "Forex",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Rate gap",
@@ -1307,8 +1307,8 @@
         },
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the USD"
+          "score": 1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the USD"
         },
         {
           "name": "Commodities",
@@ -1336,19 +1336,19 @@
       "decimals": 5,
       "clues": 5,
       "usd_per_point": 693.1544,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "USDCHF": {
       "name": "USD/CHF",
       "symbol": "USDCHF=X",
       "sector": "Forex",
       "bias": "none",
-      "score": 1,
+      "score": 0,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the CHF"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the CHF"
         },
         {
           "name": "Trend",
@@ -1371,19 +1371,19 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1153.9615,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "NZDUSD": {
       "name": "NZD/USD",
       "symbol": "NZDUSD=X",
       "sector": "Forex",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the USD"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the USD"
         },
         {
           "name": "Trend",
@@ -1406,7 +1406,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "EURGBP": {
       "name": "EUR/GBP",
@@ -1436,19 +1436,19 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1284.8517,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "EURJPY": {
       "name": "EUR/JPY",
       "symbol": "EURJPY=X",
       "sector": "Forex",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the JPY"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the JPY"
         },
         {
           "name": "Trend",
@@ -1473,19 +1473,19 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1819,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "GBPJPY": {
       "name": "GBP/JPY",
       "symbol": "GBPJPY=X",
       "sector": "Forex",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the JPY"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the JPY"
         },
         {
           "name": "Trend",
@@ -1508,19 +1508,19 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1819,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "AUDJPY": {
       "name": "AUD/JPY",
       "symbol": "AUDJPY=X",
       "sector": "Forex",
       "bias": "short",
-      "score": -2,
+      "score": -3,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the JPY"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the JPY"
         },
         {
           "name": "Commodities",
@@ -1548,19 +1548,19 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1819,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "EURCHF": {
       "name": "EUR/CHF",
       "symbol": "EURCHF=X",
       "sector": "Forex",
       "bias": "none",
-      "score": 0,
+      "score": -1,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the CHF"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the CHF"
         },
         {
           "name": "Trend",
@@ -1583,19 +1583,19 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1153.9615,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "EURAUD": {
       "name": "EUR/AUD",
       "symbol": "EURAUD=X",
       "sector": "Forex",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the EUR"
+          "score": 1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the EUR"
         },
         {
           "name": "Commodities",
@@ -1623,19 +1623,19 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 645.3699,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "GBPCHF": {
       "name": "GBP/CHF",
       "symbol": "GBPCHF=X",
       "sector": "Forex",
       "bias": "none",
-      "score": 1,
+      "score": 0,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the CHF"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the CHF"
         },
         {
           "name": "Trend",
@@ -1658,19 +1658,19 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1153.9615,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "CADJPY": {
       "name": "CAD/JPY",
       "symbol": "CADJPY=X",
       "sector": "Forex",
       "bias": "none",
-      "score": 0,
+      "score": -1,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the JPY"
+          "score": -1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the JPY"
         },
         {
           "name": "Commodities",
@@ -1698,19 +1698,19 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1819,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "USDZAR": {
       "name": "USD/ZAR",
       "symbol": "USDZAR=X",
       "sector": "Forex",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the USD"
+          "score": 1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the USD"
         },
         {
           "name": "Commodities",
@@ -1738,19 +1738,19 @@
       "decimals": 4,
       "clues": 4,
       "usd_per_point": 56.769,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "USDMXN": {
       "name": "USD/MXN",
       "symbol": "USDMXN=X",
       "sector": "Forex",
-      "bias": "none",
-      "score": 1,
+      "bias": "long",
+      "score": 2,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the USD"
+          "score": 1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the USD"
         },
         {
           "name": "Trend",
@@ -1773,19 +1773,19 @@
       "decimals": 4,
       "clues": 3,
       "usd_per_point": 50.5096,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     },
     "USDNGN": {
       "name": "USD/NGN",
       "symbol": "USDNGN=X",
       "sector": "Forex",
       "bias": "long",
-      "score": 2,
+      "score": 3,
       "drivers": [
         {
           "name": "Risk mood",
-          "score": 0,
-          "text": "risk mood neutral (VIX 24.6): no pull toward or away from the USD"
+          "score": 1,
+          "text": "fear rising (VIX 25.4, +16% in a week): money runs to the USD"
         },
         {
           "name": "Commodities",
@@ -1807,7 +1807,7 @@
       "decimals": 2,
       "clues": 3,
       "usd_per_point": 0.7307,
-      "updated_utc": "2026-12-16T07:30:27Z"
+      "updated_utc": "2026-12-16T18:24:33Z"
     }
   }
 }

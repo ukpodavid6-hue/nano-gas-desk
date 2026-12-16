@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797405630,
+  "last_bar_ts": 1797444882,
   "symbol": "ZM=F",
   "interval": "5m",
   "market": "ZM",
@@ -24,11 +24,30 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -156.04
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-16T13:00:00Z",
+          "signal_price": 338.3,
+          "stop": 339.5519,
+          "target": 335.7962,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 338.20001220703125,
+          "entry_utc": "2026-12-16T13:05:00Z",
+          "bars": 33,
+          "exit": 335.7962,
+          "exit_utc": "2026-12-16T16:30:00Z",
+          "how": "target",
+          "r": 1.778,
+          "usd_per_micro": 240.38
         }
       ],
       "skipped": {
         "desk said stand down": 8,
-        "against the desk's call": 2
+        "against the desk's call": 2,
+        "already in a trade": 1
       }
     },
     "all": {
@@ -167,59 +186,87 @@
           "stop": 339.2751,
           "target": 342.3497,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 340.20001220703125,
           "entry_utc": "2026-12-16T05:50:00Z",
-          "bars": 20
+          "bars": 22,
+          "exit": 339.2751,
+          "exit_utc": "2026-12-16T07:30:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -92.49
+        },
+        {
+          "id": 9,
+          "side": "short",
+          "signal_utc": "2026-12-16T13:00:00Z",
+          "signal_price": 338.3,
+          "stop": 339.5519,
+          "target": 335.7962,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 338.20001220703125,
+          "entry_utc": "2026-12-16T13:05:00Z",
+          "bars": 33,
+          "exit": 335.7962,
+          "exit_utc": "2026-12-16T16:30:00Z",
+          "how": "target",
+          "r": 1.778,
+          "usd_per_micro": 240.38
         }
       ],
       "skipped": {
-        "already in a trade": 3
+        "already in a trade": 4
       }
     }
   },
   "setup": {
-    "last_close": 340.20001220703125,
-    "last_candle_utc": "2026-12-16T07:20:30Z",
-    "long": "pullback reached (extreme 340.200) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
+    "last_close": 333.70001220703125,
+    "last_candle_utc": "2026-12-16T18:14:42Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 336.500 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T07:20:30Z",
-  "updated_utc": "2026-12-16T07:30:27Z",
+  "last_candle_utc": "2026-12-16T18:14:42Z",
+  "updated_utc": "2026-12-16T18:24:33Z",
   "stats": {
     "filtered": {
-      "closed": 1,
+      "closed": 2,
       "open": 0,
       "skipped": {
         "desk said stand down": 8,
-        "against the desk's call": 2
+        "against the desk's call": 2,
+        "already in a trade": 1
       },
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -1.0,
+      "win_rate": 50.0,
+      "avg_r": 0.389,
+      "total_r": 0.78,
       "max_dd_r": 1.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -156.04,
+      "profit_factor": 1.78,
+      "usd_per_micro": 84.34,
       "curve": [
         [
           "2026-12-14T14:45:00Z",
           -1.0
+        ],
+        [
+          "2026-12-16T16:30:00Z",
+          0.778
         ]
       ]
     },
     "all": {
-      "closed": 7,
-      "open": 1,
+      "closed": 9,
+      "open": 0,
       "skipped": {
-        "already in a trade": 3
+        "already in a trade": 4
       },
-      "win_rate": 28.6,
-      "avg_r": -0.233,
-      "total_r": -1.63,
-      "max_dd_r": 4.03,
-      "profit_factor": 0.68,
-      "usd_per_micro": 52.9,
+      "win_rate": 33.3,
+      "avg_r": -0.095,
+      "total_r": -0.85,
+      "max_dd_r": 5.03,
+      "profit_factor": 0.86,
+      "usd_per_micro": 200.79,
       "curve": [
         [
           "2026-12-10T09:30:00Z",
@@ -248,6 +295,14 @@
         [
           "2026-12-15T16:55:00Z",
           -1.629
+        ],
+        [
+          "2026-12-16T07:30:00Z",
+          -2.629
+        ],
+        [
+          "2026-12-16T16:30:00Z",
+          -0.851
         ]
       ]
     }
