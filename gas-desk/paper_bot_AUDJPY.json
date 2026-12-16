@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797349500,
+  "last_bar_ts": 1797406200,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -132,11 +132,42 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1.88
+        },
+        {
+          "id": 8,
+          "side": "short",
+          "signal_utc": "2026-12-15T17:10:00Z",
+          "signal_price": 104.237,
+          "stop": 104.4228,
+          "target": 103.8655,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 104.23699951171875,
+          "entry_utc": "2026-12-15T17:15:00Z",
+          "bars": 85,
+          "exit": 103.8655,
+          "exit_utc": "2026-12-16T00:15:00Z",
+          "how": "target",
+          "r": 1.999,
+          "usd_per_micro": 2.3
+        },
+        {
+          "id": 9,
+          "side": "short",
+          "signal_utc": "2026-12-16T05:35:00Z",
+          "signal_price": 104.032,
+          "stop": 104.1872,
+          "target": 103.7217,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 104.03199768066406,
+          "entry_utc": "2026-12-16T05:40:00Z",
+          "bars": 23
         }
       ],
       "skipped": {
         "against the desk's call": 4,
-        "already in a trade": 2
+        "already in a trade": 3
       }
     },
     "all": {
@@ -284,36 +315,67 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.82
+        },
+        {
+          "id": 9,
+          "side": "short",
+          "signal_utc": "2026-12-15T17:10:00Z",
+          "signal_price": 104.237,
+          "stop": 104.4228,
+          "target": 103.8655,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 104.23699951171875,
+          "entry_utc": "2026-12-15T17:15:00Z",
+          "bars": 85,
+          "exit": 103.8655,
+          "exit_utc": "2026-12-16T00:15:00Z",
+          "how": "target",
+          "r": 1.999,
+          "usd_per_micro": 2.3
+        },
+        {
+          "id": 10,
+          "side": "short",
+          "signal_utc": "2026-12-16T05:35:00Z",
+          "signal_price": 104.032,
+          "stop": 104.1872,
+          "target": 103.7217,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 104.03199768066406,
+          "entry_utc": "2026-12-16T05:40:00Z",
+          "bars": 23
         }
       ],
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       }
     }
   },
   "setup": {
-    "last_close": 104.29199981689453,
-    "last_candle_utc": "2026-12-15T15:45:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 104.305) - waiting for a small swing to form",
+    "last_close": 103.95500183105469,
+    "last_candle_utc": "2026-12-16T07:30:00Z",
+    "long": "pullback reached (extreme 103.876) - continuation if a candle closes above 103.993",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-15T15:45:00Z",
-  "updated_utc": "2026-12-15T15:46:19Z",
+  "last_candle_utc": "2026-12-16T07:30:00Z",
+  "updated_utc": "2026-12-16T07:30:27Z",
   "stats": {
     "filtered": {
-      "closed": 7,
-      "open": 0,
+      "closed": 8,
+      "open": 1,
       "skipped": {
         "against the desk's call": 4,
-        "already in a trade": 2
+        "already in a trade": 3
       },
-      "win_rate": 42.9,
-      "avg_r": 0.289,
-      "total_r": 2.02,
+      "win_rate": 50.0,
+      "avg_r": 0.503,
+      "total_r": 4.02,
       "max_dd_r": 4.0,
-      "profit_factor": 1.51,
-      "usd_per_micro": 0.39,
+      "profit_factor": 2.01,
+      "usd_per_micro": 2.69,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -342,21 +404,25 @@
         [
           "2026-12-15T05:50:00Z",
           2.022
+        ],
+        [
+          "2026-12-16T00:15:00Z",
+          4.021
         ]
       ]
     },
     "all": {
-      "closed": 8,
-      "open": 0,
+      "closed": 9,
+      "open": 1,
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       },
-      "win_rate": 25.0,
-      "avg_r": -0.258,
-      "total_r": -2.06,
+      "win_rate": 33.3,
+      "avg_r": -0.007,
+      "total_r": -0.06,
       "max_dd_r": 5.0,
-      "profit_factor": 0.66,
-      "usd_per_micro": -7.33,
+      "profit_factor": 0.99,
+      "usd_per_micro": -5.03,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -389,6 +455,10 @@
         [
           "2026-12-15T15:10:00Z",
           -2.062
+        ],
+        [
+          "2026-12-16T00:15:00Z",
+          -0.063
         ]
       ]
     }
