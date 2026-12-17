@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797514795,
+  "last_bar_ts": 1797533541,
   "symbol": "ZT=F",
   "interval": "5m",
   "market": "ZT",
@@ -312,10 +312,15 @@
           "stop": 101.9933,
           "target": 101.8727,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 101.953125,
           "entry_utc": "2026-12-17T09:05:00Z",
-          "bars": 56
+          "bars": 69,
+          "exit": 101.8727,
+          "exit_utc": "2026-12-17T14:40:00Z",
+          "how": "target",
+          "r": 2.002,
+          "usd_per_micro": 160.85
         }
       ],
       "skipped": {
@@ -324,14 +329,14 @@
     }
   },
   "setup": {
-    "last_close": 101.92578125,
-    "last_candle_utc": "2026-12-17T13:39:55Z",
+    "last_close": 101.84375,
+    "last_candle_utc": "2026-12-17T18:52:21Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 101.941 - waiting for the pullback",
+    "short": "pullback reached (extreme 101.848) - continuation if a candle closes below 101.832",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T13:39:55Z",
-  "updated_utc": "2026-12-17T13:49:22Z",
+  "last_candle_utc": "2026-12-17T18:52:21Z",
+  "updated_utc": "2026-12-17T19:01:47Z",
   "stats": {
     "filtered": {
       "closed": 4,
@@ -367,17 +372,17 @@
       ]
     },
     "all": {
-      "closed": 12,
-      "open": 1,
+      "closed": 13,
+      "open": 0,
       "skipped": {
         "already in a trade": 10
       },
-      "win_rate": 41.7,
-      "avg_r": 0.224,
-      "total_r": 2.68,
+      "win_rate": 46.2,
+      "avg_r": 0.36,
+      "total_r": 4.69,
       "max_dd_r": 6.0,
-      "profit_factor": 1.38,
-      "usd_per_micro": 48.64,
+      "profit_factor": 1.67,
+      "usd_per_micro": 209.49,
       "curve": [
         [
           "2026-12-10T01:45:00Z",
@@ -426,6 +431,10 @@
         [
           "2026-12-17T06:00:00Z",
           2.684
+        ],
+        [
+          "2026-12-17T14:40:00Z",
+          4.686
         ]
       ]
     }

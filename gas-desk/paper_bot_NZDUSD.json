@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797515100,
+  "last_bar_ts": 1797533700,
   "symbol": "NZDUSD=X",
   "interval": "5m",
   "market": "NZDUSD",
@@ -382,14 +382,14 @@
     }
   },
   "setup": {
-    "last_close": 0.5330206155776978,
-    "last_candle_utc": "2026-12-17T13:45:00Z",
-    "long": "indication at 0.533 - waiting for the pullback",
+    "last_close": 0.534045398235321,
+    "last_candle_utc": "2026-12-17T18:55:00Z",
+    "long": "indication at 0.534 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T13:45:00Z",
-  "updated_utc": "2026-12-17T13:49:22Z",
+  "last_candle_utc": "2026-12-17T18:55:00Z",
+  "updated_utc": "2026-12-17T19:01:47Z",
   "stats": {
     "filtered": {
       "closed": 2,

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797515100,
+  "last_bar_ts": 1797534000,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -204,10 +204,28 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1.09
+        },
+        {
+          "id": 12,
+          "side": "short",
+          "signal_utc": "2026-12-17T14:15:00Z",
+          "signal_price": 103.559,
+          "stop": 103.8663,
+          "target": 102.9444,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 103.55400085449219,
+          "entry_utc": "2026-12-17T14:20:00Z",
+          "bars": 19,
+          "exit": 103.8663,
+          "exit_utc": "2026-12-17T15:50:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -1.93
         }
       ],
       "skipped": {
-        "against the desk's call": 5,
+        "against the desk's call": 6,
         "already in a trade": 6
       }
     },
@@ -428,6 +446,37 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.93
+        },
+        {
+          "id": 13,
+          "side": "short",
+          "signal_utc": "2026-12-17T14:15:00Z",
+          "signal_price": 103.559,
+          "stop": 103.8663,
+          "target": 102.9444,
+          "desk_call": "short",
+          "status": "closed",
+          "entry": 103.55400085449219,
+          "entry_utc": "2026-12-17T14:20:00Z",
+          "bars": 19,
+          "exit": 103.8663,
+          "exit_utc": "2026-12-17T15:50:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -1.93
+        },
+        {
+          "id": 14,
+          "side": "long",
+          "signal_utc": "2026-12-17T18:25:00Z",
+          "signal_price": 104.048,
+          "stop": 103.9425,
+          "target": 104.259,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 104.0479965209961,
+          "entry_utc": "2026-12-17T18:30:00Z",
+          "bars": 7
         }
       ],
       "skipped": {
@@ -436,28 +485,28 @@
     }
   },
   "setup": {
-    "last_close": 103.66500091552734,
-    "last_candle_utc": "2026-12-17T13:45:00Z",
+    "last_close": 104.01200103759766,
+    "last_candle_utc": "2026-12-17T19:00:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 103.849) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T13:45:00Z",
-  "updated_utc": "2026-12-17T13:49:22Z",
+  "last_candle_utc": "2026-12-17T19:00:00Z",
+  "updated_utc": "2026-12-17T19:01:47Z",
   "stats": {
     "filtered": {
-      "closed": 11,
+      "closed": 12,
       "open": 0,
       "skipped": {
-        "against the desk's call": 5,
+        "against the desk's call": 6,
         "already in a trade": 6
       },
-      "win_rate": 45.5,
-      "avg_r": 0.365,
-      "total_r": 4.02,
+      "win_rate": 41.7,
+      "avg_r": 0.252,
+      "total_r": 3.02,
       "max_dd_r": 4.0,
-      "profit_factor": 1.67,
-      "usd_per_micro": 2.43,
+      "profit_factor": 1.43,
+      "usd_per_micro": 0.5,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -502,21 +551,25 @@
         [
           "2026-12-17T09:00:00Z",
           4.02
+        ],
+        [
+          "2026-12-17T15:50:00Z",
+          3.02
         ]
       ]
     },
     "all": {
-      "closed": 12,
-      "open": 0,
+      "closed": 13,
+      "open": 1,
       "skipped": {
         "already in a trade": 10
       },
-      "win_rate": 33.3,
-      "avg_r": -0.005,
-      "total_r": -0.06,
+      "win_rate": 30.8,
+      "avg_r": -0.082,
+      "total_r": -1.06,
       "max_dd_r": 5.0,
-      "profit_factor": 0.99,
-      "usd_per_micro": -5.13,
+      "profit_factor": 0.88,
+      "usd_per_micro": -7.06,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -565,6 +618,10 @@
         [
           "2026-12-17T07:50:00Z",
           -0.064
+        ],
+        [
+          "2026-12-17T15:50:00Z",
+          -1.064
         ]
       ]
     }

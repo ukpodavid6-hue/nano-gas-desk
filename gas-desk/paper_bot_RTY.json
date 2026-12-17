@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797514799,
+  "last_bar_ts": 1797533541,
   "symbol": "RTY=F",
   "interval": "5m",
   "market": "RTY",
@@ -166,10 +166,15 @@
           "stop": 2620.5288,
           "target": 2648.6421,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 2629.89990234375,
           "entry_utc": "2026-12-16T23:15:00Z",
-          "bars": 153
+          "bars": 164,
+          "exit": 2648.6421,
+          "exit_utc": "2026-12-17T14:30:00Z",
+          "how": "target",
+          "r": 2.0,
+          "usd_per_micro": 93.71
         }
       ],
       "skipped": {
@@ -178,14 +183,14 @@
     }
   },
   "setup": {
-    "last_close": 2641.10009765625,
-    "last_candle_utc": "2026-12-17T13:39:59Z",
-    "long": "pullback reached (extreme 2639.100) - waiting for a small swing to form",
+    "last_close": 2685.199951171875,
+    "last_candle_utc": "2026-12-17T18:52:21Z",
+    "long": "indication at 2674.600 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T13:39:59Z",
-  "updated_utc": "2026-12-17T13:49:22Z",
+  "last_candle_utc": "2026-12-17T18:52:21Z",
+  "updated_utc": "2026-12-17T19:01:47Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -196,17 +201,17 @@
       }
     },
     "all": {
-      "closed": 8,
-      "open": 1,
+      "closed": 9,
+      "open": 0,
       "skipped": {
         "already in a trade": 10
       },
-      "win_rate": 50.0,
-      "avg_r": 0.38,
-      "total_r": 3.04,
+      "win_rate": 55.6,
+      "avg_r": 0.56,
+      "total_r": 5.04,
       "max_dd_r": 2.0,
-      "profit_factor": 1.76,
-      "usd_per_micro": 144.84,
+      "profit_factor": 2.26,
+      "usd_per_micro": 238.55,
       "curve": [
         [
           "2026-12-10T13:30:00Z",
@@ -239,6 +244,10 @@
         [
           "2026-12-16T16:40:00Z",
           3.043
+        ],
+        [
+          "2026-12-17T14:30:00Z",
+          5.043
         ]
       ]
     }
