@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797445200,
+  "last_bar_ts": 1797467700,
   "symbol": "EURGBP=X",
   "interval": "5m",
   "market": "EURGBP",
@@ -165,10 +165,15 @@
           "stop": 0.8378,
           "target": 0.8363,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 0.8373000025749207,
           "entry_utc": "2026-12-16T18:15:00Z",
-          "bars": 2
+          "bars": 23,
+          "exit": 0.8363,
+          "exit_utc": "2026-12-16T20:05:00Z",
+          "how": "target",
+          "r": 2.0,
+          "usd_per_micro": 1.28
         }
       ],
       "skipped": {
@@ -177,14 +182,14 @@
     }
   },
   "setup": {
-    "last_close": 0.8372799754142761,
-    "last_candle_utc": "2026-12-16T18:20:00Z",
+    "last_close": 0.8362699747085571,
+    "last_candle_utc": "2026-12-17T00:35:00Z",
     "long": "waiting for a bullish indication",
     "short": "pullback reached (extreme 0.837) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T18:20:00Z",
-  "updated_utc": "2026-12-16T18:24:33Z",
+  "last_candle_utc": "2026-12-17T00:35:00Z",
+  "updated_utc": "2026-12-17T00:38:11Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -194,17 +199,17 @@
       }
     },
     "all": {
-      "closed": 8,
-      "open": 1,
+      "closed": 9,
+      "open": 0,
       "skipped": {
         "already in a trade": 8
       },
-      "win_rate": 25.0,
-      "avg_r": -0.152,
-      "total_r": -1.22,
+      "win_rate": 33.3,
+      "avg_r": 0.087,
+      "total_r": 0.78,
       "max_dd_r": 5.0,
-      "profit_factor": 0.77,
-      "usd_per_micro": -1.73,
+      "profit_factor": 1.14,
+      "usd_per_micro": -0.45,
       "curve": [
         [
           "2026-12-10T07:55:00Z",
@@ -237,6 +242,10 @@
         [
           "2026-12-16T17:50:00Z",
           -1.217
+        ],
+        [
+          "2026-12-16T20:05:00Z",
+          0.783
         ]
       ]
     }

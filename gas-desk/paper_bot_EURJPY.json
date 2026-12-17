@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797445200,
+  "last_bar_ts": 1797467700,
   "symbol": "EURJPY=X",
   "interval": "5m",
   "market": "EURJPY",
@@ -24,6 +24,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1.5
+        },
+        {
+          "id": 2,
+          "side": "short",
+          "signal_utc": "2026-12-16T20:25:00Z",
+          "signal_price": 173.009,
+          "stop": 173.0935,
+          "target": 172.84,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 173.00799560546875,
+          "entry_utc": "2026-12-16T20:30:00Z",
+          "bars": 11
         }
       ],
       "skipped": {
@@ -277,27 +290,27 @@
           "status": "open",
           "entry": 173.35499572753906,
           "entry_utc": "2026-12-16T14:25:00Z",
-          "bars": 48
+          "bars": 84
         }
       ],
       "skipped": {
-        "already in a trade": 2
+        "already in a trade": 3
       }
     }
   },
   "setup": {
-    "last_close": 173.0070037841797,
-    "last_candle_utc": "2026-12-16T18:20:00Z",
+    "last_close": 172.93800354003906,
+    "last_candle_utc": "2026-12-17T00:35:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 173.066) - waiting for a small swing to form",
+    "short": "indication at 172.990 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T18:20:00Z",
-  "updated_utc": "2026-12-16T18:24:33Z",
+  "last_candle_utc": "2026-12-17T00:35:00Z",
+  "updated_utc": "2026-12-17T00:38:11Z",
   "stats": {
     "filtered": {
       "closed": 1,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 15
       },
@@ -318,7 +331,7 @@
       "closed": 13,
       "open": 1,
       "skipped": {
-        "already in a trade": 2
+        "already in a trade": 3
       },
       "win_rate": 38.5,
       "avg_r": 0.139,

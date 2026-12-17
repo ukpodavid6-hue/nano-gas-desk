@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797444900,
+  "last_bar_ts": 1797467388,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -168,6 +168,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -45.33
+        },
+        {
+          "id": 10,
+          "side": "short",
+          "signal_utc": "2026-12-16T22:50:00Z",
+          "signal_price": 43875.0,
+          "stop": 44220.2807,
+          "target": 43184.4386,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 43905.0,
+          "entry_utc": "2026-12-16T22:55:00Z",
+          "bars": 20
         }
       ],
       "skipped": {
@@ -392,6 +405,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -45.33
+        },
+        {
+          "id": 13,
+          "side": "short",
+          "signal_utc": "2026-12-16T22:50:00Z",
+          "signal_price": 43875.0,
+          "stop": 44220.2807,
+          "target": 43184.4386,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 43905.0,
+          "entry_utc": "2026-12-16T22:55:00Z",
+          "bars": 20
         }
       ],
       "skipped": {
@@ -400,18 +426,18 @@
     }
   },
   "setup": {
-    "last_close": 42570.0,
-    "last_candle_utc": "2026-12-16T18:15:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "indication at 43595.000 - waiting for the pullback",
+    "last_close": 44120.0,
+    "last_candle_utc": "2026-12-17T00:29:48Z",
+    "long": "indication at 43105.000 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-16T18:15:00Z",
-  "updated_utc": "2026-12-16T18:24:33Z",
+  "last_candle_utc": "2026-12-17T00:29:48Z",
+  "updated_utc": "2026-12-17T00:38:11Z",
   "stats": {
     "filtered": {
       "closed": 9,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 6,
         "against the desk's call": 5
@@ -463,7 +489,7 @@
     },
     "all": {
       "closed": 12,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 8
       },
