@@ -15,14 +15,14 @@
     }
   },
   "setup": {
-    "last_close": 218.75,
-    "last_candle_utc": "2026-12-17T18:52:12Z",
+    "last_close": 219.3000030517578,
+    "last_candle_utc": "2026-12-17T19:04:56Z",
     "long": "pullback reached (extreme 218.325) - waiting for a small swing to form",
     "short": "pullback reached (extreme 219.525) - continuation if a candle closes below 218.325",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T18:52:12Z",
-  "updated_utc": "2026-12-17T19:01:47Z",
+  "last_candle_utc": "2026-12-17T19:04:56Z",
+  "updated_utc": "2026-12-17T22:49:22Z",
   "stats": {
     "filtered": {
       "closed": 0,

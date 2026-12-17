@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797533535,
+  "last_bar_ts": 1797547005,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -476,7 +476,7 @@
           "status": "open",
           "entry": 45575.0,
           "entry_utc": "2026-12-17T16:10:00Z",
-          "bars": 34
+          "bars": 78
         }
       ],
       "skipped": {
@@ -485,14 +485,14 @@
     }
   },
   "setup": {
-    "last_close": 46200.0,
-    "last_candle_utc": "2026-12-17T18:52:15Z",
-    "long": "pullback reached (extreme 46085.000) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
+    "last_close": 45760.0,
+    "last_candle_utc": "2026-12-17T22:36:45Z",
+    "long": "pullback reached (extreme 45615.000) - continuation if a candle closes above 46225.000",
+    "short": "indication at 45810.000 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T18:52:15Z",
-  "updated_utc": "2026-12-17T19:01:47Z",
+  "last_candle_utc": "2026-12-17T22:36:45Z",
+  "updated_utc": "2026-12-17T22:49:22Z",
   "stats": {
     "filtered": {
       "closed": 10,

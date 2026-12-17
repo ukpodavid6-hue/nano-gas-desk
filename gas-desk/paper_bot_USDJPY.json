@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797534000,
+  "last_bar_ts": 1797547500,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 15
+        "desk said stand down": 16
       }
     },
     "all": {
@@ -246,6 +246,19 @@
           "how": "target",
           "r": 2.0,
           "usd_per_micro": 1.81
+        },
+        {
+          "id": 14,
+          "side": "short",
+          "signal_utc": "2026-12-17T22:40:00Z",
+          "signal_price": 161.478,
+          "stop": 161.5733,
+          "target": 161.2874,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 161.4770050048828,
+          "entry_utc": "2026-12-17T22:45:00Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -254,25 +267,36 @@
     }
   },
   "setup": {
-    "last_close": 161.49400329589844,
-    "last_candle_utc": "2026-12-17T19:00:00Z",
+    "last_close": 161.4720001220703,
+    "last_candle_utc": "2026-12-17T22:45:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 161.497 - waiting for the pullback",
-    "idea": null
+    "short": "waiting for a bearish indication",
+    "idea": {
+      "side": "short",
+      "entry": 161.47799682617188,
+      "stop": 161.5732886979557,
+      "target": 161.28741308260425,
+      "signal_utc": "2026-12-17T22:40:00Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 0.59,
+      "micro": "micro lot (1,000 USD)"
+    }
   },
-  "last_candle_utc": "2026-12-17T19:00:00Z",
-  "updated_utc": "2026-12-17T19:01:47Z",
+  "last_candle_utc": "2026-12-17T22:45:00Z",
+  "updated_utc": "2026-12-17T22:49:22Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 15
+        "desk said stand down": 16
       }
     },
     "all": {
       "closed": 13,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 2
       },

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797534000,
+  "last_bar_ts": 1797547500,
   "symbol": "GBPUSD=X",
   "interval": "5m",
   "market": "GBPUSD",
@@ -219,10 +219,15 @@
           "stop": 1.2765,
           "target": 1.2795,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 1.2774165868759155,
           "entry_utc": "2026-12-17T18:55:00Z",
-          "bars": 2
+          "bars": 13,
+          "exit": 1.2795,
+          "exit_utc": "2026-12-17T19:55:00Z",
+          "how": "target",
+          "r": 2.273,
+          "usd_per_micro": 2.08
         }
       ],
       "skipped": {
@@ -231,14 +236,14 @@
     }
   },
   "setup": {
-    "last_close": 1.2775797843933105,
-    "last_candle_utc": "2026-12-17T19:00:00Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 1.2791322469711304,
+    "last_candle_utc": "2026-12-17T22:45:00Z",
+    "long": "pullback reached (extreme 1.276) - continuation if a candle closes above 1.279",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T19:00:00Z",
-  "updated_utc": "2026-12-17T19:01:47Z",
+  "last_candle_utc": "2026-12-17T22:45:00Z",
+  "updated_utc": "2026-12-17T22:49:22Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -248,17 +253,17 @@
       }
     },
     "all": {
-      "closed": 11,
-      "open": 1,
+      "closed": 12,
+      "open": 0,
       "skipped": {
         "already in a trade": 8
       },
-      "win_rate": 18.2,
-      "avg_r": -0.608,
-      "total_r": -6.69,
+      "win_rate": 25.0,
+      "avg_r": -0.368,
+      "total_r": -4.42,
       "max_dd_r": 7.59,
-      "profit_factor": 0.35,
-      "usd_per_micro": -12.06,
+      "profit_factor": 0.57,
+      "usd_per_micro": -9.98,
       "curve": [
         [
           "2026-12-10T00:15:00Z",
@@ -303,6 +308,10 @@
         [
           "2026-12-17T17:00:00Z",
           -6.693
+        ],
+        [
+          "2026-12-17T19:55:00Z",
+          -4.42
         ]
       ]
     }
