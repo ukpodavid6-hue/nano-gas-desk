@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797467388,
+  "last_bar_ts": 1797489054,
   "symbol": "YM=F",
   "interval": "5m",
   "market": "YM",
@@ -15,14 +15,19 @@
           "stop": 48417.7416,
           "target": 48211.5168,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 48349.0,
           "entry_utc": "2026-12-17T00:20:00Z",
-          "bars": 3
+          "bars": 5,
+          "exit": 48417.7416,
+          "exit_utc": "2026-12-17T00:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -34.37
         }
       ],
       "skipped": {
-        "desk said stand down": 16,
+        "desk said stand down": 17,
         "against the desk's call": 1
       }
     },
@@ -255,37 +260,49 @@
           "status": "open",
           "entry": 48318.0,
           "entry_utc": "2026-12-16T17:45:00Z",
-          "bars": 71
+          "bars": 121
         }
       ],
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       }
     }
   },
   "setup": {
-    "last_close": 48365.0,
-    "last_candle_utc": "2026-12-17T00:29:48Z",
+    "last_close": 48431.0,
+    "last_candle_utc": "2026-12-17T06:30:54Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T00:29:48Z",
-  "updated_utc": "2026-12-17T00:38:11Z",
+  "last_candle_utc": "2026-12-17T06:30:54Z",
+  "updated_utc": "2026-12-17T06:40:36Z",
   "stats": {
     "filtered": {
-      "closed": 0,
-      "open": 1,
+      "closed": 1,
+      "open": 0,
       "skipped": {
-        "desk said stand down": 16,
+        "desk said stand down": 17,
         "against the desk's call": 1
-      }
+      },
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -34.37,
+      "curve": [
+        [
+          "2026-12-17T00:35:00Z",
+          -1.0
+        ]
+      ]
     },
     "all": {
       "closed": 12,
       "open": 1,
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       },
       "win_rate": 25.0,
       "avg_r": -0.248,

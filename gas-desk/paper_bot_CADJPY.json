@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797467700,
+  "last_bar_ts": 1797489300,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 19
+        "desk said stand down": 20
       }
     },
     "all": {
@@ -147,46 +147,51 @@
           "stop": 112.3242,
           "target": 111.6697,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 112.10399627685547,
           "entry_utc": "2026-12-16T02:00:00Z",
-          "bars": 233
+          "bars": 288,
+          "exit": 112.05899810791016,
+          "exit_utc": "2026-12-17T05:10:00Z",
+          "how": "time",
+          "r": 0.204,
+          "usd_per_micro": 0.28
         }
       ],
       "skipped": {
-        "already in a trade": 11
+        "already in a trade": 12
       }
     }
   },
   "setup": {
-    "last_close": 111.9749984741211,
-    "last_candle_utc": "2026-12-17T00:35:00Z",
-    "long": "pullback reached (extreme 111.930) - continuation if a candle closes above 112.006",
-    "short": "pullback reached (extreme 112.001) - waiting for a small swing to form",
+    "last_close": 112.06300354003906,
+    "last_candle_utc": "2026-12-17T06:35:00Z",
+    "long": "pullback reached (extreme 112.013) - continuation if a candle closes above 112.086",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T00:35:00Z",
-  "updated_utc": "2026-12-17T00:38:11Z",
+  "last_candle_utc": "2026-12-17T06:35:00Z",
+  "updated_utc": "2026-12-17T06:40:36Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 19
+        "desk said stand down": 20
       }
     },
     "all": {
-      "closed": 7,
-      "open": 1,
+      "closed": 8,
+      "open": 0,
       "skipped": {
-        "already in a trade": 11
+        "already in a trade": 12
       },
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -7.0,
+      "win_rate": 12.5,
+      "avg_r": -0.85,
+      "total_r": -6.8,
       "max_dd_r": 7.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -6.31,
+      "profit_factor": 0.03,
+      "usd_per_micro": -6.03,
       "curve": [
         [
           "2026-12-10T13:30:00Z",
@@ -215,6 +220,10 @@
         [
           "2026-12-15T22:00:00Z",
           -7.0
+        ],
+        [
+          "2026-12-17T05:10:00Z",
+          -6.796
         ]
       ]
     }
