@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797489300,
+  "last_bar_ts": 1797515100,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
@@ -184,10 +184,15 @@
           "stop": 206.937,
           "target": 207.3361,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 207.06700134277344,
           "entry_utc": "2026-12-17T03:55:00Z",
-          "bars": 33
+          "bars": 45,
+          "exit": 206.937,
+          "exit_utc": "2026-12-17T07:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.8
         }
       ],
       "skipped": {
@@ -196,14 +201,14 @@
     }
   },
   "setup": {
-    "last_close": 206.96800231933594,
-    "last_candle_utc": "2026-12-17T06:35:00Z",
+    "last_close": 205.88400268554688,
+    "last_candle_utc": "2026-12-17T13:45:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "indication at 206.879 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T06:35:00Z",
-  "updated_utc": "2026-12-17T06:40:36Z",
+  "last_candle_utc": "2026-12-17T13:45:00Z",
+  "updated_utc": "2026-12-17T13:49:22Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -214,17 +219,17 @@
       }
     },
     "all": {
-      "closed": 9,
-      "open": 1,
+      "closed": 10,
+      "open": 0,
       "skipped": {
         "already in a trade": 9
       },
-      "win_rate": 22.2,
-      "avg_r": -0.336,
-      "total_r": -3.02,
-      "max_dd_r": 3.99,
-      "profit_factor": 0.57,
-      "usd_per_micro": -3.9,
+      "win_rate": 20.0,
+      "avg_r": -0.402,
+      "total_r": -4.02,
+      "max_dd_r": 4.02,
+      "profit_factor": 0.5,
+      "usd_per_micro": -4.7,
       "curve": [
         [
           "2026-12-11T14:55:00Z",
@@ -261,6 +266,10 @@
         [
           "2026-12-17T02:10:00Z",
           -3.022
+        ],
+        [
+          "2026-12-17T07:35:00Z",
+          -4.022
         ]
       ]
     }

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797489052,
+  "last_bar_ts": 1797514799,
   "symbol": "RTY=F",
   "interval": "5m",
   "market": "RTY",
@@ -169,7 +169,7 @@
           "status": "open",
           "entry": 2629.89990234375,
           "entry_utc": "2026-12-16T23:15:00Z",
-          "bars": 67
+          "bars": 153
         }
       ],
       "skipped": {
@@ -178,14 +178,14 @@
     }
   },
   "setup": {
-    "last_close": 2632.199951171875,
-    "last_candle_utc": "2026-12-17T06:30:52Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 2641.10009765625,
+    "last_candle_utc": "2026-12-17T13:39:59Z",
+    "long": "pullback reached (extreme 2639.100) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T06:30:52Z",
-  "updated_utc": "2026-12-17T06:40:36Z",
+  "last_candle_utc": "2026-12-17T13:39:59Z",
+  "updated_utc": "2026-12-17T13:49:22Z",
   "stats": {
     "filtered": {
       "closed": 0,

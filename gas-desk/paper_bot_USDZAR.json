@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797489300,
+  "last_bar_ts": 1797515100,
   "symbol": "USDZAR=X",
   "interval": "5m",
   "market": "USDZAR",
@@ -114,6 +114,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1.87
+        },
+        {
+          "id": 7,
+          "side": "long",
+          "signal_utc": "2026-12-17T10:30:00Z",
+          "signal_price": 17.6957,
+          "stop": 17.6437,
+          "target": 17.7999,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 17.69525909423828,
+          "entry_utc": "2026-12-17T10:35:00Z",
+          "bars": 39
         }
       ],
       "skipped": {
@@ -278,27 +291,27 @@
           "status": "open",
           "entry": 17.693700790405273,
           "entry_utc": "2026-12-17T01:35:00Z",
-          "bars": 61
+          "bars": 147
         }
       ],
       "skipped": {
-        "already in a trade": 11
+        "already in a trade": 12
       }
     }
   },
   "setup": {
-    "last_close": 17.66900062561035,
-    "last_candle_utc": "2026-12-17T06:35:00Z",
+    "last_close": 17.71915054321289,
+    "last_candle_utc": "2026-12-17T13:45:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 17.690 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T06:35:00Z",
-  "updated_utc": "2026-12-17T06:40:36Z",
+  "last_candle_utc": "2026-12-17T13:45:00Z",
+  "updated_utc": "2026-12-17T13:49:22Z",
   "stats": {
     "filtered": {
       "closed": 6,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 10
@@ -340,7 +353,7 @@
       "closed": 8,
       "open": 1,
       "skipped": {
-        "already in a trade": 11
+        "already in a trade": 12
       },
       "win_rate": 12.5,
       "avg_r": -0.597,

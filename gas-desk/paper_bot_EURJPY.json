@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797489300,
+  "last_bar_ts": 1797515100,
   "symbol": "EURJPY=X",
   "interval": "5m",
   "market": "EURJPY",
@@ -293,10 +293,15 @@
           "stop": 173.5981,
           "target": 172.8719,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 173.35499572753906,
           "entry_utc": "2026-12-16T14:25:00Z",
-          "bars": 156
+          "bars": 231,
+          "exit": 172.8719,
+          "exit_utc": "2026-12-17T12:50:00Z",
+          "how": "target",
+          "r": 1.987,
+          "usd_per_micro": 2.99
         }
       ],
       "skipped": {
@@ -305,14 +310,14 @@
     }
   },
   "setup": {
-    "last_close": 173.09500122070312,
-    "last_candle_utc": "2026-12-17T06:35:00Z",
+    "last_close": 172.7239990234375,
+    "last_candle_utc": "2026-12-17T13:45:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 173.148) - waiting for a small swing to form",
+    "short": "indication at 173.229 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T06:35:00Z",
-  "updated_utc": "2026-12-17T06:40:36Z",
+  "last_candle_utc": "2026-12-17T13:45:00Z",
+  "updated_utc": "2026-12-17T13:49:22Z",
   "stats": {
     "filtered": {
       "closed": 2,
@@ -339,17 +344,17 @@
       ]
     },
     "all": {
-      "closed": 13,
-      "open": 1,
+      "closed": 14,
+      "open": 0,
       "skipped": {
         "already in a trade": 4
       },
-      "win_rate": 38.5,
-      "avg_r": 0.139,
-      "total_r": 1.81,
+      "win_rate": 42.9,
+      "avg_r": 0.271,
+      "total_r": 3.8,
       "max_dd_r": 7.0,
-      "profit_factor": 1.23,
-      "usd_per_micro": -0.82,
+      "profit_factor": 1.47,
+      "usd_per_micro": 2.17,
       "curve": [
         [
           "2026-12-10T01:00:00Z",
@@ -402,6 +407,10 @@
         [
           "2026-12-16T09:05:00Z",
           1.809
+        ],
+        [
+          "2026-12-17T12:50:00Z",
+          3.796
         ]
       ]
     }
