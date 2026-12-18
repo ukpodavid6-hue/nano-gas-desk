@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797608313,
+  "last_bar_ts": 1797636693,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -226,7 +226,7 @@
       ],
       "skipped": {
         "already in a trade": 6,
-        "against the desk's call": 8
+        "against the desk's call": 10
       }
     },
     "all": {
@@ -554,29 +554,42 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -29.44
+        },
+        {
+          "id": 19,
+          "side": "long",
+          "signal_utc": "2026-12-18T16:25:00Z",
+          "signal_price": 45680.0,
+          "stop": 44500.1127,
+          "target": 48039.7747,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 45670.0,
+          "entry_utc": "2026-12-18T16:30:00Z",
+          "bars": 76
         }
       ],
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 9
       }
     }
   },
   "setup": {
-    "last_close": 45005.0,
-    "last_candle_utc": "2026-12-18T15:38:33Z",
-    "long": "pullback reached (extreme 44545.000) - continuation if a candle closes above 45370.000",
+    "last_close": 45690.0,
+    "last_candle_utc": "2026-12-18T23:31:33Z",
+    "long": "pullback reached (extreme 45560.000) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T15:38:33Z",
-  "updated_utc": "2026-12-18T15:47:06Z",
+  "last_candle_utc": "2026-12-18T23:31:33Z",
+  "updated_utc": "2026-12-18T23:43:22Z",
   "stats": {
     "filtered": {
       "closed": 12,
       "open": 0,
       "skipped": {
         "already in a trade": 6,
-        "against the desk's call": 8
+        "against the desk's call": 10
       },
       "win_rate": 50.0,
       "avg_r": 0.626,
@@ -637,9 +650,9 @@
     },
     "all": {
       "closed": 18,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 9
       },
       "win_rate": 33.3,
       "avg_r": -0.043,

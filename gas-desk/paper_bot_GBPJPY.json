@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797608700,
+  "last_bar_ts": 1797632925,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 19,
+        "desk said stand down": 21,
         "against the desk's call": 1
       }
     },
@@ -211,36 +211,49 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -2.62
+        },
+        {
+          "id": 12,
+          "side": "long",
+          "signal_utc": "2026-12-18T16:55:00Z",
+          "signal_price": 206.7,
+          "stop": 206.3402,
+          "target": 207.4197,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 206.6999969482422,
+          "entry_utc": "2026-12-18T17:00:00Z",
+          "bars": 67
         }
       ],
       "skipped": {
-        "already in a trade": 9
+        "already in a trade": 10
       }
     }
   },
   "setup": {
-    "last_close": 206.5800018310547,
-    "last_candle_utc": "2026-12-18T15:45:00Z",
-    "long": "pullback reached (extreme 206.359) - continuation if a candle closes above 206.677",
-    "short": "pullback reached (extreme 206.677) - continuation if a candle closes below 206.405",
+    "last_close": 206.62899780273438,
+    "last_candle_utc": "2026-12-18T22:28:45Z",
+    "long": "pullback reached (extreme 206.408) - continuation if a candle closes above 206.648",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T15:45:00Z",
-  "updated_utc": "2026-12-18T15:47:06Z",
+  "last_candle_utc": "2026-12-18T22:28:45Z",
+  "updated_utc": "2026-12-18T23:43:22Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 19,
+        "desk said stand down": 21,
         "against the desk's call": 1
       }
     },
     "all": {
       "closed": 11,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 9
+        "already in a trade": 10
       },
       "win_rate": 18.2,
       "avg_r": -0.457,
