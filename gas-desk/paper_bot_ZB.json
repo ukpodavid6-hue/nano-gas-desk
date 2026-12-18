@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797583228,
+  "last_bar_ts": 1797608284,
   "symbol": "ZB=F",
   "interval": "5m",
   "market": "ZB",
@@ -15,15 +15,20 @@
           "stop": 106.3043,
           "target": 106.7977,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 106.46875,
           "entry_utc": "2026-12-18T04:15:00Z",
-          "bars": 47
+          "bars": 87,
+          "exit": 106.3043,
+          "exit_utc": "2026-12-18T12:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -164.45
         }
       ],
       "skipped": {
         "desk said stand down": 14,
-        "against the desk's call": 7
+        "against the desk's call": 8
       }
     },
     "all": {
@@ -237,37 +242,49 @@
           "status": "open",
           "entry": 106.46875,
           "entry_utc": "2026-12-17T16:35:00Z",
-          "bars": 178
+          "bars": 262
         }
       ],
       "skipped": {
-        "already in a trade": 10
+        "already in a trade": 11
       }
     }
   },
   "setup": {
-    "last_close": 106.53125,
-    "last_candle_utc": "2026-12-18T08:40:28Z",
-    "long": "pullback reached (extreme 106.469) - waiting for a small swing to form",
+    "last_close": 106.375,
+    "last_candle_utc": "2026-12-18T15:38:04Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T08:40:28Z",
-  "updated_utc": "2026-12-18T08:50:37Z",
+  "last_candle_utc": "2026-12-18T15:38:04Z",
+  "updated_utc": "2026-12-18T15:47:06Z",
   "stats": {
     "filtered": {
-      "closed": 0,
-      "open": 1,
+      "closed": 1,
+      "open": 0,
       "skipped": {
         "desk said stand down": 14,
-        "against the desk's call": 7
-      }
+        "against the desk's call": 8
+      },
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -164.45,
+      "curve": [
+        [
+          "2026-12-18T12:00:00Z",
+          -1.0
+        ]
+      ]
     },
     "all": {
       "closed": 11,
       "open": 1,
       "skipped": {
-        "already in a trade": 10
+        "already in a trade": 11
       },
       "win_rate": 54.5,
       "avg_r": 0.687,

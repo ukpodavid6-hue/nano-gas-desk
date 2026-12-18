@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797583265,
+  "last_bar_ts": 1797608323,
   "symbol": "NQ=F",
   "interval": "5m",
   "market": "NQ",
@@ -256,10 +256,15 @@
           "stop": 27528.9827,
           "target": 27182.5346,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 27412.0,
           "entry_utc": "2026-12-18T01:35:00Z",
-          "bars": 80
+          "bars": 81,
+          "exit": 27528.9827,
+          "exit_utc": "2026-12-18T08:45:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -233.97
         }
       ],
       "skipped": {
@@ -268,14 +273,14 @@
     }
   },
   "setup": {
-    "last_close": 27516.75,
-    "last_candle_utc": "2026-12-18T08:41:05Z",
-    "long": "indication at 27466.000 - waiting for the pullback",
+    "last_close": 27782.0,
+    "last_candle_utc": "2026-12-18T15:38:43Z",
+    "long": "indication at 27608.750 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T08:41:05Z",
-  "updated_utc": "2026-12-18T08:50:37Z",
+  "last_candle_utc": "2026-12-18T15:38:43Z",
+  "updated_utc": "2026-12-18T15:47:06Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -286,17 +291,17 @@
       }
     },
     "all": {
-      "closed": 13,
-      "open": 1,
+      "closed": 14,
+      "open": 0,
       "skipped": {
         "already in a trade": 10
       },
-      "win_rate": 30.8,
-      "avg_r": -0.083,
-      "total_r": -1.08,
+      "win_rate": 28.6,
+      "avg_r": -0.148,
+      "total_r": -2.08,
       "max_dd_r": 4.12,
-      "profit_factor": 0.88,
-      "usd_per_micro": 357.75,
+      "profit_factor": 0.79,
+      "usd_per_micro": 123.78,
       "curve": [
         [
           "2026-12-10T16:45:00Z",
@@ -349,6 +354,10 @@
         [
           "2026-12-18T01:30:00Z",
           -1.076
+        ],
+        [
+          "2026-12-18T08:45:00Z",
+          -2.076
         ]
       ]
     }

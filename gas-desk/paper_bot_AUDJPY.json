@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797583800,
+  "last_bar_ts": 1797608700,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -226,7 +226,8 @@
       ],
       "skipped": {
         "against the desk's call": 7,
-        "already in a trade": 6
+        "already in a trade": 6,
+        "desk said stand down": 2
       }
     },
     "all": {
@@ -494,30 +495,42 @@
           "status": "open",
           "entry": 104.20800018310547,
           "entry_utc": "2026-12-18T00:20:00Z",
-          "bars": 103
+          "bars": 186
         }
       ],
       "skipped": {
-        "already in a trade": 10
+        "already in a trade": 12
       }
     }
   },
   "setup": {
-    "last_close": 104.41500091552734,
-    "last_candle_utc": "2026-12-18T08:50:00Z",
-    "long": "indication at 104.163 - waiting for the pullback",
+    "last_close": 104.5250015258789,
+    "last_candle_utc": "2026-12-18T15:45:00Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
-    "idea": null
+    "idea": {
+      "side": "long",
+      "entry": 104.5250015258789,
+      "stop": 104.34824505005393,
+      "target": 104.87851447752885,
+      "signal_utc": "2026-12-18T15:45:00Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 1.09,
+      "micro": "micro lot (1,000 AUD)"
+    }
   },
-  "last_candle_utc": "2026-12-18T08:50:00Z",
-  "updated_utc": "2026-12-18T08:50:37Z",
+  "last_candle_utc": "2026-12-18T15:45:00Z",
+  "updated_utc": "2026-12-18T15:47:06Z",
   "stats": {
     "filtered": {
       "closed": 12,
       "open": 0,
       "skipped": {
         "against the desk's call": 7,
-        "already in a trade": 6
+        "already in a trade": 6,
+        "desk said stand down": 2
       },
       "win_rate": 41.7,
       "avg_r": 0.252,
@@ -580,7 +593,7 @@
       "closed": 14,
       "open": 1,
       "skipped": {
-        "already in a trade": 10
+        "already in a trade": 12
       },
       "win_rate": 28.6,
       "avg_r": -0.147,
