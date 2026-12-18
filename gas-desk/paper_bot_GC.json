@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797544799,
+  "last_bar_ts": 1797559905,
   "symbol": "GC=F",
   "interval": "5m",
   "market": "GC",
@@ -117,7 +117,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 7,
+        "desk said stand down": 8,
         "already in a trade": 6,
         "against the desk's call": 3
       }
@@ -339,6 +339,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -143.78
+        },
+        {
+          "id": 13,
+          "side": "long",
+          "signal_utc": "2026-12-18T00:50:00Z",
+          "signal_price": 3715.3,
+          "stop": 3703.6475,
+          "target": 3738.6052,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 3715.199951171875,
+          "entry_utc": "2026-12-18T00:55:00Z",
+          "bars": 17
         }
       ],
       "skipped": {
@@ -347,20 +360,20 @@
     }
   },
   "setup": {
-    "last_close": 3714.199951171875,
-    "last_candle_utc": "2026-12-17T21:59:59Z",
-    "long": "pullback reached (extreme 3712.300) - continuation if a candle closes above 3732.300",
-    "short": "indication at 3722.100 - waiting for the pullback",
+    "last_close": 3718.699951171875,
+    "last_candle_utc": "2026-12-18T02:11:45Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 3731.800) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T21:59:59Z",
-  "updated_utc": "2026-12-17T22:49:22Z",
+  "last_candle_utc": "2026-12-18T02:11:45Z",
+  "updated_utc": "2026-12-18T02:21:17Z",
   "stats": {
     "filtered": {
       "closed": 6,
       "open": 0,
       "skipped": {
-        "desk said stand down": 7,
+        "desk said stand down": 8,
         "already in a trade": 6,
         "against the desk's call": 3
       },
@@ -399,7 +412,7 @@
     },
     "all": {
       "closed": 12,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 10
       },

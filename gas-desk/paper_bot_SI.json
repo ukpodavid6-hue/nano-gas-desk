@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797544795,
+  "last_bar_ts": 1797559905,
   "symbol": "SI=F",
   "interval": "5m",
   "market": "SI",
@@ -117,7 +117,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 7,
+        "desk said stand down": 8,
         "against the desk's call": 4,
         "already in a trade": 1
       }
@@ -330,10 +330,28 @@
           "stop": 43.552,
           "target": 44.116,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 43.744998931884766,
           "entry_utc": "2026-12-17T19:20:00Z",
-          "bars": 33
+          "bars": 34,
+          "exit": 43.552,
+          "exit_utc": "2026-12-17T23:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -193.0
+        },
+        {
+          "id": 13,
+          "side": "short",
+          "signal_utc": "2026-12-18T02:10:00Z",
+          "signal_price": 43.275,
+          "stop": 43.6526,
+          "target": 42.5197,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 43.29499816894531,
+          "entry_utc": "2026-12-18T02:11:45Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -342,20 +360,31 @@
     }
   },
   "setup": {
-    "last_close": 43.61000061035156,
-    "last_candle_utc": "2026-12-17T21:59:55Z",
-    "long": "pullback reached (extreme 43.570) - continuation if a candle closes above 43.720",
-    "short": "waiting for a bearish indication",
-    "idea": null
+    "last_close": 43.29499816894531,
+    "last_candle_utc": "2026-12-18T02:11:45Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 43.295) - waiting for a small swing to form",
+    "idea": {
+      "side": "short",
+      "entry": 43.275001525878906,
+      "stop": 43.65262916757533,
+      "target": 42.519746242486065,
+      "signal_utc": "2026-12-18T02:10:00Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 377.63,
+      "micro": "SIL micro (1,000 oz)"
+    }
   },
-  "last_candle_utc": "2026-12-17T21:59:55Z",
-  "updated_utc": "2026-12-17T22:49:22Z",
+  "last_candle_utc": "2026-12-18T02:11:45Z",
+  "updated_utc": "2026-12-18T02:21:17Z",
   "stats": {
     "filtered": {
       "closed": 6,
       "open": 0,
       "skipped": {
-        "desk said stand down": 7,
+        "desk said stand down": 8,
         "against the desk's call": 4,
         "already in a trade": 1
       },
@@ -393,17 +422,17 @@
       ]
     },
     "all": {
-      "closed": 11,
+      "closed": 12,
       "open": 1,
       "skipped": {
         "already in a trade": 6
       },
-      "win_rate": 27.3,
-      "avg_r": -0.184,
-      "total_r": -2.03,
+      "win_rate": 25.0,
+      "avg_r": -0.252,
+      "total_r": -3.03,
       "max_dd_r": 5.0,
-      "profit_factor": 0.75,
-      "usd_per_micro": -810.7,
+      "profit_factor": 0.66,
+      "usd_per_micro": -1003.7,
       "curve": [
         [
           "2026-12-10T15:00:00Z",
@@ -448,6 +477,10 @@
         [
           "2026-12-17T12:55:00Z",
           -2.025
+        ],
+        [
+          "2026-12-17T23:00:00Z",
+          -3.025
         ]
       ]
     }

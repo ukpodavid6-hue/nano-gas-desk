@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797547500,
+  "last_bar_ts": 1797560400,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 22
+        "desk said stand down": 23
       }
     },
     "all": {
@@ -192,6 +192,24 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.64
+        },
+        {
+          "id": 11,
+          "side": "long",
+          "signal_utc": "2026-12-18T01:40:00Z",
+          "signal_price": 111.877,
+          "stop": 111.7459,
+          "target": 112.1391,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 111.87200164794922,
+          "entry_utc": "2026-12-18T01:45:00Z",
+          "bars": 7,
+          "exit": 111.7459,
+          "exit_utc": "2026-12-18T02:15:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.78
         }
       ],
       "skipped": {
@@ -200,34 +218,34 @@
     }
   },
   "setup": {
-    "last_close": 111.76799774169922,
-    "last_candle_utc": "2026-12-17T22:45:00Z",
+    "last_close": 111.74700164794922,
+    "last_candle_utc": "2026-12-18T02:20:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 111.993 - waiting for the pullback",
+    "short": "pullback reached (extreme 111.750) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T22:45:00Z",
-  "updated_utc": "2026-12-17T22:49:22Z",
+  "last_candle_utc": "2026-12-18T02:20:00Z",
+  "updated_utc": "2026-12-18T02:21:17Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 22
+        "desk said stand down": 23
       }
     },
     "all": {
-      "closed": 10,
+      "closed": 11,
       "open": 0,
       "skipped": {
         "already in a trade": 12
       },
-      "win_rate": 10.0,
-      "avg_r": -0.88,
-      "total_r": -8.8,
-      "max_dd_r": 8.8,
+      "win_rate": 9.1,
+      "avg_r": -0.891,
+      "total_r": -9.8,
+      "max_dd_r": 9.8,
       "profit_factor": 0.02,
-      "usd_per_micro": -7.19,
+      "usd_per_micro": -7.97,
       "curve": [
         [
           "2026-12-10T13:30:00Z",
@@ -268,6 +286,10 @@
         [
           "2026-12-17T12:10:00Z",
           -8.796
+        ],
+        [
+          "2026-12-18T02:15:00Z",
+          -9.796
         ]
       ]
     }

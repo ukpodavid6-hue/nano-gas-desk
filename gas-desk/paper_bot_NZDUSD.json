@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797547500,
+  "last_bar_ts": 1797560100,
   "symbol": "NZDUSD=X",
   "interval": "5m",
   "market": "NZDUSD",
@@ -45,7 +45,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 16,
+        "desk said stand down": 17,
         "against the desk's call": 3
       }
     },
@@ -374,6 +374,19 @@
           "how": "target",
           "r": 1.624,
           "usd_per_micro": 0.99
+        },
+        {
+          "id": 19,
+          "side": "long",
+          "signal_utc": "2026-12-17T22:55:00Z",
+          "signal_price": 0.5349,
+          "stop": 0.5338,
+          "target": 0.537,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 0.5349882245063782,
+          "entry_utc": "2026-12-17T23:00:00Z",
+          "bars": 34
         }
       ],
       "skipped": {
@@ -382,20 +395,20 @@
     }
   },
   "setup": {
-    "last_close": 0.5346735715866089,
-    "last_candle_utc": "2026-12-17T22:45:00Z",
-    "long": "pullback reached (extreme 0.534) - continuation if a candle closes above 0.535",
+    "last_close": 0.5359918475151062,
+    "last_candle_utc": "2026-12-18T02:15:00Z",
+    "long": "indication at 0.535 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-17T22:45:00Z",
-  "updated_utc": "2026-12-17T22:49:22Z",
+  "last_candle_utc": "2026-12-18T02:15:00Z",
+  "updated_utc": "2026-12-18T02:21:17Z",
   "stats": {
     "filtered": {
       "closed": 2,
       "open": 0,
       "skipped": {
-        "desk said stand down": 16,
+        "desk said stand down": 17,
         "against the desk's call": 3
       },
       "win_rate": 0.0,
@@ -417,7 +430,7 @@
     },
     "all": {
       "closed": 18,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 3
       },
