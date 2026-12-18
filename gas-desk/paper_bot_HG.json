@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797559905,
+  "last_bar_ts": 1797583244,
   "symbol": "HG=F",
   "interval": "5m",
   "market": "HG",
@@ -96,6 +96,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -35.0
+        },
+        {
+          "id": 6,
+          "side": "short",
+          "signal_utc": "2026-12-18T05:40:00Z",
+          "signal_price": 5.4485,
+          "stop": 5.4747,
+          "target": 5.3962,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 5.448500156402588,
+          "entry_utc": "2026-12-18T05:45:00Z",
+          "bars": 37
         }
       ],
       "skipped": {
@@ -375,6 +388,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -26.75
+        },
+        {
+          "id": 16,
+          "side": "short",
+          "signal_utc": "2026-12-18T05:40:00Z",
+          "signal_price": 5.4485,
+          "stop": 5.4747,
+          "target": 5.3962,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 5.448500156402588,
+          "entry_utc": "2026-12-18T05:45:00Z",
+          "bars": 37
         }
       ],
       "skipped": {
@@ -383,18 +409,18 @@
     }
   },
   "setup": {
-    "last_close": 5.460000038146973,
-    "last_candle_utc": "2026-12-18T02:11:45Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 5.460) - waiting for a small swing to form",
+    "last_close": 5.454500198364258,
+    "last_candle_utc": "2026-12-18T08:40:44Z",
+    "long": "pullback reached (extreme 5.452) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T02:11:45Z",
-  "updated_utc": "2026-12-18T02:21:17Z",
+  "last_candle_utc": "2026-12-18T08:40:44Z",
+  "updated_utc": "2026-12-18T08:50:37Z",
   "stats": {
     "filtered": {
       "closed": 5,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 7,
         "against the desk's call": 7,
@@ -431,7 +457,7 @@
     },
     "all": {
       "closed": 15,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 5
       },

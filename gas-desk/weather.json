@@ -1,44 +1,44 @@
 {
   "latest": {
-    "fetched_utc": "2026-12-18T02:21:17Z",
+    "fetched_utc": "2026-12-18T08:50:37Z",
     "source": "openmeteo",
     "models": {
       "ecmwf": {
         "days": 14,
-        "first_day": "2026-12-18",
-        "last_day": "2026-12-31",
-        "week1_tdd": 154.0,
-        "week2_tdd": 182.5,
-        "week1_hdd": 153.8,
+        "first_day": "2026-12-19",
+        "last_day": "2027-01-01",
+        "week1_tdd": 150.6,
+        "week2_tdd": 164.9,
+        "week1_hdd": 150.5,
         "week1_cdd": 0.1,
-        "delta_vs_last_run": -0.9,
-        "delta_days_compared": 14,
-        "anomaly_vs_normal": -4.6,
+        "delta_vs_last_run": -19.9,
+        "delta_days_compared": 13,
+        "anomaly_vs_normal": -26.8,
         "normal_years": "2016-2025",
-        "compared_with_run_from": "2026-12-17T22:49:22Z"
+        "compared_with_run_from": "2026-12-18T02:21:17Z"
       },
       "gfs": {
-        "days": 15,
-        "first_day": "2026-12-18",
+        "days": 14,
+        "first_day": "2026-12-19",
         "last_day": "2027-01-01",
-        "week1_tdd": 133.1,
-        "week2_tdd": 146.6,
-        "week1_hdd": 132.9,
+        "week1_tdd": 132.2,
+        "week2_tdd": 146.9,
+        "week1_hdd": 132.0,
         "week1_cdd": 0.3,
-        "delta_vs_last_run": -13.8,
+        "delta_vs_last_run": 5.2,
         "delta_days_compared": 14,
-        "anomaly_vs_normal": -61.4,
+        "anomaly_vs_normal": -63.2,
         "normal_years": "2016-2025",
-        "compared_with_run_from": "2026-12-17T22:49:22Z"
+        "compared_with_run_from": "2026-12-18T02:21:17Z"
       }
     },
-    "delta": -7.4,
-    "anomaly": -33.0,
+    "delta": -7.3,
+    "anomaly": -45.0,
     "signal": "bearish",
     "score": -3,
     "reasons": [
-      "forecast needs LESS gas than the last run (-7.4 degree days): bearish shift",
-      "next 2 weeks below normal demand (-33.0): heavy"
+      "forecast needs LESS gas than the last run (-7.3 degree days): bearish shift",
+      "next 2 weeks below normal demand (-45.0): heavy"
     ],
     "has_normals": true
   },
@@ -2346,6 +2346,86 @@
             "hdd": 25.68,
             "cdd": 0.0,
             "tdd": 25.68
+          }
+        }
+      },
+      {
+        "fetched_utc": "2026-12-18T08:50:37Z",
+        "series": {
+          "2026-12-18": {
+            "hdd": 24.62,
+            "cdd": 0.0,
+            "tdd": 24.62
+          },
+          "2026-12-19": {
+            "hdd": 25.07,
+            "cdd": 0.0,
+            "tdd": 25.07
+          },
+          "2026-12-20": {
+            "hdd": 23.25,
+            "cdd": 0.0,
+            "tdd": 23.25
+          },
+          "2026-12-21": {
+            "hdd": 20.52,
+            "cdd": 0.0,
+            "tdd": 20.52
+          },
+          "2026-12-22": {
+            "hdd": 20.27,
+            "cdd": 0.11,
+            "tdd": 20.39
+          },
+          "2026-12-23": {
+            "hdd": 17.47,
+            "cdd": 0.0,
+            "tdd": 17.47
+          },
+          "2026-12-24": {
+            "hdd": 19.75,
+            "cdd": 0.0,
+            "tdd": 19.75
+          },
+          "2026-12-25": {
+            "hdd": 24.19,
+            "cdd": 0.0,
+            "tdd": 24.19
+          },
+          "2026-12-26": {
+            "hdd": 22.73,
+            "cdd": 0.0,
+            "tdd": 22.73
+          },
+          "2026-12-27": {
+            "hdd": 23.5,
+            "cdd": 0.0,
+            "tdd": 23.5
+          },
+          "2026-12-28": {
+            "hdd": 24.17,
+            "cdd": 0.0,
+            "tdd": 24.17
+          },
+          "2026-12-29": {
+            "hdd": 22.94,
+            "cdd": 0.0,
+            "tdd": 22.94
+          },
+          "2026-12-30": {
+            "hdd": 23.25,
+            "cdd": 0.0,
+            "tdd": 23.25
+          },
+          "2026-12-31": {
+            "hdd": 24.3,
+            "cdd": 0.02,
+            "tdd": 24.32
+          },
+          "2027-01-01": {
+            "hdd": 24.02,
+            "cdd": 0.0,
+            "tdd": 24.02
           }
         }
       }
@@ -4788,6 +4868,86 @@
             "hdd": 17.91,
             "cdd": 0.14,
             "tdd": 18.06
+          }
+        }
+      },
+      {
+        "fetched_utc": "2026-12-18T08:50:37Z",
+        "series": {
+          "2026-12-18": {
+            "hdd": 24.47,
+            "cdd": 0.0,
+            "tdd": 24.47
+          },
+          "2026-12-19": {
+            "hdd": 24.6,
+            "cdd": 0.1,
+            "tdd": 24.7
+          },
+          "2026-12-20": {
+            "hdd": 19.16,
+            "cdd": 0.01,
+            "tdd": 19.18
+          },
+          "2026-12-21": {
+            "hdd": 16.97,
+            "cdd": 0.0,
+            "tdd": 16.97
+          },
+          "2026-12-22": {
+            "hdd": 17.33,
+            "cdd": 0.0,
+            "tdd": 17.33
+          },
+          "2026-12-23": {
+            "hdd": 15.48,
+            "cdd": 0.15,
+            "tdd": 15.63
+          },
+          "2026-12-24": {
+            "hdd": 17.02,
+            "cdd": 0.0,
+            "tdd": 17.02
+          },
+          "2026-12-25": {
+            "hdd": 21.42,
+            "cdd": 0.0,
+            "tdd": 21.42
+          },
+          "2026-12-26": {
+            "hdd": 23.22,
+            "cdd": 0.0,
+            "tdd": 23.22
+          },
+          "2026-12-27": {
+            "hdd": 21.57,
+            "cdd": 0.0,
+            "tdd": 21.57
+          },
+          "2026-12-28": {
+            "hdd": 20.97,
+            "cdd": 0.0,
+            "tdd": 20.97
+          },
+          "2026-12-29": {
+            "hdd": 22.41,
+            "cdd": 0.0,
+            "tdd": 22.41
+          },
+          "2026-12-30": {
+            "hdd": 21.47,
+            "cdd": 0.0,
+            "tdd": 21.47
+          },
+          "2026-12-31": {
+            "hdd": 19.58,
+            "cdd": 0.0,
+            "tdd": 19.58
+          },
+          "2027-01-01": {
+            "hdd": 17.64,
+            "cdd": 0.0,
+            "tdd": 17.64
           }
         }
       }

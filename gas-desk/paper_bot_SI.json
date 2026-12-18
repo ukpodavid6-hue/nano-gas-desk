@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797559905,
+  "last_bar_ts": 1797583182,
   "symbol": "SI=F",
   "interval": "5m",
   "market": "SI",
@@ -351,7 +351,7 @@
           "status": "open",
           "entry": 43.29499816894531,
           "entry_utc": "2026-12-18T02:11:45Z",
-          "bars": 1
+          "bars": 72
         }
       ],
       "skipped": {
@@ -360,25 +360,14 @@
     }
   },
   "setup": {
-    "last_close": 43.29499816894531,
-    "last_candle_utc": "2026-12-18T02:11:45Z",
+    "last_close": 42.845001220703125,
+    "last_candle_utc": "2026-12-18T08:39:42Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 43.295) - waiting for a small swing to form",
-    "idea": {
-      "side": "short",
-      "entry": 43.275001525878906,
-      "stop": 43.65262916757533,
-      "target": 42.519746242486065,
-      "signal_utc": "2026-12-18T02:10:00Z",
-      "desk_call": "none",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 377.63,
-      "micro": "SIL micro (1,000 oz)"
-    }
+    "short": "indication at 43.280 - waiting for the pullback",
+    "idea": null
   },
-  "last_candle_utc": "2026-12-18T02:11:45Z",
-  "updated_utc": "2026-12-18T02:21:17Z",
+  "last_candle_utc": "2026-12-18T08:39:42Z",
+  "updated_utc": "2026-12-18T08:50:37Z",
   "stats": {
     "filtered": {
       "closed": 6,

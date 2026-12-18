@@ -15,14 +15,25 @@
     }
   },
   "setup": {
-    "last_close": 219.3000030517578,
-    "last_candle_utc": "2026-12-17T19:04:56Z",
-    "long": "pullback reached (extreme 218.325) - waiting for a small swing to form",
-    "short": "pullback reached (extreme 219.525) - continuation if a candle closes below 218.325",
-    "idea": null
+    "last_close": 216.1999969482422,
+    "last_candle_utc": "2026-12-17T19:03:53Z",
+    "long": "pullback reached (extreme 216.200) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
+    "idea": {
+      "side": "short",
+      "entry": 216.1999969482422,
+      "stop": 219.63623455227628,
+      "target": 209.327521740174,
+      "signal_utc": "2026-12-17T19:03:53Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 1374.5,
+      "micro": "LE (40,000 lb)"
+    }
   },
-  "last_candle_utc": "2026-12-17T19:04:56Z",
-  "updated_utc": "2026-12-18T02:21:17Z",
+  "last_candle_utc": "2026-12-17T19:03:53Z",
+  "updated_utc": "2026-12-18T08:50:37Z",
   "stats": {
     "filtered": {
       "closed": 0,
