@@ -31,7 +31,7 @@
 //| bar (green), and tick "Allow Algo Trading" when you attach it.   |
 //+------------------------------------------------------------------+
 #property copyright "Nano gas desk"
-#property version   "2.20"
+#property version   "2.21"
 #property description "ICC trades filtered by your desk's daily calls, with a risk manager. Prop-firm guard built in."
 
 #include <Trade\Trade.mqh>
@@ -105,6 +105,10 @@ datetime gLastFetch   = 0;
 bool     gUrlWarned   = false;
 bool     gPushWarned  = false;
 datetime gStaleWarned = 0;
+bool     gFetchOk     = false;   // did the last download of the desk calls work?
+string   gFetchWhy    = "";      // why the last download failed
+bool     gStaleSaid   = false;   // we told the user alerts are paused
+int      gFailRun     = 0;       // failed downloads in a row
 string   gQueue[];
 CTrade   gTrade;
 int      gHaltDay = -1;     // day-of-year the prop guard stopped trading (until the next server day)
@@ -207,6 +211,9 @@ bool FetchCalls()
    if(code == -1)
      {
       int e = GetLastError();
+      gFetchOk = false;
+      gFailRun++;
+      gFetchWhy = "MT5 error " + IntegerToString(e);
       if(!gUrlWarned)
         {
          gUrlWarned = true;
@@ -219,6 +226,9 @@ bool FetchCalls()
      }
    if(code != 200)
      {
+      gFetchOk = false;
+      gFailRun++;
+      gFetchWhy = "GitHub answered " + IntegerToString(code);
       Print("ICC alerts: desk calls answered HTTP ", code, ". Will retry.");
       return false;
      }
@@ -248,7 +258,11 @@ bool FetchCalls()
       gCallTime[k]  = IsoToTime(f[3]);
      }
    gUrlWarned = false;
-   return ArraySize(gCallCode) > 0;
+   gFetchOk = ArraySize(gCallCode) > 0;
+   gFailRun = gFetchOk ? 0 : gFailRun + 1;
+   if(!gFetchOk)
+      gFetchWhy = "the calls file was empty";
+   return gFetchOk;
   }
 
 // "long", "short", "none", or "" if the desk has no call for this market
@@ -1293,7 +1307,8 @@ void OnTick()
 
 void OnTimer()
   {
-   if(TimeLocal() - gLastFetch >= 30 * 60 || (ArraySize(gCallCode) == 0 && TimeLocal() - gLastFetch >= 120))
+   // Every 30 minutes; after a failed download (say the computer just woke up), every 2 minutes
+   if(TimeLocal() - gLastFetch >= (gFetchOk ? 30 * 60 : 120))
       FetchCalls();
 
    // Warn (at most every 6 hours) if the desk itself has stopped updating
@@ -1301,11 +1316,28 @@ void OnTimer()
    for(int i = 0; i < ArraySize(gCallTime); i++)
       if(gCallTime[i] > newest)
          newest = gCallTime[i];
-   if(newest > 0 && TimeGMT() - newest > MaxStaleHours * 3600 && TimeLocal() - gStaleWarned > 6 * 3600)
+   bool old = newest > 0 && TimeGMT() - newest > MaxStaleHours * 3600;
+   string age = IntegerToString((int)((TimeGMT() - newest) / 3600));
+   // Give a fresh download a few tries (6 minutes) before saying anything
+   if(old && !gFetchOk && gFailRun >= 3 && TimeLocal() - gStaleWarned > 6 * 3600)
      {
       gStaleWarned = TimeLocal();
-      Queue("ICC alerts: your desk's calls are " + IntegerToString((int)((TimeGMT() - newest) / 3600)) +
+      gStaleSaid = true;
+      Queue("ICC alerts: this computer can't download the desk calls right now (" + gFetchWhy + "), so alerts are paused. " +
+            "Check its internet; it retries every 2 minutes and will tell you when it's back.");
+     }
+   else if(old && gFetchOk && TimeLocal() - gStaleWarned > 6 * 3600)
+     {
+      gStaleWarned = TimeLocal();
+      gStaleSaid = true;
+      Queue("ICC alerts: your desk's calls are " + age +
             " hours old, so alerts are paused. Start a desk run on GitHub (Actions > gas desk > Run workflow).");
+     }
+   else if(!old && gStaleSaid)
+     {
+      gStaleSaid = false;
+      gStaleWarned = 0;
+      Queue("ICC alerts: desk calls are fresh again (" + age + "h old), alerts are back on.");
      }
 
    CloseOldTrades();
