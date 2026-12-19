@@ -409,14 +409,25 @@
     }
   },
   "setup": {
-    "last_close": 5.4664998054504395,
-    "last_candle_utc": "2026-12-18T21:59:45Z",
+    "last_close": 5.449999809265137,
+    "last_candle_utc": "2026-12-18T21:55:00Z",
     "long": "indication at 5.464 - waiting for the pullback",
-    "short": "pullback reached (extreme 5.469) - continuation if a candle closes below 5.452",
-    "idea": null
+    "short": "waiting for a bearish indication",
+    "idea": {
+      "side": "short",
+      "entry": 5.449999809265137,
+      "stop": 5.469409696247482,
+      "target": 5.411180035300447,
+      "signal_utc": "2026-12-18T21:55:00Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 48.52,
+      "micro": "MHG micro (2,500 lb)"
+    }
   },
-  "last_candle_utc": "2026-12-18T21:59:45Z",
-  "updated_utc": "2026-12-19T02:42:51Z",
+  "last_candle_utc": "2026-12-18T21:55:00Z",
+  "updated_utc": "2026-12-19T08:39:15Z",
   "stats": {
     "filtered": {
       "closed": 5,
