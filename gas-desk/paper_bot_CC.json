@@ -94,12 +94,12 @@
   "setup": {
     "last_close": 5595.0,
     "last_candle_utc": "2026-12-18T18:25:00Z",
-    "long": "pullback reached (extreme 5575.000) - waiting for a small swing to form",
+    "long": "indication at 5583.000 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
   "last_candle_utc": "2026-12-18T18:25:00Z",
-  "updated_utc": "2026-12-19T08:39:15Z",
+  "updated_utc": "2026-12-19T14:42:15Z",
   "stats": {
     "filtered": {
       "closed": 0,
