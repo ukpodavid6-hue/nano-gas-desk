@@ -444,18 +444,18 @@
     "idea": {
       "side": "short",
       "entry": 80.69000244140625,
-      "stop": 81.14204152497697,
-      "target": 79.7859242742648,
+      "stop": 81.1420528857503,
+      "target": 79.78590155271814,
       "signal_utc": "2026-12-18T21:55:00Z",
       "desk_call": "none",
       "agrees": false,
       "near_event": false,
-      "risk_per_micro_usd": 45.2,
+      "risk_per_micro_usd": 45.21,
       "micro": "MCL micro (100 bbl)"
     }
   },
   "last_candle_utc": "2026-12-18T21:55:00Z",
-  "updated_utc": "2026-12-19T14:42:15Z",
+  "updated_utc": "2026-12-19T18:52:37Z",
   "stats": {
     "filtered": {
       "closed": 6,
