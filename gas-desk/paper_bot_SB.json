@@ -183,13 +183,13 @@
   },
   "setup": {
     "last_close": 17.760000228881836,
-    "last_candle_utc": "2026-12-18T17:55:00Z",
+    "last_candle_utc": "2026-12-18T17:59:56Z",
     "long": "pullback reached (extreme 17.700) - continuation if a candle closes above 17.790",
     "short": "pullback reached (extreme 17.800) - continuation if a candle closes below 17.740",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T17:55:00Z",
-  "updated_utc": "2026-12-20T00:59:33Z",
+  "last_candle_utc": "2026-12-18T17:59:56Z",
+  "updated_utc": "2026-12-20T06:22:25Z",
   "stats": {
     "filtered": {
       "closed": 0,

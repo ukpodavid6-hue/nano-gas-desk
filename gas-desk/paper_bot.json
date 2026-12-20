@@ -605,7 +605,7 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-18T21:55:00Z",
+  "last_candle_utc": "2026-12-18T21:59:59Z",
   "stats": {
     "filtered": {
       "closed": 11,
@@ -766,10 +766,10 @@
   },
   "setup": {
     "last_close": 3.571000099182129,
-    "last_candle_utc": "2026-12-18T21:55:00Z",
+    "last_candle_utc": "2026-12-18T21:59:59Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "updated_utc": "2026-12-20T00:59:33Z"
+  "updated_utc": "2026-12-20T06:22:25Z"
 }
