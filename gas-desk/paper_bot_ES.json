@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797833943,
+  "last_bar_ts": 1797869303,
   "symbol": "ES=F",
   "interval": "5m",
   "market": "ES",
@@ -118,7 +118,7 @@
       ],
       "skipped": {
         "desk said stand down": 9,
-        "against the desk's call": 6,
+        "against the desk's call": 8,
         "already in a trade": 1
       }
     },
@@ -429,29 +429,42 @@
           "how": "stop",
           "r": -2.518,
           "usd_per_micro": -101.25
+        },
+        {
+          "id": 18,
+          "side": "long",
+          "signal_utc": "2026-12-21T06:55:00Z",
+          "signal_price": 7394.0,
+          "stop": 7372.2937,
+          "target": 7437.4127,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 7394.0,
+          "entry_utc": "2026-12-21T07:00:00Z",
+          "bars": 111
         }
       ],
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       }
     }
   },
   "setup": {
-    "last_close": 7391.5,
-    "last_candle_utc": "2026-12-21T06:19:03Z",
-    "long": "pullback reached (extreme 7373.000) - continuation if a candle closes above 7392.500",
-    "short": "waiting for a bearish indication",
+    "last_close": 7423.75,
+    "last_candle_utc": "2026-12-21T16:08:23Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 7431.250) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T06:19:03Z",
-  "updated_utc": "2026-12-21T06:27:31Z",
+  "last_candle_utc": "2026-12-21T16:08:23Z",
+  "updated_utc": "2026-12-21T16:17:26Z",
   "stats": {
     "filtered": {
       "closed": 6,
       "open": 0,
       "skipped": {
         "desk said stand down": 9,
-        "against the desk's call": 6,
+        "against the desk's call": 8,
         "already in a trade": 1
       },
       "win_rate": 33.3,
@@ -489,9 +502,9 @@
     },
     "all": {
       "closed": 17,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 5
+        "already in a trade": 6
       },
       "win_rate": 35.3,
       "avg_r": -0.022,
