@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1797869299,
+  "last_bar_ts": 1797894116,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -239,6 +239,19 @@
           "how": "target",
           "r": 1.837,
           "usd_per_micro": 32.7
+        },
+        {
+          "id": 14,
+          "side": "short",
+          "signal_utc": "2026-12-21T18:55:00Z",
+          "signal_price": 3.489,
+          "stop": 3.5211,
+          "target": 3.4248,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3.489000082015991,
+          "entry_utc": "2026-12-21T19:00:00Z",
+          "bars": 38
         }
       ],
       "skipped": {
@@ -680,6 +693,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -64.5
+        },
+        {
+          "id": 25,
+          "side": "short",
+          "signal_utc": "2026-12-21T18:55:00Z",
+          "signal_price": 3.489,
+          "stop": 3.5211,
+          "target": 3.4248,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3.489000082015991,
+          "entry_utc": "2026-12-21T19:00:00Z",
+          "bars": 38
         }
       ],
       "skipped": {
@@ -687,11 +713,11 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-21T16:08:19Z",
+  "last_candle_utc": "2026-12-21T23:01:56Z",
   "stats": {
     "filtered": {
       "closed": 13,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "against the desk's call": 9,
         "desk said stand down": 10,
@@ -760,7 +786,7 @@
     },
     "all": {
       "closed": 24,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 10
       },
@@ -871,11 +897,11 @@
     }
   },
   "setup": {
-    "last_close": 3.4619998931884766,
-    "last_candle_utc": "2026-12-21T16:08:19Z",
+    "last_close": 3.492000102996826,
+    "last_candle_utc": "2026-12-21T23:01:56Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 3.477) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "updated_utc": "2026-12-21T16:17:26Z"
+  "updated_utc": "2026-12-21T23:16:10Z"
 }

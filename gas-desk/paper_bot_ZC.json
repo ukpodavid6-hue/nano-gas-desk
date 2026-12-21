@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797869299,
+  "last_bar_ts": 1797880799,
   "symbol": "ZC=F",
   "interval": "5m",
   "market": "ZC",
@@ -240,10 +240,15 @@
           "stop": 447.8262,
           "target": 456.5975,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 450.5,
           "entry_utc": "2026-12-21T16:00:00Z",
-          "bars": 3
+          "bars": 14,
+          "exit": 447.8262,
+          "exit_utc": "2026-12-21T17:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -26.74
         }
       ],
       "skipped": {
@@ -252,14 +257,14 @@
     }
   },
   "setup": {
-    "last_close": 450.75,
-    "last_candle_utc": "2026-12-21T16:08:19Z",
+    "last_close": 448.25,
+    "last_candle_utc": "2026-12-21T19:19:59Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 449.250) - continuation if a candle closes below 448.000",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T16:08:19Z",
-  "updated_utc": "2026-12-21T16:17:26Z",
+  "last_candle_utc": "2026-12-21T19:19:59Z",
+  "updated_utc": "2026-12-21T23:16:10Z",
   "stats": {
     "filtered": {
       "closed": 4,
@@ -295,17 +300,17 @@
       ]
     },
     "all": {
-      "closed": 8,
-      "open": 1,
+      "closed": 9,
+      "open": 0,
       "skipped": {
         "already in a trade": 9
       },
-      "win_rate": 37.5,
-      "avg_r": -0.061,
-      "total_r": -0.48,
-      "max_dd_r": 4.0,
-      "profit_factor": 0.9,
-      "usd_per_micro": 24.35,
+      "win_rate": 33.3,
+      "avg_r": -0.165,
+      "total_r": -1.48,
+      "max_dd_r": 5.0,
+      "profit_factor": 0.75,
+      "usd_per_micro": -2.39,
       "curve": [
         [
           "2026-12-10T14:35:00Z",
@@ -338,6 +343,10 @@
         [
           "2026-12-21T14:30:00Z",
           -0.485
+        ],
+        [
+          "2026-12-21T17:00:00Z",
+          -1.485
         ]
       ]
     }

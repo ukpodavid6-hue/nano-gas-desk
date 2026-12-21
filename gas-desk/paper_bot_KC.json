@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797868695,
+  "last_bar_ts": 1797877799,
   "symbol": "KC=F",
   "interval": "5m",
   "market": "KC",
@@ -36,12 +36,13 @@
           "status": "open",
           "entry": 287.79998779296875,
           "entry_utc": "2026-12-21T15:40:00Z",
-          "bars": 5
+          "bars": 36
         }
       ],
       "skipped": {
         "desk said stand down": 13,
-        "against the desk's call": 2
+        "against the desk's call": 2,
+        "already in a trade": 1
       }
     },
     "all": {
@@ -189,6 +190,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1764.86
+        },
+        {
+          "id": 9,
+          "side": "long",
+          "signal_utc": "2026-12-21T18:20:00Z",
+          "signal_price": 287.3,
+          "stop": 285.0603,
+          "target": 291.7794,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 287.25,
+          "entry_utc": "2026-12-21T18:25:00Z",
+          "bars": 2
         }
       ],
       "skipped": {
@@ -197,21 +211,22 @@
     }
   },
   "setup": {
-    "last_close": 287.8500061035156,
-    "last_candle_utc": "2026-12-21T15:58:15Z",
-    "long": "pullback reached (extreme 287.550) - waiting for a small swing to form",
+    "last_close": 287.79998779296875,
+    "last_candle_utc": "2026-12-21T18:29:59Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T15:58:15Z",
-  "updated_utc": "2026-12-21T16:17:26Z",
+  "last_candle_utc": "2026-12-21T18:29:59Z",
+  "updated_utc": "2026-12-21T23:16:10Z",
   "stats": {
     "filtered": {
       "closed": 1,
       "open": 1,
       "skipped": {
         "desk said stand down": 13,
-        "against the desk's call": 2
+        "against the desk's call": 2,
+        "already in a trade": 1
       },
       "win_rate": 100.0,
       "avg_r": 2.0,
@@ -228,7 +243,7 @@
     },
     "all": {
       "closed": 8,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 9
       },

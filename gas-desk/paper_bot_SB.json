@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797868693,
+  "last_bar_ts": 1797875999,
   "symbol": "SB=F",
   "interval": "5m",
   "market": "SB",
@@ -204,7 +204,7 @@
           "status": "open",
           "entry": 17.690000534057617,
           "entry_utc": "2026-12-21T12:40:00Z",
-          "bars": 41
+          "bars": 66
         }
       ],
       "skipped": {
@@ -213,14 +213,14 @@
     }
   },
   "setup": {
-    "last_close": 17.559999465942383,
-    "last_candle_utc": "2026-12-21T15:58:13Z",
+    "last_close": 17.549999237060547,
+    "last_candle_utc": "2026-12-21T17:59:59Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 17.620) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 17.620) - continuation if a candle closes below 17.530",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T15:58:13Z",
-  "updated_utc": "2026-12-21T16:17:26Z",
+  "last_candle_utc": "2026-12-21T17:59:59Z",
+  "updated_utc": "2026-12-21T23:16:10Z",
   "stats": {
     "filtered": {
       "closed": 0,
