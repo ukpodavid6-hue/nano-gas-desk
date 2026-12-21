@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797621598,
+  "last_bar_ts": 1797833274,
   "symbol": "CT=F",
   "interval": "5m",
   "market": "CT",
@@ -291,10 +291,15 @@
           "stop": 91.2263,
           "target": 92.4674,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 91.63999938964844,
           "entry_utc": "2026-12-18T18:40:00Z",
-          "bars": 9
+          "bars": 43,
+          "exit": 91.2263,
+          "exit_utc": "2026-12-21T05:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -206.85
         }
       ],
       "skipped": {
@@ -303,14 +308,14 @@
     }
   },
   "setup": {
-    "last_close": 91.80999755859375,
-    "last_candle_utc": "2026-12-18T19:19:58Z",
+    "last_close": 91.19999694824219,
+    "last_candle_utc": "2026-12-21T06:07:54Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 91.870) - waiting for a small swing to form",
+    "short": "indication at 91.250 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T19:19:58Z",
-  "updated_utc": "2026-12-21T00:45:14Z",
+  "last_candle_utc": "2026-12-21T06:07:54Z",
+  "updated_utc": "2026-12-21T06:27:31Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -320,17 +325,17 @@
       }
     },
     "all": {
-      "closed": 15,
-      "open": 1,
+      "closed": 16,
+      "open": 0,
       "skipped": {
         "already in a trade": 4
       },
-      "win_rate": 26.7,
-      "avg_r": -0.183,
-      "total_r": -2.74,
-      "max_dd_r": 4.48,
-      "profit_factor": 0.75,
-      "usd_per_micro": -676.65,
+      "win_rate": 25.0,
+      "avg_r": -0.234,
+      "total_r": -3.74,
+      "max_dd_r": 5.48,
+      "profit_factor": 0.69,
+      "usd_per_micro": -883.5,
       "curve": [
         [
           "2026-12-10T08:05:00Z",
@@ -391,6 +396,10 @@
         [
           "2026-12-18T11:45:00Z",
           -2.741
+        ],
+        [
+          "2026-12-21T05:35:00Z",
+          -3.741
         ]
       ]
     }

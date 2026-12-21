@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797813600,
+  "last_bar_ts": 1797834300,
   "symbol": "AUDUSD=X",
   "interval": "5m",
   "market": "AUDUSD",
@@ -191,7 +191,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 9,
-        "desk said stand down": 4
+        "desk said stand down": 6
       }
     },
     "all": {
@@ -465,22 +465,35 @@
           "how": "target",
           "r": 2.351,
           "usd_per_micro": 0.49
+        },
+        {
+          "id": 16,
+          "side": "long",
+          "signal_utc": "2026-12-21T03:35:00Z",
+          "signal_price": 0.6482,
+          "stop": 0.6473,
+          "target": 0.65,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 0.6481301784515381,
+          "entry_utc": "2026-12-21T03:40:00Z",
+          "bars": 34
         }
       ],
       "skipped": {
-        "already in a trade": 12
+        "already in a trade": 13
       }
     }
   },
   "setup": {
-    "last_close": 0.6473748683929443,
-    "last_candle_utc": "2026-12-21T00:40:00Z",
-    "long": "indication at 0.647 - waiting for the pullback",
-    "short": "pullback reached (extreme 0.648) - continuation if a candle closes below 0.646",
+    "last_close": 0.6476263999938965,
+    "last_candle_utc": "2026-12-21T06:25:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 0.648) - continuation if a candle closes below 0.647",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T00:40:00Z",
-  "updated_utc": "2026-12-21T00:45:14Z",
+  "last_candle_utc": "2026-12-21T06:25:00Z",
+  "updated_utc": "2026-12-21T06:27:31Z",
   "stats": {
     "filtered": {
       "closed": 10,
@@ -488,7 +501,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 9,
-        "desk said stand down": 4
+        "desk said stand down": 6
       },
       "win_rate": 50.0,
       "avg_r": 0.484,
@@ -541,9 +554,9 @@
     },
     "all": {
       "closed": 15,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 12
+        "already in a trade": 13
       },
       "win_rate": 46.7,
       "avg_r": 0.348,
