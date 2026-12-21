@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797631198,
+  "last_bar_ts": 1797813299,
   "symbol": "HO=F",
   "interval": "5m",
   "market": "HO",
@@ -276,7 +276,7 @@
           "status": "open",
           "entry": 3.350800037384033,
           "entry_utc": "2026-12-18T20:35:00Z",
-          "bars": 16
+          "bars": 34
         }
       ],
       "skipped": {
@@ -285,14 +285,14 @@
     }
   },
   "setup": {
-    "last_close": 3.335400104522705,
-    "last_candle_utc": "2026-12-18T21:59:58Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 3.3671000003814697,
+    "last_candle_utc": "2026-12-21T00:34:59Z",
+    "long": "pullback reached (extreme 3.365) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T21:59:58Z",
-  "updated_utc": "2026-12-20T21:38:33Z",
+  "last_candle_utc": "2026-12-21T00:34:59Z",
+  "updated_utc": "2026-12-21T00:45:14Z",
   "stats": {
     "filtered": {
       "closed": 0,

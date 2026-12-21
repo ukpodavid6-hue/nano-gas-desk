@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797631185,
+  "last_bar_ts": 1797813600,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -290,14 +290,14 @@
     }
   },
   "setup": {
-    "last_close": 161.7790069580078,
-    "last_candle_utc": "2026-12-18T21:55:00Z",
-    "long": "pullback reached (extreme 161.733) - continuation if a candle closes above 161.832",
+    "last_close": 161.61099243164062,
+    "last_candle_utc": "2026-12-21T00:40:00Z",
+    "long": "pullback reached (extreme 161.600) - continuation if a candle closes above 161.832",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T21:55:00Z",
-  "updated_utc": "2026-12-20T21:38:33Z",
+  "last_candle_utc": "2026-12-21T00:40:00Z",
+  "updated_utc": "2026-12-21T00:45:14Z",
   "stats": {
     "filtered": {
       "closed": 0,

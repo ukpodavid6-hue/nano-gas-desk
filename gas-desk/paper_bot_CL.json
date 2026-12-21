@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797631193,
+  "last_bar_ts": 1797813332,
   "symbol": "CL=F",
   "interval": "5m",
   "market": "CL",
@@ -437,25 +437,14 @@
     }
   },
   "setup": {
-    "last_close": 80.69000244140625,
-    "last_candle_utc": "2026-12-18T21:59:53Z",
+    "last_close": 81.19999694824219,
+    "last_candle_utc": "2026-12-21T00:35:32Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
-    "idea": {
-      "side": "short",
-      "entry": 80.69000244140625,
-      "stop": 81.1420528857503,
-      "target": 79.78590155271814,
-      "signal_utc": "2026-12-18T21:55:00Z",
-      "desk_call": "none",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 45.21,
-      "micro": "MCL micro (100 bbl)"
-    }
+    "idea": null
   },
-  "last_candle_utc": "2026-12-18T21:59:53Z",
-  "updated_utc": "2026-12-20T21:38:33Z",
+  "last_candle_utc": "2026-12-21T00:35:32Z",
+  "updated_utc": "2026-12-21T00:45:14Z",
   "stats": {
     "filtered": {
       "closed": 6,

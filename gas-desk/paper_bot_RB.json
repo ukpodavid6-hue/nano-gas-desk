@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797631199,
+  "last_bar_ts": 1797813313,
   "symbol": "RB=F",
   "interval": "5m",
   "market": "RB",
@@ -272,25 +272,14 @@
     }
   },
   "setup": {
-    "last_close": 2.452500104904175,
-    "last_candle_utc": "2026-12-18T21:59:59Z",
-    "long": "pullback reached (extreme 2.453) - waiting for a small swing to form",
+    "last_close": 2.4681999683380127,
+    "last_candle_utc": "2026-12-21T00:35:13Z",
+    "long": "indication at 2.464 - waiting for the pullback",
     "short": "waiting for a bearish indication",
-    "idea": {
-      "side": "short",
-      "entry": 2.452500104904175,
-      "stop": 2.4655339599461397,
-      "target": 2.426432394820245,
-      "signal_utc": "2026-12-18T21:55:00Z",
-      "desk_call": "none",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 547.42,
-      "micro": "RB (42,000 gal)"
-    }
+    "idea": null
   },
-  "last_candle_utc": "2026-12-18T21:59:59Z",
-  "updated_utc": "2026-12-20T21:38:33Z",
+  "last_candle_utc": "2026-12-21T00:35:13Z",
+  "updated_utc": "2026-12-21T00:45:14Z",
   "stats": {
     "filtered": {
       "closed": 0,

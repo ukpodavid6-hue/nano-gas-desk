@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797800343,
+  "last_bar_ts": 1797813340,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -231,10 +231,15 @@
           "stop": 46956.219,
           "target": 46382.562,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 46770.0,
           "entry_utc": "2026-12-20T20:40:00Z",
-          "bars": 5
+          "bars": 6,
+          "exit": 46382.562,
+          "exit_utc": "2026-12-20T21:35:00Z",
+          "how": "target",
+          "r": 2.081,
+          "usd_per_micro": 38.74
         }
       ],
       "skipped": {
@@ -579,7 +584,7 @@
           "status": "open",
           "entry": 45670.0,
           "entry_utc": "2026-12-18T16:30:00Z",
-          "bars": 191
+          "bars": 222
         }
       ],
       "skipped": {
@@ -588,28 +593,28 @@
     }
   },
   "setup": {
-    "last_close": 46625.0,
-    "last_candle_utc": "2026-12-20T20:59:03Z",
+    "last_close": 46150.0,
+    "last_candle_utc": "2026-12-21T00:35:40Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-20T20:59:03Z",
-  "updated_utc": "2026-12-20T21:38:33Z",
+  "last_candle_utc": "2026-12-21T00:35:40Z",
+  "updated_utc": "2026-12-21T00:45:14Z",
   "stats": {
     "filtered": {
-      "closed": 12,
-      "open": 1,
+      "closed": 13,
+      "open": 0,
       "skipped": {
         "already in a trade": 6,
         "against the desk's call": 10
       },
-      "win_rate": 50.0,
-      "avg_r": 0.626,
-      "total_r": 7.51,
+      "win_rate": 53.8,
+      "avg_r": 0.738,
+      "total_r": 9.59,
       "max_dd_r": 4.0,
-      "profit_factor": 2.25,
-      "usd_per_micro": 341.17,
+      "profit_factor": 2.6,
+      "usd_per_micro": 379.91,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -658,6 +663,10 @@
         [
           "2026-12-18T14:40:00Z",
           7.509
+        ],
+        [
+          "2026-12-20T21:35:00Z",
+          9.59
         ]
       ]
     },

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797631040,
+  "last_bar_ts": 1797813307,
   "symbol": "PA=F",
   "interval": "5m",
   "market": "PA",
@@ -330,10 +330,15 @@
           "stop": 916.8028,
           "target": 926.3944,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 920.0,
           "entry_utc": "2026-12-18T21:00:00Z",
-          "bars": 13
+          "bars": 14,
+          "exit": 926.3944,
+          "exit_utc": "2026-12-20T23:10:00Z",
+          "how": "target",
+          "r": 2.0,
+          "usd_per_micro": 639.44
         }
       ],
       "skipped": {
@@ -342,14 +347,14 @@
     }
   },
   "setup": {
-    "last_close": 918.2999877929688,
-    "last_candle_utc": "2026-12-18T21:57:20Z",
-    "long": "pullback reached (extreme 918.300) - waiting for a small swing to form",
+    "last_close": 945.0,
+    "last_candle_utc": "2026-12-21T00:35:07Z",
+    "long": "indication at 942.500 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-18T21:57:20Z",
-  "updated_utc": "2026-12-20T21:38:33Z",
+  "last_candle_utc": "2026-12-21T00:35:07Z",
+  "updated_utc": "2026-12-21T00:45:14Z",
   "stats": {
     "filtered": {
       "closed": 6,
@@ -393,17 +398,17 @@
       ]
     },
     "all": {
-      "closed": 11,
-      "open": 1,
+      "closed": 12,
+      "open": 0,
       "skipped": {
         "already in a trade": 8
       },
-      "win_rate": 27.3,
-      "avg_r": -0.099,
-      "total_r": -1.09,
+      "win_rate": 33.3,
+      "avg_r": 0.076,
+      "total_r": 0.91,
       "max_dd_r": 5.74,
-      "profit_factor": 0.87,
-      "usd_per_micro": 707.24,
+      "profit_factor": 1.11,
+      "usd_per_micro": 1346.68,
       "curve": [
         [
           "2026-12-10T13:25:00Z",
@@ -448,6 +453,10 @@
         [
           "2026-12-18T17:45:00Z",
           -1.087
+        ],
+        [
+          "2026-12-20T23:10:00Z",
+          0.913
         ]
       ]
     }
