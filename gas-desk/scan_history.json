@@ -442,5 +442,45 @@
       "ERIE"
     ],
     "luck_passed": 34
+  },
+  {
+    "run_utc": "2026-12-21T10:55:15Z",
+    "tested": 552,
+    "passed": [
+      "TRV",
+      "OXY",
+      "JNJ",
+      "ADP",
+      "BRO",
+      "BNY",
+      "HIG",
+      "APD",
+      "EG",
+      "ATO",
+      "SOLV",
+      "REG",
+      "PKG",
+      "KR",
+      "PPL",
+      "RSG",
+      "ZL=F",
+      "MCK",
+      "UHS",
+      "MRSH",
+      "DVN",
+      "DTE",
+      "GF=F",
+      "WDAY",
+      "GIS",
+      "CEG",
+      "PNC",
+      "JKHY",
+      "BZ=F",
+      "PNW",
+      "BXP",
+      "ERIE",
+      "TPR"
+    ],
+    "luck_passed": 46
   }
 ]
