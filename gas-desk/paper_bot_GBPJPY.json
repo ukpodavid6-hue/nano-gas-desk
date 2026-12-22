@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797894600,
+  "last_bar_ts": 1797911700,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
@@ -273,14 +273,14 @@
     }
   },
   "setup": {
-    "last_close": 206.53900146484375,
-    "last_candle_utc": "2026-12-21T23:10:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 206.658) - waiting for a small swing to form",
+    "last_close": 206.30799865722656,
+    "last_candle_utc": "2026-12-22T03:55:00Z",
+    "long": "pullback reached (extreme 206.234) - continuation if a candle closes above 206.395",
+    "short": "pullback reached (extreme 206.315) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T23:10:00Z",
-  "updated_utc": "2026-12-21T23:16:10Z",
+  "last_candle_utc": "2026-12-22T03:55:00Z",
+  "updated_utc": "2026-12-22T03:58:20Z",
   "stats": {
     "filtered": {
       "closed": 0,

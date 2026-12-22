@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1797894600,
+  "last_bar_ts": 1797911700,
   "symbol": "EURUSD=X",
   "interval": "5m",
   "market": "EURUSD",
@@ -310,14 +310,14 @@
     }
   },
   "setup": {
-    "last_close": 1.0704345703125,
-    "last_candle_utc": "2026-12-21T23:10:00Z",
-    "long": "pullback reached (extreme 1.070) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
+    "last_close": 1.0690613985061646,
+    "last_candle_utc": "2026-12-22T03:55:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 1.069 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-21T23:10:00Z",
-  "updated_utc": "2026-12-21T23:16:10Z",
+  "last_candle_utc": "2026-12-22T03:55:00Z",
+  "updated_utc": "2026-12-22T03:58:20Z",
   "stats": {
     "filtered": {
       "closed": 2,
