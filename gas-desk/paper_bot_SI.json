@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797911306,
+  "last_bar_ts": 1797939055,
   "symbol": "SI=F",
   "interval": "5m",
   "market": "SI",
@@ -132,12 +132,25 @@
           "how": "target",
           "r": 2.332,
           "usd_per_micro": 421.1
+        },
+        {
+          "id": 8,
+          "side": "short",
+          "signal_utc": "2026-12-22T03:50:00Z",
+          "signal_price": 41.895,
+          "stop": 42.4499,
+          "target": 40.7851,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 41.900001525878906,
+          "entry_utc": "2026-12-22T03:55:00Z",
+          "bars": 93
         }
       ],
       "skipped": {
         "desk said stand down": 11,
         "against the desk's call": 5,
-        "already in a trade": 1
+        "already in a trade": 4
       }
     },
     "all": {
@@ -429,30 +442,54 @@
           "how": "target",
           "r": 2.332,
           "usd_per_micro": 421.1
+        },
+        {
+          "id": 17,
+          "side": "short",
+          "signal_utc": "2026-12-22T03:50:00Z",
+          "signal_price": 41.895,
+          "stop": 42.4499,
+          "target": 40.7851,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 41.900001525878906,
+          "entry_utc": "2026-12-22T03:55:00Z",
+          "bars": 93
         }
       ],
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 11
       }
     }
   },
   "setup": {
-    "last_close": 41.96500015258789,
-    "last_candle_utc": "2026-12-22T03:48:26Z",
+    "last_close": 41.189998626708984,
+    "last_candle_utc": "2026-12-22T11:30:55Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 42.430) - continuation if a candle closes below 41.950",
-    "idea": null
+    "short": "waiting for a bearish indication",
+    "idea": {
+      "side": "short",
+      "entry": 41.189998626708984,
+      "stop": 41.36376014519635,
+      "target": 40.84247558973425,
+      "signal_utc": "2026-12-22T11:30:00Z",
+      "desk_call": "short",
+      "agrees": true,
+      "near_event": false,
+      "risk_per_micro_usd": 173.76,
+      "micro": "SIL micro (1,000 oz)"
+    }
   },
-  "last_candle_utc": "2026-12-22T03:48:26Z",
-  "updated_utc": "2026-12-22T03:58:20Z",
+  "last_candle_utc": "2026-12-22T11:30:55Z",
+  "updated_utc": "2026-12-22T11:39:40Z",
   "stats": {
     "filtered": {
       "closed": 7,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 11,
         "against the desk's call": 5,
-        "already in a trade": 1
+        "already in a trade": 4
       },
       "win_rate": 42.9,
       "avg_r": 0.365,
@@ -493,9 +530,9 @@
     },
     "all": {
       "closed": 16,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 11
       },
       "win_rate": 37.5,
       "avg_r": 0.155,

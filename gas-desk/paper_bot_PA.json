@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797910085,
+  "last_bar_ts": 1797939055,
   "symbol": "PA=F",
   "interval": "5m",
   "market": "PA",
@@ -150,11 +150,24 @@
           "how": "stop",
           "r": -1.13,
           "usd_per_micro": -650.0
+        },
+        {
+          "id": 9,
+          "side": "short",
+          "signal_utc": "2026-12-22T06:20:00Z",
+          "signal_price": 907.5,
+          "stop": 912.2472,
+          "target": 898.0055,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 907.5,
+          "entry_utc": "2026-12-22T06:25:00Z",
+          "bars": 61
         }
       ],
       "skipped": {
         "desk said stand down": 3,
-        "already in a trade": 7,
+        "already in a trade": 8,
         "against the desk's call": 4
       }
     },
@@ -411,29 +424,42 @@
           "how": "stop",
           "r": -1.13,
           "usd_per_micro": -650.0
+        },
+        {
+          "id": 15,
+          "side": "short",
+          "signal_utc": "2026-12-22T06:20:00Z",
+          "signal_price": 907.5,
+          "stop": 912.2472,
+          "target": 898.0055,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 907.5,
+          "entry_utc": "2026-12-22T06:25:00Z",
+          "bars": 61
         }
       ],
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 9
       }
     }
   },
   "setup": {
-    "last_close": 915.0,
-    "last_candle_utc": "2026-12-22T03:28:05Z",
-    "long": "pullback reached (extreme 912.500) - continuation if a candle closes above 919.000",
+    "last_close": 903.0,
+    "last_candle_utc": "2026-12-22T11:30:55Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T03:28:05Z",
-  "updated_utc": "2026-12-22T03:58:20Z",
+  "last_candle_utc": "2026-12-22T11:30:55Z",
+  "updated_utc": "2026-12-22T11:39:40Z",
   "stats": {
     "filtered": {
       "closed": 8,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 3,
-        "already in a trade": 7,
+        "already in a trade": 8,
         "against the desk's call": 4
       },
       "win_rate": 37.5,
@@ -479,9 +505,9 @@
     },
     "all": {
       "closed": 14,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 8
+        "already in a trade": 9
       },
       "win_rate": 35.7,
       "avg_r": 0.176,

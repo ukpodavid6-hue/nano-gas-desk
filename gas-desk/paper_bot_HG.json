@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797911317,
+  "last_bar_ts": 1797939051,
   "symbol": "HG=F",
   "interval": "5m",
   "market": "HG",
@@ -150,6 +150,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -25.25
+        },
+        {
+          "id": 9,
+          "side": "short",
+          "signal_utc": "2026-12-22T06:35:00Z",
+          "signal_price": 5.4635,
+          "stop": 5.4939,
+          "target": 5.4028,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 5.460999965667725,
+          "entry_utc": "2026-12-22T06:40:00Z",
+          "bars": 60
         }
       ],
       "skipped": {
@@ -483,6 +496,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -25.25
+        },
+        {
+          "id": 19,
+          "side": "short",
+          "signal_utc": "2026-12-22T06:35:00Z",
+          "signal_price": 5.4635,
+          "stop": 5.4939,
+          "target": 5.4028,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 5.460999965667725,
+          "entry_utc": "2026-12-22T06:40:00Z",
+          "bars": 60
         }
       ],
       "skipped": {
@@ -491,18 +517,18 @@
     }
   },
   "setup": {
-    "last_close": 5.486499786376953,
-    "last_candle_utc": "2026-12-22T03:48:37Z",
-    "long": "pullback reached (extreme 5.485) - continuation if a candle closes above 5.502",
-    "short": "waiting for a bearish indication",
+    "last_close": 5.439499855041504,
+    "last_candle_utc": "2026-12-22T11:30:51Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 5.445) - continuation if a candle closes below 5.435",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T03:48:37Z",
-  "updated_utc": "2026-12-22T03:58:20Z",
+  "last_candle_utc": "2026-12-22T11:30:51Z",
+  "updated_utc": "2026-12-22T11:39:40Z",
   "stats": {
     "filtered": {
       "closed": 8,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 7,
         "against the desk's call": 7,
@@ -551,7 +577,7 @@
     },
     "all": {
       "closed": 18,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 10
       },

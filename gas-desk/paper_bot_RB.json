@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797911249,
+  "last_bar_ts": 1797939059,
   "symbol": "RB=F",
   "interval": "5m",
   "market": "RB",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 29
+        "desk said stand down": 31
       }
     },
     "all": {
@@ -336,35 +336,48 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -558.6
+        },
+        {
+          "id": 19,
+          "side": "long",
+          "signal_utc": "2026-12-22T06:55:00Z",
+          "signal_price": 2.4755,
+          "stop": 2.4653,
+          "target": 2.4958,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 2.4755001068115234,
+          "entry_utc": "2026-12-22T07:00:00Z",
+          "bars": 56
         }
       ],
       "skipped": {
-        "already in a trade": 11
+        "already in a trade": 12
       }
     }
   },
   "setup": {
-    "last_close": 2.4656999111175537,
-    "last_candle_utc": "2026-12-22T03:47:29Z",
-    "long": "pullback reached (extreme 2.466) - continuation if a candle closes above 2.482",
-    "short": "indication at 2.468 - waiting for the pullback",
+    "last_close": 2.4941999912261963,
+    "last_candle_utc": "2026-12-22T11:30:59Z",
+    "long": "pullback reached (extreme 2.487) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T03:47:29Z",
-  "updated_utc": "2026-12-22T03:58:20Z",
+  "last_candle_utc": "2026-12-22T11:30:59Z",
+  "updated_utc": "2026-12-22T11:39:40Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 29
+        "desk said stand down": 31
       }
     },
     "all": {
       "closed": 18,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 11
+        "already in a trade": 12
       },
       "win_rate": 50.0,
       "avg_r": 0.335,
