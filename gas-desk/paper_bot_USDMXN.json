@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797963300,
+  "last_bar_ts": 1797982500,
   "symbol": "USDMXN=X",
   "interval": "5m",
   "market": "USDMXN",
@@ -348,7 +348,10 @@
           "stop": 19.9915,
           "target": 19.8633,
           "desk_call": "none",
-          "status": "pending"
+          "status": "open",
+          "entry": 19.94610023498535,
+          "entry_utc": "2026-12-22T18:20:00Z",
+          "bars": 63
         }
       ],
       "skipped": {
@@ -357,25 +360,14 @@
     }
   },
   "setup": {
-    "last_close": 19.94879913330078,
-    "last_candle_utc": "2026-12-22T18:15:00Z",
+    "last_close": 19.944400787353516,
+    "last_candle_utc": "2026-12-22T23:35:00Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
-    "idea": {
-      "side": "short",
-      "entry": 19.94879913330078,
-      "stop": 19.991530559700525,
-      "target": 19.863336280501294,
-      "signal_utc": "2026-12-22T18:15:00Z",
-      "desk_call": "none",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 2.12,
-      "micro": "micro lot (1,000 USD)"
-    }
+    "idea": null
   },
-  "last_candle_utc": "2026-12-22T18:15:00Z",
-  "updated_utc": "2026-12-22T18:18:09Z",
+  "last_candle_utc": "2026-12-22T23:35:00Z",
+  "updated_utc": "2026-12-22T23:34:51Z",
   "stats": {
     "filtered": {
       "closed": 2,
