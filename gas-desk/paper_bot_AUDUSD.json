@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797939300,
+  "last_bar_ts": 1797963300,
   "symbol": "AUDUSD=X",
   "interval": "5m",
   "market": "AUDUSD",
@@ -191,7 +191,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 9,
-        "desk said stand down": 12
+        "desk said stand down": 13
       }
     },
     "all": {
@@ -483,6 +483,19 @@
           "how": "time",
           "r": 0.456,
           "usd_per_micro": 0.38
+        },
+        {
+          "id": 17,
+          "side": "long",
+          "signal_utc": "2026-12-22T14:35:00Z",
+          "signal_price": 0.6507,
+          "stop": 0.6497,
+          "target": 0.6528,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 0.6508721709251404,
+          "entry_utc": "2026-12-22T14:40:00Z",
+          "bars": 44
         }
       ],
       "skipped": {
@@ -491,14 +504,14 @@
     }
   },
   "setup": {
-    "last_close": 0.6506181359291077,
-    "last_candle_utc": "2026-12-22T11:35:00Z",
-    "long": "indication at 0.651 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 0.650321900844574,
+    "last_candle_utc": "2026-12-22T18:15:00Z",
+    "long": "pullback reached (extreme 0.650) - continuation if a candle closes above 0.650",
+    "short": "pullback reached (extreme 0.650) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T11:35:00Z",
-  "updated_utc": "2026-12-22T11:39:40Z",
+  "last_candle_utc": "2026-12-22T18:15:00Z",
+  "updated_utc": "2026-12-22T18:18:09Z",
   "stats": {
     "filtered": {
       "closed": 10,
@@ -506,7 +519,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 9,
-        "desk said stand down": 12
+        "desk said stand down": 13
       },
       "win_rate": 50.0,
       "avg_r": 0.484,
@@ -559,7 +572,7 @@
     },
     "all": {
       "closed": 16,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 19
       },

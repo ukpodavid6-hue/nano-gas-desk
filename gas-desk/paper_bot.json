@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1797939060,
+  "last_bar_ts": 1797962930,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -260,7 +260,7 @@
         }
       ],
       "skipped": {
-        "against the desk's call": 9,
+        "against the desk's call": 10,
         "desk said stand down": 10,
         "already in a trade": 4
       }
@@ -716,6 +716,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -32.1
+        },
+        {
+          "id": 26,
+          "side": "long",
+          "signal_utc": "2026-12-22T14:40:00Z",
+          "signal_price": 3.59,
+          "stop": 3.5384,
+          "target": 3.6932,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3.5899999141693115,
+          "entry_utc": "2026-12-22T14:45:00Z",
+          "bars": 42
         }
       ],
       "skipped": {
@@ -723,13 +736,13 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-22T11:31:00Z",
+  "last_candle_utc": "2026-12-22T18:08:50Z",
   "stats": {
     "filtered": {
       "closed": 14,
       "open": 0,
       "skipped": {
-        "against the desk's call": 9,
+        "against the desk's call": 10,
         "desk said stand down": 10,
         "already in a trade": 4
       },
@@ -800,7 +813,7 @@
     },
     "all": {
       "closed": 25,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 12
       },
@@ -915,11 +928,11 @@
     }
   },
   "setup": {
-    "last_close": 3.621999979019165,
-    "last_candle_utc": "2026-12-22T11:31:00Z",
-    "long": "indication at 3.543 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 3.572999954223633,
+    "last_candle_utc": "2026-12-22T18:08:50Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 3.629) - continuation if a candle closes below 3.563",
     "idea": null
   },
-  "updated_utc": "2026-12-22T11:39:40Z"
+  "updated_utc": "2026-12-22T18:18:09Z"
 }

@@ -1,14 +1,29 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797939600,
+  "last_bar_ts": 1797963300,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-22T13:00:00Z",
+          "signal_price": 112.619,
+          "stop": 112.5122,
+          "target": 112.8326,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 112.61900329589844,
+          "entry_utc": "2026-12-22T13:05:00Z",
+          "bars": 63
+        }
+      ],
       "skipped": {
-        "desk said stand down": 34
+        "desk said stand down": 34,
+        "already in a trade": 1
       }
     },
     "all": {
@@ -318,35 +333,49 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.61
+        },
+        {
+          "id": 18,
+          "side": "long",
+          "signal_utc": "2026-12-22T13:00:00Z",
+          "signal_price": 112.619,
+          "stop": 112.5122,
+          "target": 112.8326,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 112.61900329589844,
+          "entry_utc": "2026-12-22T13:05:00Z",
+          "bars": 63
         }
       ],
       "skipped": {
-        "already in a trade": 17
+        "already in a trade": 18
       }
     }
   },
   "setup": {
-    "last_close": 112.57499694824219,
-    "last_candle_utc": "2026-12-22T11:40:00Z",
-    "long": "indication at 112.535 - waiting for the pullback",
+    "last_close": 112.6760025024414,
+    "last_candle_utc": "2026-12-22T18:15:00Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T11:40:00Z",
-  "updated_utc": "2026-12-22T11:39:40Z",
+  "last_candle_utc": "2026-12-22T18:15:00Z",
+  "updated_utc": "2026-12-22T18:18:09Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "desk said stand down": 34
+        "desk said stand down": 34,
+        "already in a trade": 1
       }
     },
     "all": {
       "closed": 17,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 17
+        "already in a trade": 18
       },
       "win_rate": 23.5,
       "avg_r": -0.406,

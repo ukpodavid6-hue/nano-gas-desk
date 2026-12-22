@@ -1,12 +1,26 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797939600,
+  "last_bar_ts": 1797963300,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
   "ledgers": {
     "filtered": {
-      "trades": [],
+      "trades": [
+        {
+          "id": 1,
+          "side": "long",
+          "signal_utc": "2026-12-22T17:05:00Z",
+          "signal_price": 161.66,
+          "stop": 161.5105,
+          "target": 161.959,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 161.6540069580078,
+          "entry_utc": "2026-12-22T17:10:00Z",
+          "bars": 14
+        }
+      ],
       "skipped": {
         "desk said stand down": 25
       }
@@ -363,10 +377,28 @@
           "stop": 161.6781,
           "target": 161.3388,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 161.56500244140625,
           "entry_utc": "2026-12-22T05:40:00Z",
-          "bars": 73
+          "bars": 87,
+          "exit": 161.6781,
+          "exit_utc": "2026-12-22T12:50:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.7
+        },
+        {
+          "id": 21,
+          "side": "long",
+          "signal_utc": "2026-12-22T17:05:00Z",
+          "signal_price": 161.66,
+          "stop": 161.5105,
+          "target": 161.959,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 161.6540069580078,
+          "entry_utc": "2026-12-22T17:10:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -375,34 +407,34 @@
     }
   },
   "setup": {
-    "last_close": 161.6529998779297,
-    "last_candle_utc": "2026-12-22T11:40:00Z",
-    "long": "indication at 161.569 - waiting for the pullback",
-    "short": "pullback reached (extreme 161.654) - continuation if a candle closes below 161.458",
+    "last_close": 161.67799377441406,
+    "last_candle_utc": "2026-12-22T18:15:00Z",
+    "long": "indication at 161.660 - waiting for the pullback",
+    "short": "pullback reached (extreme 161.688) - continuation if a candle closes below 161.633",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T11:40:00Z",
-  "updated_utc": "2026-12-22T11:39:40Z",
+  "last_candle_utc": "2026-12-22T18:15:00Z",
+  "updated_utc": "2026-12-22T18:18:09Z",
   "stats": {
     "filtered": {
       "closed": 0,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 25
       }
     },
     "all": {
-      "closed": 19,
+      "closed": 20,
       "open": 1,
       "skipped": {
         "already in a trade": 5
       },
-      "win_rate": 21.1,
-      "avg_r": -0.356,
-      "total_r": -6.76,
-      "max_dd_r": 6.76,
-      "profit_factor": 0.55,
-      "usd_per_micro": -5.99,
+      "win_rate": 20.0,
+      "avg_r": -0.388,
+      "total_r": -7.76,
+      "max_dd_r": 7.76,
+      "profit_factor": 0.52,
+      "usd_per_micro": -6.69,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -479,6 +511,10 @@
         [
           "2026-12-22T04:05:00Z",
           -6.759
+        ],
+        [
+          "2026-12-22T12:50:00Z",
+          -7.759
         ]
       ]
     }

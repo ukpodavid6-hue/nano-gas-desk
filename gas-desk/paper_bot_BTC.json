@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797939063,
+  "last_bar_ts": 1797962940,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -294,10 +294,23 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -38.22
+        },
+        {
+          "id": 17,
+          "side": "short",
+          "signal_utc": "2026-12-22T11:55:00Z",
+          "signal_price": 45240.0,
+          "stop": 45719.0925,
+          "target": 44281.815,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 45270.0,
+          "entry_utc": "2026-12-22T12:00:00Z",
+          "bars": 75
         }
       ],
       "skipped": {
-        "already in a trade": 7,
+        "already in a trade": 8,
         "against the desk's call": 11
       }
     },
@@ -698,28 +711,41 @@
           "how": "stop",
           "r": -1.033,
           "usd_per_micro": -22.5
+        },
+        {
+          "id": 23,
+          "side": "short",
+          "signal_utc": "2026-12-22T11:55:00Z",
+          "signal_price": 45240.0,
+          "stop": 45719.0925,
+          "target": 44281.815,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 45270.0,
+          "entry_utc": "2026-12-22T12:00:00Z",
+          "bars": 75
         }
       ],
       "skipped": {
-        "already in a trade": 12
+        "already in a trade": 13
       }
     }
   },
   "setup": {
-    "last_close": 45510.0,
-    "last_candle_utc": "2026-12-22T11:31:03Z",
+    "last_close": 45000.0,
+    "last_candle_utc": "2026-12-22T18:09:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 45700.000) - continuation if a candle closes below 45490.000",
+    "short": "pullback reached (extreme 45175.000) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T11:31:03Z",
-  "updated_utc": "2026-12-22T11:39:40Z",
+  "last_candle_utc": "2026-12-22T18:09:00Z",
+  "updated_utc": "2026-12-22T18:18:09Z",
   "stats": {
     "filtered": {
       "closed": 16,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 7,
+        "already in a trade": 8,
         "against the desk's call": 11
       },
       "win_rate": 50.0,
@@ -797,9 +823,9 @@
     },
     "all": {
       "closed": 22,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 12
+        "already in a trade": 13
       },
       "win_rate": 36.4,
       "avg_r": -0.037,
