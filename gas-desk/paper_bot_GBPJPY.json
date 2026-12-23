@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797997200,
+  "last_bar_ts": 1798023300,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 30,
+        "desk said stand down": 31,
         "against the desk's call": 1
       }
     },
@@ -313,29 +313,29 @@
           "status": "open",
           "entry": 206.5989990234375,
           "entry_utc": "2026-12-23T00:45:00Z",
-          "bars": 36
+          "bars": 123
         }
       ],
       "skipped": {
-        "already in a trade": 14
+        "already in a trade": 15
       }
     }
   },
   "setup": {
-    "last_close": 206.49899291992188,
-    "last_candle_utc": "2026-12-23T03:40:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "indication at 206.564 - waiting for the pullback",
+    "last_close": 206.32200622558594,
+    "last_candle_utc": "2026-12-23T10:55:00Z",
+    "long": "pullback reached (extreme 206.315) - continuation if a candle closes above 206.601",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T03:40:00Z",
-  "updated_utc": "2026-12-23T03:40:11Z",
+  "last_candle_utc": "2026-12-23T10:55:00Z",
+  "updated_utc": "2026-12-23T10:57:17Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 30,
+        "desk said stand down": 31,
         "against the desk's call": 1
       }
     },
@@ -343,7 +343,7 @@
       "closed": 16,
       "open": 1,
       "skipped": {
-        "already in a trade": 14
+        "already in a trade": 15
       },
       "win_rate": 25.0,
       "avg_r": -0.258,

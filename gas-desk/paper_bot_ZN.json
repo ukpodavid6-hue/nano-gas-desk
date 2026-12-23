@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797996629,
+  "last_bar_ts": 1798022841,
   "symbol": "ZN=F",
   "interval": "5m",
   "market": "ZN",
@@ -81,7 +81,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 16,
+        "desk said stand down": 17,
         "already in a trade": 3,
         "against the desk's call": 10
       }
@@ -357,6 +357,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -102.23
+        },
+        {
+          "id": 16,
+          "side": "long",
+          "signal_utc": "2026-12-23T05:30:00Z",
+          "signal_price": 105.9531,
+          "stop": 105.9027,
+          "target": 106.0539,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 105.953125,
+          "entry_utc": "2026-12-23T05:40:00Z",
+          "bars": 63
         }
       ],
       "skipped": {
@@ -365,20 +378,20 @@
     }
   },
   "setup": {
-    "last_close": 105.921875,
-    "last_candle_utc": "2026-12-23T03:30:29Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 105.938) - continuation if a candle closes below 105.891",
+    "last_close": 105.953125,
+    "last_candle_utc": "2026-12-23T10:47:21Z",
+    "long": "pullback reached (extreme 105.922) - continuation if a candle closes above 105.984",
+    "short": "pullback reached (extreme 106.016) - continuation if a candle closes below 105.953",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T03:30:29Z",
-  "updated_utc": "2026-12-23T03:40:11Z",
+  "last_candle_utc": "2026-12-23T10:47:21Z",
+  "updated_utc": "2026-12-23T10:57:17Z",
   "stats": {
     "filtered": {
       "closed": 4,
       "open": 0,
       "skipped": {
-        "desk said stand down": 16,
+        "desk said stand down": 17,
         "already in a trade": 3,
         "against the desk's call": 10
       },
@@ -409,7 +422,7 @@
     },
     "all": {
       "closed": 15,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 18
       },

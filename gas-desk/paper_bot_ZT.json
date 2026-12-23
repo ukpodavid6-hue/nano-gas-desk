@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797996620,
+  "last_bar_ts": 1798022880,
   "symbol": "ZT=F",
   "interval": "5m",
   "market": "ZT",
@@ -83,7 +83,7 @@
       "skipped": {
         "against the desk's call": 11,
         "already in a trade": 2,
-        "desk said stand down": 21
+        "desk said stand down": 22
       }
     },
     "all": {
@@ -429,6 +429,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -58.67
+        },
+        {
+          "id": 20,
+          "side": "long",
+          "signal_utc": "2026-12-23T08:55:00Z",
+          "signal_price": 101.7656,
+          "stop": 101.7489,
+          "target": 101.799,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 101.765625,
+          "entry_utc": "2026-12-23T09:00:00Z",
+          "bars": 23
         }
       ],
       "skipped": {
@@ -437,14 +450,14 @@
     }
   },
   "setup": {
-    "last_close": 101.75390625,
-    "last_candle_utc": "2026-12-23T03:30:20Z",
-    "long": "pullback reached (extreme 101.746) - waiting for a small swing to form",
-    "short": "pullback reached (extreme 101.758) - continuation if a candle closes below 101.746",
+    "last_close": 101.7578125,
+    "last_candle_utc": "2026-12-23T10:48:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T03:30:20Z",
-  "updated_utc": "2026-12-23T03:40:11Z",
+  "last_candle_utc": "2026-12-23T10:48:00Z",
+  "updated_utc": "2026-12-23T10:57:17Z",
   "stats": {
     "filtered": {
       "closed": 4,
@@ -452,7 +465,7 @@
       "skipped": {
         "against the desk's call": 11,
         "already in a trade": 2,
-        "desk said stand down": 21
+        "desk said stand down": 22
       },
       "win_rate": 25.0,
       "avg_r": -0.25,
@@ -481,7 +494,7 @@
     },
     "all": {
       "closed": 19,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 19
       },

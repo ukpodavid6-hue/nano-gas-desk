@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797996649,
+  "last_bar_ts": 1798022823,
   "symbol": "SI=F",
   "interval": "5m",
   "market": "SI",
@@ -141,10 +141,28 @@
           "stop": 42.4499,
           "target": 40.7851,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 41.900001525878906,
           "entry_utc": "2026-12-22T03:55:00Z",
-          "bars": 276
+          "bars": 288,
+          "exit": 41.2599983215332,
+          "exit_utc": "2026-12-23T04:30:00Z",
+          "how": "time",
+          "r": 1.164,
+          "usd_per_micro": 640.0
+        },
+        {
+          "id": 9,
+          "side": "short",
+          "signal_utc": "2026-12-23T10:25:00Z",
+          "signal_price": 41.475,
+          "stop": 41.6573,
+          "target": 41.1105,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 41.47999954223633,
+          "entry_utc": "2026-12-23T10:30:00Z",
+          "bars": 5
         }
       ],
       "skipped": {
@@ -451,10 +469,28 @@
           "stop": 42.4499,
           "target": 40.7851,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 41.900001525878906,
           "entry_utc": "2026-12-22T03:55:00Z",
-          "bars": 276
+          "bars": 288,
+          "exit": 41.2599983215332,
+          "exit_utc": "2026-12-23T04:30:00Z",
+          "how": "time",
+          "r": 1.164,
+          "usd_per_micro": 640.0
+        },
+        {
+          "id": 18,
+          "side": "short",
+          "signal_utc": "2026-12-23T10:25:00Z",
+          "signal_price": 41.475,
+          "stop": 41.6573,
+          "target": 41.1105,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 41.47999954223633,
+          "entry_utc": "2026-12-23T10:30:00Z",
+          "bars": 5
         }
       ],
       "skipped": {
@@ -463,29 +499,29 @@
     }
   },
   "setup": {
-    "last_close": 41.45500183105469,
-    "last_candle_utc": "2026-12-23T03:30:49Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 41.465) - waiting for a small swing to form",
+    "last_close": 41.540000915527344,
+    "last_candle_utc": "2026-12-23T10:47:03Z",
+    "long": "pullback reached (extreme 41.340) - continuation if a candle closes above 41.595",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T03:30:49Z",
-  "updated_utc": "2026-12-23T03:40:11Z",
+  "last_candle_utc": "2026-12-23T10:47:03Z",
+  "updated_utc": "2026-12-23T10:57:17Z",
   "stats": {
     "filtered": {
-      "closed": 7,
+      "closed": 8,
       "open": 1,
       "skipped": {
         "desk said stand down": 11,
         "against the desk's call": 5,
         "already in a trade": 6
       },
-      "win_rate": 42.9,
-      "avg_r": 0.365,
-      "total_r": 2.56,
+      "win_rate": 50.0,
+      "avg_r": 0.465,
+      "total_r": 3.72,
       "max_dd_r": 2.0,
-      "profit_factor": 1.64,
-      "usd_per_micro": 752.6,
+      "profit_factor": 1.93,
+      "usd_per_micro": 1392.6,
       "curve": [
         [
           "2026-12-11T21:25:00Z",
@@ -514,21 +550,25 @@
         [
           "2026-12-21T14:25:00Z",
           2.557
+        ],
+        [
+          "2026-12-23T04:30:00Z",
+          3.721
         ]
       ]
     },
     "all": {
-      "closed": 16,
+      "closed": 17,
       "open": 1,
       "skipped": {
         "already in a trade": 13
       },
-      "win_rate": 37.5,
-      "avg_r": 0.155,
-      "total_r": 2.48,
+      "win_rate": 41.2,
+      "avg_r": 0.214,
+      "total_r": 3.64,
       "max_dd_r": 5.0,
-      "profit_factor": 1.25,
-      "usd_per_micro": 293.1,
+      "profit_factor": 1.36,
+      "usd_per_micro": 933.1,
       "curve": [
         [
           "2026-12-10T15:00:00Z",
@@ -593,6 +633,10 @@
         [
           "2026-12-21T14:25:00Z",
           2.476
+        ],
+        [
+          "2026-12-23T04:30:00Z",
+          3.64
         ]
       ]
     }
