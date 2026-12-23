@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797982500,
+  "last_bar_ts": 1797996900,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -15,10 +15,15 @@
           "stop": 161.5105,
           "target": 161.959,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 161.6540069580078,
           "entry_utc": "2026-12-22T17:10:00Z",
-          "bars": 78
+          "bars": 86,
+          "exit": 161.5105,
+          "exit_utc": "2026-12-23T00:15:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.89
         }
       ],
       "skipped": {
@@ -396,10 +401,15 @@
           "stop": 161.5105,
           "target": 161.959,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 161.6540069580078,
           "entry_utc": "2026-12-22T17:10:00Z",
-          "bars": 78
+          "bars": 86,
+          "exit": 161.5105,
+          "exit_utc": "2026-12-23T00:15:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.89
         }
       ],
       "skipped": {
@@ -408,35 +418,47 @@
     }
   },
   "setup": {
-    "last_close": 161.6300048828125,
-    "last_candle_utc": "2026-12-22T23:35:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 161.655) - continuation if a candle closes below 161.577",
+    "last_close": 161.6230010986328,
+    "last_candle_utc": "2026-12-23T03:35:00Z",
+    "long": "pullback reached (extreme 161.607) - continuation if a candle closes above 161.660",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T23:35:00Z",
-  "updated_utc": "2026-12-22T23:34:51Z",
+  "last_candle_utc": "2026-12-23T03:35:00Z",
+  "updated_utc": "2026-12-23T03:40:11Z",
   "stats": {
     "filtered": {
-      "closed": 0,
-      "open": 1,
+      "closed": 1,
+      "open": 0,
       "skipped": {
         "desk said stand down": 25,
         "already in a trade": 1
-      }
+      },
+      "win_rate": 0.0,
+      "avg_r": -1.0,
+      "total_r": -1.0,
+      "max_dd_r": 1.0,
+      "profit_factor": 0.0,
+      "usd_per_micro": -0.89,
+      "curve": [
+        [
+          "2026-12-23T00:15:00Z",
+          -1.0
+        ]
+      ]
     },
     "all": {
-      "closed": 20,
-      "open": 1,
+      "closed": 21,
+      "open": 0,
       "skipped": {
         "already in a trade": 6
       },
-      "win_rate": 20.0,
-      "avg_r": -0.388,
-      "total_r": -7.76,
-      "max_dd_r": 7.76,
-      "profit_factor": 0.52,
-      "usd_per_micro": -6.69,
+      "win_rate": 19.0,
+      "avg_r": -0.417,
+      "total_r": -8.76,
+      "max_dd_r": 8.76,
+      "profit_factor": 0.48,
+      "usd_per_micro": -7.58,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -517,6 +539,10 @@
         [
           "2026-12-22T12:50:00Z",
           -7.759
+        ],
+        [
+          "2026-12-23T00:15:00Z",
+          -8.759
         ]
       ]
     }

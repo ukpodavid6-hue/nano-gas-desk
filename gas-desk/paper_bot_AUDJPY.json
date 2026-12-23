@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797982500,
+  "last_bar_ts": 1797997200,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -635,14 +635,14 @@
     }
   },
   "setup": {
-    "last_close": 105.12999725341797,
-    "last_candle_utc": "2026-12-22T23:35:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 105.147) - continuation if a candle closes below 104.933",
+    "last_close": 104.96299743652344,
+    "last_candle_utc": "2026-12-23T03:40:00Z",
+    "long": "pullback reached (extreme 104.941) - continuation if a candle closes above 105.117",
+    "short": "indication at 105.027 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T23:35:00Z",
-  "updated_utc": "2026-12-22T23:34:51Z",
+  "last_candle_utc": "2026-12-23T03:40:00Z",
+  "updated_utc": "2026-12-23T03:40:11Z",
   "stats": {
     "filtered": {
       "closed": 12,

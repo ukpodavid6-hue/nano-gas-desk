@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1797981967,
+  "last_bar_ts": 1797996637,
   "symbol": "HG=F",
   "interval": "5m",
   "market": "HG",
@@ -159,14 +159,19 @@
           "stop": 5.4939,
           "target": 5.4028,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 5.460999965667725,
           "entry_utc": "2026-12-22T06:40:00Z",
-          "bars": 193
+          "bars": 201,
+          "exit": 5.4939,
+          "exit_utc": "2026-12-23T00:05:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -82.25
         }
       ],
       "skipped": {
-        "desk said stand down": 7,
+        "desk said stand down": 8,
         "against the desk's call": 7,
         "already in a trade": 9
       }
@@ -505,10 +510,33 @@
           "stop": 5.4939,
           "target": 5.4028,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 5.460999965667725,
           "entry_utc": "2026-12-22T06:40:00Z",
-          "bars": 193
+          "bars": 201,
+          "exit": 5.4939,
+          "exit_utc": "2026-12-23T00:05:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -82.25
+        },
+        {
+          "id": 20,
+          "side": "long",
+          "signal_utc": "2026-12-23T02:05:00Z",
+          "signal_price": 5.489,
+          "stop": 5.4663,
+          "target": 5.5345,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 5.486999988555908,
+          "entry_utc": "2026-12-23T02:10:00Z",
+          "bars": 9,
+          "exit": 5.4663,
+          "exit_utc": "2026-12-23T02:50:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -51.75
         }
       ],
       "skipped": {
@@ -517,29 +545,29 @@
     }
   },
   "setup": {
-    "last_close": 5.490499973297119,
-    "last_candle_utc": "2026-12-22T23:26:07Z",
-    "long": "indication at 5.476 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 5.449999809265137,
+    "last_candle_utc": "2026-12-23T03:30:37Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 5.468 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-22T23:26:07Z",
-  "updated_utc": "2026-12-22T23:34:51Z",
+  "last_candle_utc": "2026-12-23T03:30:37Z",
+  "updated_utc": "2026-12-23T03:40:11Z",
   "stats": {
     "filtered": {
-      "closed": 8,
-      "open": 1,
+      "closed": 9,
+      "open": 0,
       "skipped": {
-        "desk said stand down": 7,
+        "desk said stand down": 8,
         "against the desk's call": 7,
         "already in a trade": 9
       },
-      "win_rate": 25.0,
-      "avg_r": -0.306,
-      "total_r": -2.45,
+      "win_rate": 22.2,
+      "avg_r": -0.383,
+      "total_r": -3.45,
       "max_dd_r": 3.45,
-      "profit_factor": 0.6,
-      "usd_per_micro": -99.5,
+      "profit_factor": 0.52,
+      "usd_per_micro": -181.75,
       "curve": [
         [
           "2026-12-11T21:30:00Z",
@@ -572,21 +600,25 @@
         [
           "2026-12-21T21:00:00Z",
           -2.451
+        ],
+        [
+          "2026-12-23T00:05:00Z",
+          -3.451
         ]
       ]
     },
     "all": {
-      "closed": 18,
-      "open": 1,
+      "closed": 20,
+      "open": 0,
       "skipped": {
         "already in a trade": 13
       },
-      "win_rate": 27.8,
-      "avg_r": -0.167,
-      "total_r": -3.0,
-      "max_dd_r": 9.0,
-      "profit_factor": 0.77,
-      "usd_per_micro": -277.5,
+      "win_rate": 25.0,
+      "avg_r": -0.25,
+      "total_r": -5.0,
+      "max_dd_r": 9.13,
+      "profit_factor": 0.67,
+      "usd_per_micro": -411.5,
       "curve": [
         [
           "2026-12-10T01:15:00Z",
@@ -659,6 +691,14 @@
         [
           "2026-12-21T21:00:00Z",
           -3.0
+        ],
+        [
+          "2026-12-23T00:05:00Z",
+          -4.0
+        ],
+        [
+          "2026-12-23T02:50:00Z",
+          -5.0
         ]
       ]
     }
