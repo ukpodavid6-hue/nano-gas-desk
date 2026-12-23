@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1798047929,
+  "last_bar_ts": 1798063193,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -275,6 +275,19 @@
           "how": "target",
           "r": 1.952,
           "usd_per_micro": 117.5
+        },
+        {
+          "id": 16,
+          "side": "short",
+          "signal_utc": "2026-12-23T21:45:00Z",
+          "signal_price": 3.186,
+          "stop": 3.1969,
+          "target": 3.1642,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3.186000108718872,
+          "entry_utc": "2026-12-23T21:50:00Z",
+          "bars": 3
         }
       ],
       "skipped": {
@@ -788,6 +801,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -23.7
+        },
+        {
+          "id": 29,
+          "side": "short",
+          "signal_utc": "2026-12-23T21:45:00Z",
+          "signal_price": 3.186,
+          "stop": 3.1969,
+          "target": 3.1642,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 3.186000108718872,
+          "entry_utc": "2026-12-23T21:50:00Z",
+          "bars": 3
         }
       ],
       "skipped": {
@@ -795,11 +821,11 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-23T17:45:29Z",
+  "last_candle_utc": "2026-12-23T21:59:53Z",
   "stats": {
     "filtered": {
       "closed": 15,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "against the desk's call": 11,
         "desk said stand down": 10,
@@ -876,7 +902,7 @@
     },
     "all": {
       "closed": 28,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 14
       },
@@ -1003,11 +1029,11 @@
     }
   },
   "setup": {
-    "last_close": 3.1600000858306885,
-    "last_candle_utc": "2026-12-23T17:45:29Z",
-    "long": "pullback reached (extreme 3.153) - continuation if a candle closes above 3.195",
+    "last_close": 3.181999921798706,
+    "last_candle_utc": "2026-12-23T21:59:53Z",
+    "long": "pullback reached (extreme 3.179) - continuation if a candle closes above 3.194",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "updated_utc": "2026-12-23T17:54:55Z"
+  "updated_utc": "2026-12-23T22:58:36Z"
 }

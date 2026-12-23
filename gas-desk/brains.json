@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-23T17:54:55Z",
+  "updated_utc": "2026-12-23T22:58:36Z",
   "markets": {
     "CL": {
       "name": "Crude oil (WTI)",
       "symbol": "CL=F",
       "sector": "Energy",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Stocks",
-          "score": 0,
-          "text": "US crude stocks (week to 2026-12-11): weekly change about normal (-0.1M bbl vs usual); near the 5-year average (-0.9%)"
+          "score": -1,
+          "text": "US crude stocks (week to 2026-12-18): rose 3.6M barrels more than usual for the week; near the 5-year average (-0.0%)"
         },
         {
           "name": "Trend",
@@ -21,13 +21,11 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded short vs their last 3 years, index 13/100 (net -645 contracts) as of 2026-12-16",
-          "cot_index": 12.8
+          "text": "managed money not extreme vs their last 3 years, index 16/100 (net +9680 contracts) as of 2026-12-21",
+          "cot_index": 16.4
         }
       ],
-      "warnings": [
-        "Funds already crowded short: take profits quicker, size smaller"
-      ],
+      "warnings": [],
       "micro": {
         "name": "MCL micro (100 bbl)",
         "usd_per_point": 100.0
@@ -35,7 +33,7 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "GC": {
       "name": "Gold",
@@ -47,7 +45,7 @@
         {
           "name": "Real rates",
           "score": 0,
-          "text": "real interest rates steady (-2 bp in 2 weeks, now 2.87%)"
+          "text": "real interest rates steady (-2 bp in 2 weeks, now 2.86%)"
         },
         {
           "name": "Dollar",
@@ -62,8 +60,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 39/100 (net +106910 contracts) as of 2026-12-16",
-          "cot_index": 39.3
+          "text": "managed money not extreme vs their last 3 years, index 39/100 (net +105651 contracts) as of 2026-12-21",
+          "cot_index": 38.7
         }
       ],
       "warnings": [],
@@ -74,7 +72,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "EURUSD": {
       "name": "EUR/USD",
@@ -86,7 +84,7 @@
         {
           "name": "Rate gap",
           "score": -1,
-          "text": "EUR 2-year rates fell 28 bp vs USD in a month: favours the USD"
+          "text": "EUR 2-year rates fell 25 bp vs USD in a month: favours the USD"
         },
         {
           "name": "Trend",
@@ -96,8 +94,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds crowded short vs their last 3 years, index 2/100 (currency futures: EUR 2/100) as of 2026-12-16",
-          "cot_index": 1.7
+          "text": "funds crowded short vs their last 3 years, index 1/100 (currency futures: EUR 1/100) as of 2026-12-21",
+          "cot_index": 1.1
         }
       ],
       "warnings": [
@@ -111,7 +109,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "NQ": {
       "name": "Nasdaq 100",
@@ -138,8 +136,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds crowded long vs their last 3 years, index 90/100 (net +6566 contracts) as of 2026-12-16",
-          "cot_index": 89.6
+          "text": "leveraged funds not extreme vs their last 3 years, index 74/100 (net -9957 contracts) as of 2026-12-21",
+          "cot_index": 74.2
         }
       ],
       "warnings": [],
@@ -150,19 +148,19 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZC": {
       "name": "Corn",
       "symbol": "ZC=F",
       "sector": "Grains",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Weather",
-          "score": -1,
-          "text": "Argentina pampas next 2 weeks: rain 305% of normal, -1.4 C (wet: good for crops)"
+          "score": 0,
+          "text": "Argentina pampas next 2 weeks: rain 126% of normal, -1.3 C"
         },
         {
           "name": "Trend",
@@ -172,8 +170,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 22/100 (net -186190 contracts) as of 2026-12-16",
-          "cot_index": 22.1
+          "text": "managed money not extreme vs their last 3 years, index 20/100 (net -205852 contracts) as of 2026-12-21",
+          "cot_index": 19.5
         }
       ],
       "warnings": [],
@@ -184,19 +182,19 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZS": {
       "name": "Soybeans",
       "symbol": "ZS=F",
       "sector": "Grains",
       "bias": "none",
-      "score": 0,
+      "score": 1,
       "drivers": [
         {
           "name": "Weather",
-          "score": 0,
-          "text": "Brazil soy belt next 2 weeks: rain 74% of normal, +3.9 C (heat stress); Argentina pampas next 2 weeks: rain 305% of normal, -1.4 C (wet: good for crops)"
+          "score": 1,
+          "text": "Brazil soy belt next 2 weeks: rain 90% of normal, +3.0 C (heat stress); Argentina pampas next 2 weeks: rain 126% of normal, -1.3 C"
         },
         {
           "name": "Trend",
@@ -206,8 +204,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 69/100 (net +124382 contracts) as of 2026-12-16",
-          "cot_index": 68.6
+          "text": "managed money not extreme vs their last 3 years, index 72/100 (net +137823 contracts) as of 2026-12-21",
+          "cot_index": 71.6
         }
       ],
       "warnings": [],
@@ -218,7 +216,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZW": {
       "name": "Wheat (Chicago)",
@@ -240,8 +238,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 29/100 (net -81465 contracts) as of 2026-12-16",
-          "cot_index": 28.9
+          "text": "managed money not extreme vs their last 3 years, index 31/100 (net -78648 contracts) as of 2026-12-21",
+          "cot_index": 30.9
         }
       ],
       "warnings": [],
@@ -252,19 +250,19 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "BZ": {
       "name": "Brent crude",
       "symbol": "BZ=F",
       "sector": "Energy",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Stocks",
-          "score": 0,
-          "text": "US crude stocks (week to 2026-12-11): weekly change about normal (-0.1M bbl vs usual); near the 5-year average (-0.9%)"
+          "score": -1,
+          "text": "US crude stocks (week to 2026-12-18): rose 3.6M barrels more than usual for the week; near the 5-year average (-0.0%)"
         },
         {
           "name": "Trend",
@@ -274,8 +272,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 36/100 (net +1139 contracts) as of 2026-12-16",
-          "cot_index": 35.7
+          "text": "managed money not extreme vs their last 3 years, index 34/100 (net +289 contracts) as of 2026-12-21",
+          "cot_index": 33.7
         }
       ],
       "warnings": [],
@@ -286,19 +284,19 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "HO": {
       "name": "Heating oil (diesel)",
       "symbol": "HO=F",
       "sector": "Energy",
       "bias": "none",
-      "score": 0,
+      "score": -1,
       "drivers": [
         {
           "name": "Stocks",
-          "score": 1,
-          "text": "US diesel/heating oil stocks (week to 2026-12-11): weekly change about normal (+0.6M bbl vs usual); 4.9% below the 5-year average"
+          "score": 0,
+          "text": "US diesel/heating oil stocks (week to 2026-12-18): rose 2.1M barrels more than usual for the week; 3.1% below the 5-year average"
         },
         {
           "name": "Trend",
@@ -308,8 +306,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 55/100 (net +1903 contracts) as of 2026-12-16",
-          "cot_index": 54.8
+          "text": "managed money not extreme vs their last 3 years, index 57/100 (net +3947 contracts) as of 2026-12-21",
+          "cot_index": 57.2
         }
       ],
       "warnings": [],
@@ -320,7 +318,7 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "RB": {
       "name": "Gasoline (RBOB)",
@@ -332,7 +330,7 @@
         {
           "name": "Stocks",
           "score": 0,
-          "text": "US gasoline stocks (week to 2026-12-11): weekly change about normal (-0.5M bbl vs usual); near the 5-year average (+0.6%)"
+          "text": "US gasoline stocks (week to 2026-12-18): weekly change about normal (+1.0M bbl vs usual); near the 5-year average (+1.1%)"
         },
         {
           "name": "Trend",
@@ -342,8 +340,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 77/100 (net +77619 contracts) as of 2026-12-16",
-          "cot_index": 76.9
+          "text": "managed money not extreme vs their last 3 years, index 80/100 (net +80668 contracts) as of 2026-12-21",
+          "cot_index": 80.1
         }
       ],
       "warnings": [],
@@ -354,7 +352,7 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "SI": {
       "name": "Silver",
@@ -366,7 +364,7 @@
         {
           "name": "Real rates",
           "score": 0,
-          "text": "real interest rates steady (-2 bp in 2 weeks, now 2.87%)"
+          "text": "real interest rates steady (-2 bp in 2 weeks, now 2.86%)"
         },
         {
           "name": "Dollar",
@@ -381,8 +379,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded short vs their last 3 years, index 10/100 (net -3259 contracts) as of 2026-12-16",
-          "cot_index": 9.8
+          "text": "managed money crowded short vs their last 3 years, index 10/100 (net -3097 contracts) as of 2026-12-21",
+          "cot_index": 10.1
         }
       ],
       "warnings": [
@@ -395,7 +393,7 @@
       "unit": "$/oz",
       "decimals": 3,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "HG": {
       "name": "Copper",
@@ -422,8 +420,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 52/100 (net +21889 contracts) as of 2026-12-16",
-          "cot_index": 52.0
+          "text": "managed money not extreme vs their last 3 years, index 54/100 (net +24131 contracts) as of 2026-12-21",
+          "cot_index": 53.8
         }
       ],
       "warnings": [],
@@ -434,7 +432,7 @@
       "unit": "$/lb",
       "decimals": 4,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "PL": {
       "name": "Platinum",
@@ -446,7 +444,7 @@
         {
           "name": "Real rates",
           "score": 0,
-          "text": "real interest rates steady (-2 bp in 2 weeks, now 2.87%)"
+          "text": "real interest rates steady (-2 bp in 2 weeks, now 2.86%)"
         },
         {
           "name": "Dollar",
@@ -461,8 +459,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 22/100 (net -9763 contracts) as of 2026-12-16",
-          "cot_index": 21.5
+          "text": "managed money not extreme vs their last 3 years, index 23/100 (net -8921 contracts) as of 2026-12-21",
+          "cot_index": 23.2
         }
       ],
       "warnings": [],
@@ -473,7 +471,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "PA": {
       "name": "Palladium",
@@ -495,8 +493,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded short vs their last 3 years, index 1/100 (net -17236 contracts) as of 2026-12-16",
-          "cot_index": 1.2
+          "text": "managed money crowded short vs their last 3 years, index 4/100 (net -16681 contracts) as of 2026-12-21",
+          "cot_index": 4.2
         }
       ],
       "warnings": [
@@ -509,7 +507,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "KE": {
       "name": "Wheat (Kansas City)",
@@ -531,8 +529,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 29/100 (net -40820 contracts) as of 2026-12-16",
-          "cot_index": 29.0
+          "text": "managed money not extreme vs their last 3 years, index 26/100 (net -45221 contracts) as of 2026-12-21",
+          "cot_index": 25.5
         }
       ],
       "warnings": [],
@@ -543,19 +541,19 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZM": {
       "name": "Soybean meal",
       "symbol": "ZM=F",
       "sector": "Grains",
       "bias": "none",
-      "score": -1,
+      "score": 0,
       "drivers": [
         {
           "name": "Weather",
-          "score": 0,
-          "text": "Brazil soy belt next 2 weeks: rain 74% of normal, +3.9 C (heat stress); Argentina pampas next 2 weeks: rain 305% of normal, -1.4 C (wet: good for crops)"
+          "score": 1,
+          "text": "Brazil soy belt next 2 weeks: rain 90% of normal, +3.0 C (heat stress); Argentina pampas next 2 weeks: rain 126% of normal, -1.3 C"
         },
         {
           "name": "Trend",
@@ -565,7 +563,7 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 75/100 (net +123914 contracts) as of 2026-12-16",
+          "text": "managed money not extreme vs their last 3 years, index 75/100 (net +123777 contracts) as of 2026-12-21",
           "cot_index": 75.3
         }
       ],
@@ -577,19 +575,19 @@
       "unit": "$/short ton",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZL": {
       "name": "Soybean oil",
       "symbol": "ZL=F",
       "sector": "Grains",
       "bias": "none",
-      "score": -1,
+      "score": 0,
       "drivers": [
         {
           "name": "Weather",
-          "score": 0,
-          "text": "Brazil soy belt next 2 weeks: rain 74% of normal, +3.9 C (heat stress); Argentina pampas next 2 weeks: rain 305% of normal, -1.4 C (wet: good for crops)"
+          "score": 1,
+          "text": "Brazil soy belt next 2 weeks: rain 90% of normal, +3.0 C (heat stress); Argentina pampas next 2 weeks: rain 126% of normal, -1.3 C"
         },
         {
           "name": "Trend",
@@ -599,8 +597,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 38/100 (net -3133 contracts) as of 2026-12-16",
-          "cot_index": 37.9
+          "text": "managed money not extreme vs their last 3 years, index 38/100 (net -2478 contracts) as of 2026-12-21",
+          "cot_index": 38.1
         }
       ],
       "warnings": [],
@@ -611,7 +609,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "KC": {
       "name": "Coffee",
@@ -623,7 +621,7 @@
         {
           "name": "Weather",
           "score": 2,
-          "text": "Brazil coffee belt next 2 weeks: rain 3% of normal, +5.7 C (dry: crop stress) (heat stress)"
+          "text": "Brazil coffee belt next 2 weeks: rain 12% of normal, +5.1 C (dry: crop stress) (heat stress)"
         },
         {
           "name": "Trend",
@@ -633,8 +631,8 @@
         {
           "name": "Funds",
           "score": 1,
-          "text": "managed money crowded short vs their last 3 years, index 0/100 (net +2052 contracts) as of 2026-12-16: bullish clues + crowded shorts = squeeze fuel",
-          "cot_index": 0.0
+          "text": "managed money crowded short vs their last 3 years, index 7/100 (net +7187 contracts) as of 2026-12-21: bullish clues + crowded shorts = squeeze fuel",
+          "cot_index": 7.3
         }
       ],
       "warnings": [],
@@ -645,7 +643,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "SB": {
       "name": "Sugar",
@@ -657,7 +655,7 @@
         {
           "name": "Weather",
           "score": 2,
-          "text": "Brazil cane belt next 2 weeks: rain 37% of normal, +6.2 C (dry: crop stress) (heat stress)"
+          "text": "Brazil cane belt next 2 weeks: rain 52% of normal, +4.9 C (dry: crop stress) (heat stress)"
         },
         {
           "name": "Trend",
@@ -667,8 +665,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 73/100 (net +126581 contracts) as of 2026-12-16",
-          "cot_index": 72.6
+          "text": "managed money not extreme vs their last 3 years, index 73/100 (net +128215 contracts) as of 2026-12-21",
+          "cot_index": 72.9
         }
       ],
       "warnings": [],
@@ -679,7 +677,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "CC": {
       "name": "Cocoa",
@@ -702,8 +700,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded short vs their last 3 years, index 4/100 (net -18531 contracts) as of 2026-12-16",
-          "cot_index": 4.3
+          "text": "managed money crowded short vs their last 3 years, index 12/100 (net -10373 contracts) as of 2026-12-21",
+          "cot_index": 12.0
         }
       ],
       "warnings": [],
@@ -714,7 +712,7 @@
       "unit": "$/tonne",
       "decimals": 0,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "CT": {
       "name": "Cotton",
@@ -736,8 +734,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded long vs their last 3 years, index 92/100 (net +87013 contracts) as of 2026-12-16",
-          "cot_index": 92.4
+          "text": "managed money crowded long vs their last 3 years, index 92/100 (net +86185 contracts) as of 2026-12-21",
+          "cot_index": 91.9
         }
       ],
       "warnings": [
@@ -750,7 +748,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "LE": {
       "name": "Live cattle",
@@ -767,8 +765,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded short vs their last 3 years, index 13/100 (net +31711 contracts) as of 2026-12-16",
-          "cot_index": 12.8
+          "text": "managed money crowded short vs their last 3 years, index 12/100 (net +30966 contracts) as of 2026-12-21",
+          "cot_index": 12.2
         }
       ],
       "warnings": [
@@ -781,7 +779,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 2,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "GF": {
       "name": "Feeder cattle",
@@ -803,8 +801,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money not extreme vs their last 3 years, index 25/100 (net +5819 contracts) as of 2026-12-16",
-          "cot_index": 25.1
+          "text": "managed money not extreme vs their last 3 years, index 27/100 (net +6442 contracts) as of 2026-12-21",
+          "cot_index": 26.6
         }
       ],
       "warnings": [],
@@ -815,7 +813,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "HE": {
       "name": "Lean hogs",
@@ -837,8 +835,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "managed money crowded short vs their last 3 years, index 4/100 (net -58631 contracts) as of 2026-12-16",
-          "cot_index": 4.2
+          "text": "managed money crowded short vs their last 3 years, index 5/100 (net -57061 contracts) as of 2026-12-21",
+          "cot_index": 4.9
         }
       ],
       "warnings": [
@@ -851,7 +849,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ES": {
       "name": "S&P 500",
@@ -878,8 +876,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds crowded long vs their last 3 years, index 95/100 (net -176284 contracts) as of 2026-12-16",
-          "cot_index": 95.0
+          "text": "leveraged funds not extreme vs their last 3 years, index 39/100 (net -376183 contracts) as of 2026-12-21",
+          "cot_index": 39.0
         }
       ],
       "warnings": [],
@@ -890,7 +888,7 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "YM": {
       "name": "Dow Jones",
@@ -917,8 +915,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds not extreme vs their last 3 years, index 68/100 (net +5825 contracts) as of 2026-12-16",
-          "cot_index": 68.3
+          "text": "leveraged funds not extreme vs their last 3 years, index 72/100 (net +7672 contracts) as of 2026-12-21",
+          "cot_index": 72.3
         }
       ],
       "warnings": [],
@@ -929,7 +927,7 @@
       "unit": "index points",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "RTY": {
       "name": "Russell 2000",
@@ -956,8 +954,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds not extreme vs their last 3 years, index 80/100 (net -8138 contracts) as of 2026-12-16",
-          "cot_index": 80.5
+          "text": "leveraged funds not extreme vs their last 3 years, index 67/100 (net -26229 contracts) as of 2026-12-21",
+          "cot_index": 67.1
         }
       ],
       "warnings": [],
@@ -968,7 +966,7 @@
       "unit": "index points",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZB": {
       "name": "30-year T-bond",
@@ -980,12 +978,12 @@
         {
           "name": "Fed path",
           "score": 0,
-          "text": "2-year yield steady (+7 bp in 2 weeks, now 4.86%)"
+          "text": "2-year yield steady (+2 bp in 2 weeks, now 4.85%)"
         },
         {
           "name": "Inflation",
           "score": 0,
-          "text": "expected inflation steady (+3 bp in 2 weeks, now 2.16%)"
+          "text": "expected inflation steady (+6 bp in 2 weeks, now 2.17%)"
         },
         {
           "name": "Safe haven",
@@ -1000,8 +998,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds crowded long vs their last 3 years, index 90/100 (net -140211 contracts) as of 2026-12-16",
-          "cot_index": 90.1
+          "text": "leveraged funds crowded long vs their last 3 years, index 91/100 (net -137015 contracts) as of 2026-12-21",
+          "cot_index": 90.8
         }
       ],
       "warnings": [],
@@ -1012,7 +1010,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZN": {
       "name": "10-year T-note",
@@ -1024,12 +1022,12 @@
         {
           "name": "Fed path",
           "score": 0,
-          "text": "2-year yield steady (+7 bp in 2 weeks, now 4.86%)"
+          "text": "2-year yield steady (+2 bp in 2 weeks, now 4.85%)"
         },
         {
           "name": "Inflation",
           "score": 0,
-          "text": "expected inflation steady (+3 bp in 2 weeks, now 2.16%)"
+          "text": "expected inflation steady (+6 bp in 2 weeks, now 2.17%)"
         },
         {
           "name": "Safe haven",
@@ -1044,8 +1042,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds crowded short vs their last 3 years, index 5/100 (net -2539222 contracts) as of 2026-12-16",
-          "cot_index": 5.0
+          "text": "leveraged funds crowded short vs their last 3 years, index 1/100 (net -2607232 contracts) as of 2026-12-21",
+          "cot_index": 0.7
         }
       ],
       "warnings": [],
@@ -1056,7 +1054,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZF": {
       "name": "5-year T-note",
@@ -1068,12 +1066,12 @@
         {
           "name": "Fed path",
           "score": 0,
-          "text": "2-year yield steady (+7 bp in 2 weeks, now 4.86%)"
+          "text": "2-year yield steady (+2 bp in 2 weeks, now 4.85%)"
         },
         {
           "name": "Inflation",
           "score": 0,
-          "text": "expected inflation steady (+3 bp in 2 weeks, now 2.16%)"
+          "text": "expected inflation steady (+6 bp in 2 weeks, now 2.17%)"
         },
         {
           "name": "Safe haven",
@@ -1088,8 +1086,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds not extreme vs their last 3 years, index 73/100 (net -2318215 contracts) as of 2026-12-16",
-          "cot_index": 72.9
+          "text": "leveraged funds not extreme vs their last 3 years, index 65/100 (net -2466638 contracts) as of 2026-12-21",
+          "cot_index": 64.9
         }
       ],
       "warnings": [],
@@ -1100,7 +1098,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "ZT": {
       "name": "2-year T-note",
@@ -1112,12 +1110,12 @@
         {
           "name": "Fed path",
           "score": 0,
-          "text": "2-year yield steady (+7 bp in 2 weeks, now 4.86%)"
+          "text": "2-year yield steady (+2 bp in 2 weeks, now 4.85%)"
         },
         {
           "name": "Inflation",
           "score": 0,
-          "text": "expected inflation steady (+3 bp in 2 weeks, now 2.16%)"
+          "text": "expected inflation steady (+6 bp in 2 weeks, now 2.17%)"
         },
         {
           "name": "Safe haven",
@@ -1132,8 +1130,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "leveraged funds crowded long vs their last 3 years, index 91/100 (net -1257905 contracts) as of 2026-12-16",
-          "cot_index": 91.4
+          "text": "leveraged funds crowded long vs their last 3 years, index 97/100 (net -1176027 contracts) as of 2026-12-21",
+          "cot_index": 96.7
         }
       ],
       "warnings": [],
@@ -1144,14 +1142,14 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "BTC": {
       "name": "Bitcoin (CME)",
       "symbol": "BTC=F",
       "sector": "Crypto",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Fear",
@@ -1170,9 +1168,9 @@
         },
         {
           "name": "Funds",
-          "score": -1,
-          "text": "leveraged funds crowded long vs their last 3 years, index 91/100 (net -2942 contracts) as of 2026-12-16: bearish clues + crowded longs = selling fuel",
-          "cot_index": 90.7
+          "score": 0,
+          "text": "leveraged funds not extreme vs their last 3 years, index 80/100 (net -5273 contracts) as of 2026-12-21",
+          "cot_index": 80.3
         }
       ],
       "warnings": [],
@@ -1183,7 +1181,7 @@
       "unit": "$",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "GBPUSD": {
       "name": "GBP/USD",
@@ -1200,11 +1198,13 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 18/100 (currency futures: GBP 18/100) as of 2026-12-16",
-          "cot_index": 18.1
+          "text": "funds crowded short vs their last 3 years, index 11/100 (currency futures: GBP 11/100) as of 2026-12-21",
+          "cot_index": 10.9
         }
       ],
-      "warnings": [],
+      "warnings": [
+        "Funds already crowded short: take profits quicker, size smaller"
+      ],
       "micro": {
         "name": "micro lot (1,000 GBP)",
         "usd_per_point": 1000.0
@@ -1213,7 +1213,7 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "USDJPY": {
       "name": "USD/JPY",
@@ -1235,8 +1235,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 43/100 (currency futures: JPY 57/100) as of 2026-12-16",
-          "cot_index": 43.0
+          "text": "funds not extreme vs their last 3 years, index 37/100 (currency futures: JPY 63/100) as of 2026-12-21",
+          "cot_index": 36.9
         }
       ],
       "warnings": [],
@@ -1248,7 +1248,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1846,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "AUDUSD": {
       "name": "AUD/USD",
@@ -1275,8 +1275,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 56/100 (currency futures: AUD 56/100) as of 2026-12-16",
-          "cot_index": 56.5
+          "text": "funds not extreme vs their last 3 years, index 57/100 (currency futures: AUD 57/100) as of 2026-12-21",
+          "cot_index": 57.3
         }
       ],
       "warnings": [],
@@ -1288,7 +1288,7 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "USDCAD": {
       "name": "USD/CAD",
@@ -1300,7 +1300,7 @@
         {
           "name": "Rate gap",
           "score": 0,
-          "text": "USD-vs-CAD 2-year rate gap about steady (+13 bp in a month, now +1.57 pts)"
+          "text": "USD-vs-CAD 2-year rate gap about steady (+15 bp in a month, now +1.57 pts)"
         },
         {
           "name": "Risk mood",
@@ -1320,8 +1320,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 49/100 (currency futures: CAD 51/100) as of 2026-12-16",
-          "cot_index": 49.3
+          "text": "funds not extreme vs their last 3 years, index 45/100 (currency futures: CAD 55/100) as of 2026-12-21",
+          "cot_index": 44.6
         }
       ],
       "warnings": [],
@@ -1333,7 +1333,7 @@
       "decimals": 5,
       "clues": 5,
       "usd_per_point": 696.1849,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "USDCHF": {
       "name": "USD/CHF",
@@ -1355,8 +1355,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 63/100 (currency futures: CHF 37/100) as of 2026-12-16",
-          "cot_index": 62.9
+          "text": "funds not extreme vs their last 3 years, index 64/100 (currency futures: CHF 36/100) as of 2026-12-21",
+          "cot_index": 64.5
         }
       ],
       "warnings": [],
@@ -1368,7 +1368,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.1212,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "NZDUSD": {
       "name": "NZD/USD",
@@ -1390,8 +1390,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 23/100 (currency futures: NZD 23/100) as of 2026-12-16",
-          "cot_index": 22.9
+          "text": "funds not extreme vs their last 3 years, index 26/100 (currency futures: NZD 26/100) as of 2026-12-21",
+          "cot_index": 26.0
         }
       ],
       "warnings": [],
@@ -1403,7 +1403,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "EURGBP": {
       "name": "EUR/GBP",
@@ -1420,8 +1420,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 42/100 (currency futures: EUR 2/100, GBP 18/100) as of 2026-12-16",
-          "cot_index": 41.8
+          "text": "funds not extreme vs their last 3 years, index 45/100 (currency futures: EUR 1/100, GBP 11/100) as of 2026-12-21",
+          "cot_index": 45.1
         }
       ],
       "warnings": [],
@@ -1433,7 +1433,7 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1277.8099,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "EURJPY": {
       "name": "EUR/JPY",
@@ -1455,8 +1455,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 22/100 (currency futures: EUR 2/100, JPY 57/100) as of 2026-12-16",
-          "cot_index": 22.4
+          "text": "funds not extreme vs their last 3 years, index 19/100 (currency futures: EUR 1/100, JPY 63/100) as of 2026-12-21",
+          "cot_index": 19.0
         }
       ],
       "warnings": [],
@@ -1468,7 +1468,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1846,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "GBPJPY": {
       "name": "GBP/JPY",
@@ -1490,8 +1490,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 31/100 (currency futures: GBP 18/100, JPY 57/100) as of 2026-12-16",
-          "cot_index": 30.6
+          "text": "funds not extreme vs their last 3 years, index 24/100 (currency futures: GBP 11/100, JPY 63/100) as of 2026-12-21",
+          "cot_index": 23.9
         }
       ],
       "warnings": [],
@@ -1503,7 +1503,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1846,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "AUDJPY": {
       "name": "AUD/JPY",
@@ -1530,8 +1530,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 50/100 (currency futures: AUD 56/100, JPY 57/100) as of 2026-12-16",
-          "cot_index": 49.8
+          "text": "funds not extreme vs their last 3 years, index 47/100 (currency futures: AUD 57/100, JPY 63/100) as of 2026-12-21",
+          "cot_index": 47.1
         }
       ],
       "warnings": [],
@@ -1543,7 +1543,7 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1846,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "EURCHF": {
       "name": "EUR/CHF",
@@ -1565,8 +1565,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 32/100 (currency futures: EUR 2/100, CHF 37/100) as of 2026-12-16",
-          "cot_index": 32.3
+          "text": "funds not extreme vs their last 3 years, index 33/100 (currency futures: EUR 1/100, CHF 36/100) as of 2026-12-21",
+          "cot_index": 32.8
         }
       ],
       "warnings": [],
@@ -1578,7 +1578,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.1212,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "EURAUD": {
       "name": "EUR/AUD",
@@ -1605,8 +1605,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 23/100 (currency futures: EUR 2/100, AUD 56/100) as of 2026-12-16",
-          "cot_index": 22.6
+          "text": "funds not extreme vs their last 3 years, index 22/100 (currency futures: EUR 1/100, AUD 57/100) as of 2026-12-21",
+          "cot_index": 21.9
         }
       ],
       "warnings": [],
@@ -1618,7 +1618,7 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 649.3717,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "GBPCHF": {
       "name": "GBP/CHF",
@@ -1640,8 +1640,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 40/100 (currency futures: GBP 18/100, CHF 37/100) as of 2026-12-16",
-          "cot_index": 40.5
+          "text": "funds not extreme vs their last 3 years, index 38/100 (currency futures: GBP 11/100, CHF 36/100) as of 2026-12-21",
+          "cot_index": 37.7
         }
       ],
       "warnings": [],
@@ -1653,7 +1653,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.1212,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "CADJPY": {
       "name": "CAD/JPY",
@@ -1680,8 +1680,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 47/100 (currency futures: CAD 51/100, JPY 57/100) as of 2026-12-16",
-          "cot_index": 46.9
+          "text": "funds not extreme vs their last 3 years, index 46/100 (currency futures: CAD 55/100, JPY 63/100) as of 2026-12-21",
+          "cot_index": 46.1
         }
       ],
       "warnings": [],
@@ -1693,7 +1693,7 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1846,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "USDZAR": {
       "name": "USD/ZAR",
@@ -1720,8 +1720,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 36/100 (currency futures: ZAR 64/100) as of 2026-12-16",
-          "cot_index": 36.0
+          "text": "funds not extreme vs their last 3 years, index 34/100 (currency futures: ZAR 66/100) as of 2026-12-21",
+          "cot_index": 33.5
         }
       ],
       "warnings": [],
@@ -1733,7 +1733,7 @@
       "decimals": 4,
       "clues": 4,
       "usd_per_point": 56.4637,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "USDMXN": {
       "name": "USD/MXN",
@@ -1755,8 +1755,8 @@
         {
           "name": "Funds",
           "score": 0,
-          "text": "funds not extreme vs their last 3 years, index 72/100 (currency futures: MXN 28/100) as of 2026-12-16",
-          "cot_index": 71.7
+          "text": "funds not extreme vs their last 3 years, index 80/100 (currency futures: MXN 20/100) as of 2026-12-21",
+          "cot_index": 79.8
         }
       ],
       "warnings": [],
@@ -1768,7 +1768,7 @@
       "decimals": 4,
       "clues": 3,
       "usd_per_point": 50.1467,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     },
     "USDNGN": {
       "name": "USD/NGN",
@@ -1802,7 +1802,7 @@
       "decimals": 2,
       "clues": 3,
       "usd_per_point": 0.7171,
-      "updated_utc": "2026-12-23T17:54:55Z"
+      "updated_utc": "2026-12-23T22:58:36Z"
     }
   }
 }

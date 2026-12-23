@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798047932,
+  "last_bar_ts": 1798063198,
   "symbol": "ES=F",
   "interval": "5m",
   "market": "ES",
@@ -564,10 +564,15 @@
           "stop": 7377.9962,
           "target": 7445.5076,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 7400.75,
           "entry_utc": "2026-12-23T17:05:00Z",
-          "bars": 10
+          "bars": 48,
+          "exit": 7445.5076,
+          "exit_utc": "2026-12-23T20:55:00Z",
+          "how": "target",
+          "r": 1.967,
+          "usd_per_micro": 223.79
         }
       ],
       "skipped": {
@@ -576,14 +581,14 @@
     }
   },
   "setup": {
-    "last_close": 7413.75,
-    "last_candle_utc": "2026-12-23T17:45:32Z",
-    "long": "pullback reached (extreme 7413.500) - waiting for a small swing to form",
+    "last_close": 7453.25,
+    "last_candle_utc": "2026-12-23T21:59:58Z",
+    "long": "indication at 7429.000 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T17:45:32Z",
-  "updated_utc": "2026-12-23T17:54:55Z",
+  "last_candle_utc": "2026-12-23T21:59:58Z",
+  "updated_utc": "2026-12-23T22:58:36Z",
   "stats": {
     "filtered": {
       "closed": 9,
@@ -639,17 +644,17 @@
       ]
     },
     "all": {
-      "closed": 21,
-      "open": 1,
+      "closed": 22,
+      "open": 0,
       "skipped": {
         "already in a trade": 10
       },
-      "win_rate": 38.1,
-      "avg_r": -0.002,
-      "total_r": -0.05,
+      "win_rate": 40.9,
+      "avg_r": 0.087,
+      "total_r": 1.92,
       "max_dd_r": 6.24,
-      "profit_factor": 1.0,
-      "usd_per_micro": 77.81,
+      "profit_factor": 1.13,
+      "usd_per_micro": 301.6,
       "curve": [
         [
           "2026-12-10T15:20:00Z",
@@ -734,6 +739,10 @@
         [
           "2026-12-22T20:55:00Z",
           -0.046
+        ],
+        [
+          "2026-12-23T20:55:00Z",
+          1.921
         ]
       ]
     }

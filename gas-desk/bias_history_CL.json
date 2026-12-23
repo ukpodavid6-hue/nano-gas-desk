@@ -228,5 +228,10 @@
     "generated_utc": "2026-12-23T17:54:55Z",
     "bias": "none",
     "score": -1
+  },
+  {
+    "generated_utc": "2026-12-23T22:58:36Z",
+    "bias": "short",
+    "score": -2
   }
 ]

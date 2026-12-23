@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798047331,
+  "last_bar_ts": 1798050595,
   "symbol": "CC=F",
   "interval": "5m",
   "market": "CC",
@@ -150,7 +150,7 @@
           "status": "open",
           "entry": 5781.0,
           "entry_utc": "2026-12-23T13:30:00Z",
-          "bars": 51
+          "bars": 62
         }
       ],
       "skipped": {
@@ -159,14 +159,14 @@
     }
   },
   "setup": {
-    "last_close": 5736.0,
-    "last_candle_utc": "2026-12-23T17:35:31Z",
+    "last_close": 5743.0,
+    "last_candle_utc": "2026-12-23T18:29:55Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T17:35:31Z",
-  "updated_utc": "2026-12-23T17:54:55Z",
+  "last_candle_utc": "2026-12-23T18:29:55Z",
+  "updated_utc": "2026-12-23T22:58:36Z",
   "stats": {
     "filtered": {
       "closed": 0,

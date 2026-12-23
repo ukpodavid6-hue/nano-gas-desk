@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798048200,
+  "last_bar_ts": 1798066500,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
@@ -328,10 +328,15 @@
           "stop": 206.4542,
           "target": 205.7245,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 206.21600341796875,
           "entry_utc": "2026-12-23T17:30:00Z",
-          "bars": 5
+          "bars": 55,
+          "exit": 205.7245,
+          "exit_utc": "2026-12-23T22:00:00Z",
+          "how": "target",
+          "r": 2.063,
+          "usd_per_micro": 3.04
         }
       ],
       "skipped": {
@@ -340,14 +345,14 @@
     }
   },
   "setup": {
-    "last_close": 206.11500549316406,
-    "last_candle_utc": "2026-12-23T17:50:00Z",
+    "last_close": 206.20899963378906,
+    "last_candle_utc": "2026-12-23T22:55:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 206.448) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T17:50:00Z",
-  "updated_utc": "2026-12-23T17:54:55Z",
+  "last_candle_utc": "2026-12-23T22:55:00Z",
+  "updated_utc": "2026-12-23T22:58:36Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -358,17 +363,17 @@
       }
     },
     "all": {
-      "closed": 17,
-      "open": 1,
+      "closed": 18,
+      "open": 0,
       "skipped": {
         "already in a trade": 15
       },
-      "win_rate": 29.4,
-      "avg_r": -0.125,
-      "total_r": -2.12,
+      "win_rate": 33.3,
+      "avg_r": -0.003,
+      "total_r": -0.06,
       "max_dd_r": 6.02,
-      "profit_factor": 0.82,
-      "usd_per_micro": -2.39,
+      "profit_factor": 1.0,
+      "usd_per_micro": 0.65,
       "curve": [
         [
           "2026-12-11T14:55:00Z",
@@ -437,6 +442,10 @@
         [
           "2026-12-23T15:20:00Z",
           -2.123
+        ],
+        [
+          "2026-12-23T22:00:00Z",
+          -0.06
         ]
       ]
     }

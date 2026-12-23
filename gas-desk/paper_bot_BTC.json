@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798047931,
+  "last_bar_ts": 1798066196,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -312,6 +312,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -44.91
+        },
+        {
+          "id": 18,
+          "side": "short",
+          "signal_utc": "2026-12-23T21:10:00Z",
+          "signal_price": 47145.0,
+          "stop": 47580.0051,
+          "target": 46274.9897,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 47150.0,
+          "entry_utc": "2026-12-23T21:15:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -752,6 +765,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -32.65
+        },
+        {
+          "id": 25,
+          "side": "short",
+          "signal_utc": "2026-12-23T21:10:00Z",
+          "signal_price": 47145.0,
+          "stop": 47580.0051,
+          "target": 46274.9897,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 47150.0,
+          "entry_utc": "2026-12-23T21:15:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -760,18 +786,18 @@
     }
   },
   "setup": {
-    "last_close": 47180.0,
-    "last_candle_utc": "2026-12-23T17:45:31Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 47255.000) - continuation if a candle closes below 46920.000",
+    "last_close": 47195.0,
+    "last_candle_utc": "2026-12-23T22:49:56Z",
+    "long": "pullback reached (extreme 47065.000) - continuation if a candle closes above 47420.000",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T17:45:31Z",
-  "updated_utc": "2026-12-23T17:54:55Z",
+  "last_candle_utc": "2026-12-23T22:49:56Z",
+  "updated_utc": "2026-12-23T22:58:36Z",
   "stats": {
     "filtered": {
       "closed": 17,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 8,
         "against the desk's call": 13
@@ -855,7 +881,7 @@
     },
     "all": {
       "closed": 24,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 14
       },
