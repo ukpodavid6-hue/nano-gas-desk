@@ -7284,65 +7284,71 @@
       "forecast": false
     },
     "2026-12-22": {
-      "hdd": 17.69,
-      "cdd": 0.27,
-      "tdd": 17.96,
-      "forecast": true
+      "hdd": 17.63,
+      "cdd": 0.29,
+      "tdd": 17.92,
+      "forecast": false
     },
     "2026-12-23": {
-      "hdd": 17.32,
+      "hdd": 17.02,
       "cdd": 0.0,
-      "tdd": 17.32,
+      "tdd": 17.02,
       "forecast": true
     },
     "2026-12-24": {
-      "hdd": 20.67,
+      "hdd": 20.87,
       "cdd": 0.0,
-      "tdd": 20.67,
+      "tdd": 20.87,
       "forecast": true
     },
     "2026-12-25": {
-      "hdd": 23.79,
+      "hdd": 25.09,
       "cdd": 0.0,
-      "tdd": 23.79,
+      "tdd": 25.09,
       "forecast": true
     },
     "2026-12-26": {
-      "hdd": 19.63,
+      "hdd": 19.99,
       "cdd": 0.0,
-      "tdd": 19.63,
+      "tdd": 19.99,
       "forecast": true
     },
     "2026-12-27": {
-      "hdd": 19.49,
+      "hdd": 20.03,
       "cdd": 0.0,
-      "tdd": 19.49,
+      "tdd": 20.03,
       "forecast": true
     },
     "2026-12-28": {
-      "hdd": 21.77,
+      "hdd": 20.81,
       "cdd": 0.0,
-      "tdd": 21.77,
+      "tdd": 20.81,
       "forecast": true
     },
     "2026-12-29": {
-      "hdd": 25.51,
+      "hdd": 23.17,
       "cdd": 0.0,
-      "tdd": 25.51,
+      "tdd": 23.17,
       "forecast": true
     },
     "2026-12-30": {
-      "hdd": 25.84,
+      "hdd": 25.05,
       "cdd": 0.0,
-      "tdd": 25.84,
+      "tdd": 25.05,
       "forecast": true
     },
     "2026-12-31": {
-      "hdd": 24.47,
+      "hdd": 23.33,
       "cdd": 0.0,
-      "tdd": 24.47,
+      "tdd": 23.33,
+      "forecast": true
+    },
+    "2027-01-01": {
+      "hdd": 21.4,
+      "cdd": 0.0,
+      "tdd": 21.4,
       "forecast": true
     }
   },
-  "updated_utc": "2026-12-23T03:40:11Z"
+  "updated_utc": "2026-12-23T17:54:55Z"
 }

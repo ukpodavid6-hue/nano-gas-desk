@@ -1,28 +1,28 @@
 {
   "latest": {
-    "week_ending": "2026-12-11",
-    "release_date": "2026-Dec-17 00:00:00",
-    "level_bcf": 3756.0,
-    "net_change_bcf": -55.0,
-    "year_ago_bcf": 3603.0,
-    "five_year_avg_bcf": 3537.0,
+    "week_ending": "2026-12-18",
+    "release_date": "2026-Dec-23 00:00:00",
+    "level_bcf": 3655.0,
+    "net_change_bcf": -101.0,
+    "year_ago_bcf": 3437.0,
+    "five_year_avg_bcf": 3428.0,
     "five_year_label": "5-year (2021-25) average",
-    "vs_5yr_bcf": 219.0,
-    "vs_5yr_pct": 6.2,
-    "vs_year_ago_bcf": 153.0,
-    "vs_year_ago_pct": 4.2,
+    "vs_5yr_bcf": 227.0,
+    "vs_5yr_pct": 6.6,
+    "vs_year_ago_bcf": 218.0,
+    "vs_year_ago_pct": 6.3,
     "vs_our_forecast": {
-      "forecast": -28.5,
-      "miss": -26.5,
-      "threshold": 16.4
+      "forecast": -71.7,
+      "miss": -29.3,
+      "threshold": 16.5
     },
-    "fetched_utc": "2026-12-23T10:57:17Z",
-    "signal": "lean bearish",
-    "score": -1,
+    "fetched_utc": "2026-12-23T17:54:55Z",
+    "signal": "neutral",
+    "score": 0,
     "reasons": [
-      "26 bcf LESS gas than our forecast (-28 expected): bullish surprise",
-      "storage +6.2% ABOVE the 5-year average: plenty of gas, heavy",
-      "vs-average balance rose +50 bcf this week: loosening (bearish turn)"
+      "29 bcf LESS gas than our forecast (-72 expected): bullish surprise",
+      "storage +6.6% ABOVE the 5-year average: plenty of gas, heavy",
+      "vs-average balance about unchanged (+8 bcf)"
     ],
     "next_release_utc": "2026-12-24T15:30:00Z"
   },
@@ -50,6 +50,14 @@
       "five_year_avg_bcf": 3537.0,
       "vs_5yr_bcf": 219.0,
       "vs_5yr_pct": 6.2
+    },
+    {
+      "week_ending": "2026-12-18",
+      "level_bcf": 3655.0,
+      "net_change_bcf": -101.0,
+      "five_year_avg_bcf": 3428.0,
+      "vs_5yr_bcf": 227.0,
+      "vs_5yr_pct": 6.6
     }
   ]
 }
