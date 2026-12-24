@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798081678,
+  "last_bar_ts": 1798088100,
   "symbol": "ZM=F",
   "interval": "5m",
   "market": "ZM",
@@ -63,7 +63,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 17,
+        "desk said stand down": 18,
         "against the desk's call": 3,
         "already in a trade": 1
       }
@@ -369,29 +369,29 @@
           "status": "open",
           "entry": 345.1000061035156,
           "entry_utc": "2026-12-23T16:50:00Z",
-          "bars": 59
+          "bars": 79
         }
       ],
       "skipped": {
-        "already in a trade": 7
+        "already in a trade": 8
       }
     }
   },
   "setup": {
     "last_close": 347.0,
-    "last_candle_utc": "2026-12-24T03:07:58Z",
-    "long": "pullback reached (extreme 346.900) - waiting for a small swing to form",
+    "last_candle_utc": "2026-12-24T04:55:00Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T03:07:58Z",
-  "updated_utc": "2026-12-24T03:17:27Z",
+  "last_candle_utc": "2026-12-24T04:55:00Z",
+  "updated_utc": "2026-12-24T10:57:01Z",
   "stats": {
     "filtered": {
       "closed": 3,
       "open": 0,
       "skipped": {
-        "desk said stand down": 17,
+        "desk said stand down": 18,
         "against the desk's call": 3,
         "already in a trade": 1
       },
@@ -420,7 +420,7 @@
       "closed": 16,
       "open": 1,
       "skipped": {
-        "already in a trade": 7
+        "already in a trade": 8
       },
       "win_rate": 37.5,
       "avg_r": 0.023,

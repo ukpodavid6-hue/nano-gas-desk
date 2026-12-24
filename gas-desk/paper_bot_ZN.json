@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798081677,
+  "last_bar_ts": 1798088100,
   "symbol": "ZN=F",
   "interval": "5m",
   "market": "ZN",
@@ -405,7 +405,7 @@
           "status": "open",
           "entry": 106.0,
           "entry_utc": "2026-12-24T02:45:00Z",
-          "bars": 6
+          "bars": 28
         }
       ],
       "skipped": {
@@ -414,14 +414,14 @@
     }
   },
   "setup": {
-    "last_close": 105.96875,
-    "last_candle_utc": "2026-12-24T03:07:57Z",
-    "long": "pullback reached (extreme 105.953) - waiting for a small swing to form",
+    "last_close": 105.984375,
+    "last_candle_utc": "2026-12-24T04:55:00Z",
+    "long": "pullback reached (extreme 105.938) - continuation if a candle closes above 106.000",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T03:07:57Z",
-  "updated_utc": "2026-12-24T03:17:27Z",
+  "last_candle_utc": "2026-12-24T04:55:00Z",
+  "updated_utc": "2026-12-24T10:57:01Z",
   "stats": {
     "filtered": {
       "closed": 4,

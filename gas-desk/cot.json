@@ -1,28 +1,24 @@
 {
   "latest": {
-    "report_date": "2026-12-16",
+    "report_date": "2026-12-21",
     "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE",
-    "mm_long": 148662.0,
-    "mm_short": 387347.0,
-    "net": -238685.0,
-    "net_change": 6257.0,
-    "open_interest": 1511518.0,
-    "cot_index": 5.1,
+    "mm_long": 156456.0,
+    "mm_short": 368042.0,
+    "net": -211586.0,
+    "net_change": 27099.0,
+    "open_interest": 1493902.0,
+    "cot_index": 12.5,
     "weeks_in_index": 156,
     "range_low": -257478.0,
     "range_high": 108350.0,
     "crowding": "crowded short",
     "notes": [
       "funds are near their most SHORT in 156 weeks: selling late is risky, a cold snap can squeeze it",
-      "funds added 6,257 contracts net this week"
+      "funds added 27,099 contracts net this week"
     ],
-    "fetched_utc": "2026-12-23T17:54:55Z"
+    "fetched_utc": "2026-12-24T10:57:01Z"
   },
   "history": [
-    {
-      "date": "2024-01-02",
-      "net": -78490.0
-    },
     {
       "date": "2024-01-09",
       "net": -44055.0
@@ -642,6 +638,10 @@
     {
       "date": "2026-12-16",
       "net": -238685.0
+    },
+    {
+      "date": "2026-12-21",
+      "net": -211586.0
     }
   ]
 }
