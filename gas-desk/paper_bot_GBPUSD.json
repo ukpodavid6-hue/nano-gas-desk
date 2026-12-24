@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798134300,
+  "last_bar_ts": 1798150200,
   "symbol": "GBPUSD=X",
   "interval": "5m",
   "market": "GBPUSD",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 44
+        "desk said stand down": 45
       }
     },
     "all": {
@@ -498,6 +498,19 @@
           "how": "target",
           "r": 2.158,
           "usd_per_micro": 1.78
+        },
+        {
+          "id": 28,
+          "side": "long",
+          "signal_utc": "2026-12-24T22:05:00Z",
+          "signal_price": 1.2798,
+          "stop": 1.2788,
+          "target": 1.2819,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 1.2798033952713013,
+          "entry_utc": "2026-12-24T22:10:00Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -506,25 +519,36 @@
     }
   },
   "setup": {
-    "last_close": 1.2800490856170654,
-    "last_candle_utc": "2026-12-24T17:45:00Z",
-    "long": "indication at 1.279 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
-    "idea": null
+    "last_close": 1.2798033952713013,
+    "last_candle_utc": "2026-12-24T22:10:00Z",
+    "long": "pullback reached (extreme 1.280) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 1.280) - continuation if a candle closes below 1.279",
+    "idea": {
+      "side": "long",
+      "entry": 1.2798033952713013,
+      "stop": 1.2787628200013954,
+      "target": 1.281884545811113,
+      "signal_utc": "2026-12-24T22:05:00Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 1.04,
+      "micro": "micro lot (1,000 GBP)"
+    }
   },
-  "last_candle_utc": "2026-12-24T17:45:00Z",
-  "updated_utc": "2026-12-24T17:46:52Z",
+  "last_candle_utc": "2026-12-24T22:10:00Z",
+  "updated_utc": "2026-12-24T22:13:51Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 44
+        "desk said stand down": 45
       }
     },
     "all": {
       "closed": 27,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 17
       },

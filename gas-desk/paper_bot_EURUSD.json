@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1798134300,
+  "last_bar_ts": 1798150200,
   "symbol": "EURUSD=X",
   "interval": "5m",
   "market": "EURUSD",
@@ -132,6 +132,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.47
+        },
+        {
+          "id": 8,
+          "side": "short",
+          "signal_utc": "2026-12-24T22:05:00Z",
+          "signal_price": 1.07,
+          "stop": 1.071,
+          "target": 1.0679,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 1.0699764490127563,
+          "entry_utc": "2026-12-24T22:10:00Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -519,6 +532,19 @@
           "how": "target",
           "r": 2.436,
           "usd_per_micro": 2.48
+        },
+        {
+          "id": 22,
+          "side": "short",
+          "signal_utc": "2026-12-24T22:05:00Z",
+          "signal_price": 1.07,
+          "stop": 1.071,
+          "target": 1.0679,
+          "desk_call": "short",
+          "status": "open",
+          "entry": 1.0699764490127563,
+          "entry_utc": "2026-12-24T22:10:00Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -527,18 +553,29 @@
     }
   },
   "setup": {
-    "last_close": 1.0714668035507202,
-    "last_candle_utc": "2026-12-24T17:45:00Z",
+    "last_close": 1.0699764490127563,
+    "last_candle_utc": "2026-12-24T22:10:00Z",
     "long": "indication at 1.069 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
-    "idea": null
+    "short": "indication at 1.070 - waiting for the pullback",
+    "idea": {
+      "side": "short",
+      "entry": 1.0699764490127563,
+      "stop": 1.0710386979307298,
+      "target": 1.0678519511768094,
+      "signal_utc": "2026-12-24T22:05:00Z",
+      "desk_call": "short",
+      "agrees": true,
+      "near_event": false,
+      "risk_per_micro_usd": 1.06,
+      "micro": "micro lot (1,000 EUR)"
+    }
   },
-  "last_candle_utc": "2026-12-24T17:45:00Z",
-  "updated_utc": "2026-12-24T17:46:52Z",
+  "last_candle_utc": "2026-12-24T22:10:00Z",
+  "updated_utc": "2026-12-24T22:13:51Z",
   "stats": {
     "filtered": {
       "closed": 7,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "against the desk's call": 7,
         "desk said stand down": 20,
@@ -583,7 +620,7 @@
     },
     "all": {
       "closed": 21,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 14
       },

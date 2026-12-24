@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798134300,
+  "last_bar_ts": 1798150200,
   "symbol": "EURCHF=X",
   "interval": "5m",
   "market": "EURCHF",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 23
+        "desk said stand down": 24
       }
     },
     "all": {
@@ -186,36 +186,36 @@
           "status": "open",
           "entry": 0.9240599870681763,
           "entry_utc": "2026-12-24T09:45:00Z",
-          "bars": 97
+          "bars": 150
         }
       ],
       "skipped": {
-        "already in a trade": 13
+        "already in a trade": 14
       }
     }
   },
   "setup": {
-    "last_close": 0.92330002784729,
-    "last_candle_utc": "2026-12-24T17:45:00Z",
-    "long": "pullback reached (extreme 0.923) - continuation if a candle closes above 0.924",
+    "last_close": 0.9231600165367126,
+    "last_candle_utc": "2026-12-24T22:10:00Z",
+    "long": "waiting for a bullish indication",
     "short": "pullback reached (extreme 0.924) - continuation if a candle closes below 0.923",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T17:45:00Z",
-  "updated_utc": "2026-12-24T17:46:52Z",
+  "last_candle_utc": "2026-12-24T22:10:00Z",
+  "updated_utc": "2026-12-24T22:13:51Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 23
+        "desk said stand down": 24
       }
     },
     "all": {
       "closed": 9,
       "open": 1,
       "skipped": {
-        "already in a trade": 13
+        "already in a trade": 14
       },
       "win_rate": 44.4,
       "avg_r": 0.007,

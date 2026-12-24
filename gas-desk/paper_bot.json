@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1798133885,
+  "last_bar_ts": 1798135200,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -831,7 +831,7 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-24T17:38:05Z",
+  "last_candle_utc": "2026-12-24T18:00:00Z",
   "stats": {
     "filtered": {
       "closed": 16,
@@ -1047,11 +1047,11 @@
     }
   },
   "setup": {
-    "last_close": 3.121999979019165,
-    "last_candle_utc": "2026-12-24T17:38:05Z",
+    "last_close": 3.121000051498413,
+    "last_candle_utc": "2026-12-24T18:00:00Z",
     "long": "indication at 3.093 - waiting for the pullback",
     "short": "indication at 3.142 - waiting for the pullback",
     "idea": null
   },
-  "updated_utc": "2026-12-24T17:46:52Z"
+  "updated_utc": "2026-12-24T22:13:51Z"
 }
