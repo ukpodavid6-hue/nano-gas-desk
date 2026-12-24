@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798061998,
+  "last_bar_ts": 1798080729,
   "symbol": "USDNGN=X",
   "interval": "5m",
   "market": "USDNGN",
@@ -37,13 +37,13 @@
   },
   "setup": {
     "last_close": 1397.5,
-    "last_candle_utc": "2026-12-23T21:39:58Z",
-    "long": "pullback reached (extreme 1397.500) - continuation if a candle closes above 1398.280",
-    "short": "waiting for a bearish indication",
+    "last_candle_utc": "2026-12-24T02:52:09Z",
+    "long": "pullback reached (extreme 1395.000) - continuation if a candle closes above 1398.280",
+    "short": "pullback reached (extreme 1397.500) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-23T21:39:58Z",
-  "updated_utc": "2026-12-23T22:58:36Z",
+  "last_candle_utc": "2026-12-24T02:52:09Z",
+  "updated_utc": "2026-12-24T03:17:27Z",
   "stats": {
     "filtered": {
       "closed": 0,
