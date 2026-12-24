@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798109700,
+  "last_bar_ts": 1798134300,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -227,7 +227,7 @@
       "skipped": {
         "against the desk's call": 7,
         "already in a trade": 6,
-        "desk said stand down": 18
+        "desk said stand down": 19
       }
     },
     "all": {
@@ -681,6 +681,24 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.97
+        },
+        {
+          "id": 26,
+          "side": "short",
+          "signal_utc": "2026-12-24T11:20:00Z",
+          "signal_price": 105.478,
+          "stop": 105.5763,
+          "target": 105.2814,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 105.47899627685547,
+          "entry_utc": "2026-12-24T11:25:00Z",
+          "bars": 25,
+          "exit": 105.5763,
+          "exit_utc": "2026-12-24T13:25:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.6
         }
       ],
       "skipped": {
@@ -689,14 +707,14 @@
     }
   },
   "setup": {
-    "last_close": 105.5199966430664,
-    "last_candle_utc": "2026-12-24T10:55:00Z",
-    "long": "indication at 105.351 - waiting for the pullback",
-    "short": "pullback reached (extreme 105.545) - continuation if a candle closes below 105.469",
+    "last_close": 105.53099822998047,
+    "last_candle_utc": "2026-12-24T17:45:00Z",
+    "long": "pullback reached (extreme 105.515) - continuation if a candle closes above 105.602",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T10:55:00Z",
-  "updated_utc": "2026-12-24T10:57:01Z",
+  "last_candle_utc": "2026-12-24T17:45:00Z",
+  "updated_utc": "2026-12-24T17:46:52Z",
   "stats": {
     "filtered": {
       "closed": 12,
@@ -704,7 +722,7 @@
       "skipped": {
         "against the desk's call": 7,
         "already in a trade": 6,
-        "desk said stand down": 18
+        "desk said stand down": 19
       },
       "win_rate": 41.7,
       "avg_r": 0.252,
@@ -764,17 +782,17 @@
       ]
     },
     "all": {
-      "closed": 25,
+      "closed": 26,
       "open": 0,
       "skipped": {
         "already in a trade": 18
       },
-      "win_rate": 20.0,
-      "avg_r": -0.438,
-      "total_r": -10.94,
-      "max_dd_r": 13.88,
-      "profit_factor": 0.45,
-      "usd_per_micro": -13.13,
+      "win_rate": 19.2,
+      "avg_r": -0.459,
+      "total_r": -11.94,
+      "max_dd_r": 14.88,
+      "profit_factor": 0.43,
+      "usd_per_micro": -13.73,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -875,6 +893,10 @@
         [
           "2026-12-23T16:10:00Z",
           -10.939
+        ],
+        [
+          "2026-12-24T13:25:00Z",
+          -11.939
         ]
       ]
     }

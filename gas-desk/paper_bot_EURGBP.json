@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798109700,
+  "last_bar_ts": 1798134300,
   "symbol": "EURGBP=X",
   "interval": "5m",
   "market": "EURGBP",
@@ -345,10 +345,15 @@
           "stop": 0.8373,
           "target": 0.836,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 0.836929976940155,
           "entry_utc": "2026-12-24T01:35:00Z",
-          "bars": 113
+          "bars": 139,
+          "exit": 0.8373,
+          "exit_utc": "2026-12-24T13:05:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.47
         }
       ],
       "skipped": {
@@ -357,14 +362,14 @@
     }
   },
   "setup": {
-    "last_close": 0.8363900184631348,
-    "last_candle_utc": "2026-12-24T10:55:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 0.837) - waiting for a small swing to form",
+    "last_close": 0.8367499709129333,
+    "last_candle_utc": "2026-12-24T17:45:00Z",
+    "long": "pullback reached (extreme 0.836) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 0.837) - continuation if a candle closes below 0.836",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T10:55:00Z",
-  "updated_utc": "2026-12-24T10:57:01Z",
+  "last_candle_utc": "2026-12-24T17:45:00Z",
+  "updated_utc": "2026-12-24T17:46:52Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -374,17 +379,17 @@
       }
     },
     "all": {
-      "closed": 18,
-      "open": 1,
+      "closed": 19,
+      "open": 0,
       "skipped": {
         "already in a trade": 17
       },
-      "win_rate": 33.3,
-      "avg_r": 0.041,
-      "total_r": 0.74,
+      "win_rate": 31.6,
+      "avg_r": -0.014,
+      "total_r": -0.26,
       "max_dd_r": 5.0,
-      "profit_factor": 1.07,
-      "usd_per_micro": -2.16,
+      "profit_factor": 0.98,
+      "usd_per_micro": -2.63,
       "curve": [
         [
           "2026-12-10T07:55:00Z",
@@ -457,6 +462,10 @@
         [
           "2026-12-23T22:25:00Z",
           0.743
+        ],
+        [
+          "2026-12-24T13:05:00Z",
+          -0.257
         ]
       ]
     }

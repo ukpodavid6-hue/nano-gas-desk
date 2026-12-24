@@ -16,7 +16,7 @@
       "miss": -29.3,
       "threshold": 16.5
     },
-    "fetched_utc": "2026-12-24T10:57:01Z",
+    "fetched_utc": "2026-12-24T17:46:52Z",
     "signal": "neutral",
     "score": 0,
     "reasons": [
@@ -24,7 +24,7 @@
       "storage +6.6% ABOVE the 5-year average: plenty of gas, heavy",
       "vs-average balance about unchanged (+8 bcf)"
     ],
-    "next_release_utc": "2026-12-24T15:30:00Z"
+    "next_release_utc": "2026-12-31T15:30:00Z"
   },
   "history": [
     {

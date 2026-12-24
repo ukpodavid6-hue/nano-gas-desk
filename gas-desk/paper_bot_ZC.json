@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1798088100,
+  "last_bar_ts": 1798133869,
   "symbol": "ZC=F",
   "interval": "5m",
   "market": "ZC",
@@ -99,7 +99,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 2,
+        "desk said stand down": 4,
         "already in a trade": 11,
         "against the desk's call": 4
       }
@@ -285,28 +285,41 @@
           "how": "target",
           "r": 2.0,
           "usd_per_micro": 48.13
+        },
+        {
+          "id": 11,
+          "side": "long",
+          "signal_utc": "2026-12-24T14:35:00Z",
+          "signal_price": 448.25,
+          "stop": 445.6674,
+          "target": 453.4153,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 448.0,
+          "entry_utc": "2026-12-24T14:40:00Z",
+          "bars": 37
         }
       ],
       "skipped": {
-        "already in a trade": 12
+        "already in a trade": 13
       }
     }
   },
   "setup": {
-    "last_close": 448.0,
-    "last_candle_utc": "2026-12-24T04:55:00Z",
-    "long": "pullback reached (extreme 447.500) - continuation if a candle closes above 448.000",
+    "last_close": 447.5,
+    "last_candle_utc": "2026-12-24T17:37:49Z",
+    "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T04:55:00Z",
-  "updated_utc": "2026-12-24T10:57:01Z",
+  "last_candle_utc": "2026-12-24T17:37:49Z",
+  "updated_utc": "2026-12-24T17:46:52Z",
   "stats": {
     "filtered": {
       "closed": 5,
       "open": 0,
       "skipped": {
-        "desk said stand down": 2,
+        "desk said stand down": 4,
         "already in a trade": 11,
         "against the desk's call": 4
       },
@@ -341,9 +354,9 @@
     },
     "all": {
       "closed": 10,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 12
+        "already in a trade": 13
       },
       "win_rate": 40.0,
       "avg_r": 0.052,

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1798109700,
+  "last_bar_ts": 1798134300,
   "symbol": "EURUSD=X",
   "interval": "5m",
   "market": "EURUSD",
@@ -510,10 +510,15 @@
           "stop": 1.0677,
           "target": 1.0712,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 1.0687185525894165,
           "entry_utc": "2026-12-24T10:35:00Z",
-          "bars": 5
+          "bars": 49,
+          "exit": 1.0712,
+          "exit_utc": "2026-12-24T14:35:00Z",
+          "how": "target",
+          "r": 2.436,
+          "usd_per_micro": 2.48
         }
       ],
       "skipped": {
@@ -522,14 +527,14 @@
     }
   },
   "setup": {
-    "last_close": 1.0688328742980957,
-    "last_candle_utc": "2026-12-24T10:55:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 1.069) - continuation if a candle closes below 1.068",
+    "last_close": 1.0714668035507202,
+    "last_candle_utc": "2026-12-24T17:45:00Z",
+    "long": "indication at 1.069 - waiting for the pullback",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T10:55:00Z",
-  "updated_utc": "2026-12-24T10:57:01Z",
+  "last_candle_utc": "2026-12-24T17:45:00Z",
+  "updated_utc": "2026-12-24T17:46:52Z",
   "stats": {
     "filtered": {
       "closed": 7,
@@ -577,17 +582,17 @@
       ]
     },
     "all": {
-      "closed": 20,
-      "open": 1,
+      "closed": 21,
+      "open": 0,
       "skipped": {
         "already in a trade": 14
       },
-      "win_rate": 30.0,
-      "avg_r": -0.078,
-      "total_r": -1.56,
+      "win_rate": 33.3,
+      "avg_r": 0.042,
+      "total_r": 0.88,
       "max_dd_r": 8.33,
-      "profit_factor": 0.89,
-      "usd_per_micro": -2.86,
+      "profit_factor": 1.06,
+      "usd_per_micro": -0.38,
       "curve": [
         [
           "2026-12-10T00:35:00Z",
@@ -668,6 +673,10 @@
         [
           "2026-12-24T07:05:00Z",
           -1.555
+        ],
+        [
+          "2026-12-24T14:35:00Z",
+          0.881
         ]
       ]
     }

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798109700,
+  "last_bar_ts": 1798134300,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
@@ -42,6 +42,24 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.95
+        },
+        {
+          "id": 3,
+          "side": "long",
+          "signal_utc": "2026-12-24T13:15:00Z",
+          "signal_price": 112.785,
+          "stop": 112.6945,
+          "target": 112.966,
+          "desk_call": "long",
+          "status": "closed",
+          "entry": 112.78399658203125,
+          "entry_utc": "2026-12-24T13:20:00Z",
+          "bars": 16,
+          "exit": 112.966,
+          "exit_utc": "2026-12-24T14:35:00Z",
+          "how": "target",
+          "r": 2.034,
+          "usd_per_micro": 1.13
         }
       ],
       "skipped": {
@@ -402,10 +420,33 @@
           "stop": 112.7028,
           "target": 112.8954,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 112.76599884033203,
           "entry_utc": "2026-12-24T10:15:00Z",
-          "bars": 9
+          "bars": 24,
+          "exit": 112.7028,
+          "exit_utc": "2026-12-24T12:10:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.39
+        },
+        {
+          "id": 21,
+          "side": "long",
+          "signal_utc": "2026-12-24T13:15:00Z",
+          "signal_price": 112.785,
+          "stop": 112.6945,
+          "target": 112.966,
+          "desk_call": "long",
+          "status": "closed",
+          "entry": 112.78399658203125,
+          "entry_utc": "2026-12-24T13:20:00Z",
+          "bars": 16,
+          "exit": 112.966,
+          "exit_utc": "2026-12-24T14:35:00Z",
+          "how": "target",
+          "r": 2.034,
+          "usd_per_micro": 1.13
         }
       ],
       "skipped": {
@@ -414,29 +455,29 @@
     }
   },
   "setup": {
-    "last_close": 112.77400207519531,
-    "last_candle_utc": "2026-12-24T10:55:00Z",
-    "long": "pullback reached (extreme 112.749) - waiting for a small swing to form",
+    "last_close": 112.83100128173828,
+    "last_candle_utc": "2026-12-24T17:45:00Z",
+    "long": "pullback reached (extreme 112.817) - continuation if a candle closes above 112.914",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T10:55:00Z",
-  "updated_utc": "2026-12-24T10:57:01Z",
+  "last_candle_utc": "2026-12-24T17:45:00Z",
+  "updated_utc": "2026-12-24T17:46:52Z",
   "stats": {
     "filtered": {
-      "closed": 2,
+      "closed": 3,
       "open": 0,
       "skipped": {
         "desk said stand down": 35,
         "already in a trade": 1,
         "against the desk's call": 2
       },
-      "win_rate": 0.0,
-      "avg_r": -1.0,
-      "total_r": -2.0,
+      "win_rate": 33.3,
+      "avg_r": 0.011,
+      "total_r": 0.03,
       "max_dd_r": 2.0,
-      "profit_factor": 0.0,
-      "usd_per_micro": -1.61,
+      "profit_factor": 1.02,
+      "usd_per_micro": -0.48,
       "curve": [
         [
           "2026-12-22T22:00:00Z",
@@ -445,21 +486,25 @@
         [
           "2026-12-23T14:45:00Z",
           -2.0
+        ],
+        [
+          "2026-12-24T14:35:00Z",
+          0.034
         ]
       ]
     },
     "all": {
-      "closed": 19,
-      "open": 1,
+      "closed": 21,
+      "open": 0,
       "skipped": {
         "already in a trade": 20
       },
-      "win_rate": 26.3,
-      "avg_r": -0.311,
-      "total_r": -5.91,
+      "win_rate": 28.6,
+      "avg_r": -0.232,
+      "total_r": -4.87,
       "max_dd_r": 10.8,
-      "profit_factor": 0.58,
-      "usd_per_micro": -5.41,
+      "profit_factor": 0.68,
+      "usd_per_micro": -4.67,
       "curve": [
         [
           "2026-12-10T13:30:00Z",
@@ -536,6 +581,14 @@
         [
           "2026-12-23T22:00:00Z",
           -5.908
+        ],
+        [
+          "2026-12-24T12:10:00Z",
+          -6.908
+        ],
+        [
+          "2026-12-24T14:35:00Z",
+          -4.874
         ]
       ]
     }

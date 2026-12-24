@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798109700,
+  "last_bar_ts": 1798134300,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -474,10 +474,15 @@
           "stop": 161.8457,
           "target": 162.0535,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 161.9149932861328,
           "entry_utc": "2026-12-24T07:40:00Z",
-          "bars": 40
+          "bars": 81,
+          "exit": 161.8457,
+          "exit_utc": "2026-12-24T14:20:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.43
         }
       ],
       "skipped": {
@@ -486,14 +491,14 @@
     }
   },
   "setup": {
-    "last_close": 161.94000244140625,
-    "last_candle_utc": "2026-12-24T10:55:00Z",
+    "last_close": 161.86000061035156,
+    "last_candle_utc": "2026-12-24T17:45:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 161.890) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T10:55:00Z",
-  "updated_utc": "2026-12-24T10:57:01Z",
+  "last_candle_utc": "2026-12-24T17:45:00Z",
+  "updated_utc": "2026-12-24T17:46:52Z",
   "stats": {
     "filtered": {
       "closed": 2,
@@ -521,17 +526,17 @@
       ]
     },
     "all": {
-      "closed": 23,
-      "open": 1,
+      "closed": 24,
+      "open": 0,
       "skipped": {
         "already in a trade": 9
       },
-      "win_rate": 21.7,
-      "avg_r": -0.344,
-      "total_r": -7.92,
-      "max_dd_r": 8.76,
-      "profit_factor": 0.56,
-      "usd_per_micro": -7.72,
+      "win_rate": 20.8,
+      "avg_r": -0.372,
+      "total_r": -8.92,
+      "max_dd_r": 8.92,
+      "profit_factor": 0.53,
+      "usd_per_micro": -8.15,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -624,6 +629,10 @@
         [
           "2026-12-24T05:30:00Z",
           -7.918
+        ],
+        [
+          "2026-12-24T14:20:00Z",
+          -8.918
         ]
       ]
     }
