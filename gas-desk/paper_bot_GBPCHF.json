@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798166100,
+  "last_bar_ts": 1798189201,
   "symbol": "GBPCHF=X",
   "interval": "5m",
   "market": "GBPCHF",
@@ -27,7 +27,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 24,
+        "desk said stand down": 25,
         "already in a trade": 3,
         "against the desk's call": 4
       }
@@ -333,29 +333,29 @@
           "status": "open",
           "entry": 1.1019999980926514,
           "entry_utc": "2026-12-25T01:00:00Z",
-          "bars": 20
+          "bars": 73
         }
       ],
       "skipped": {
-        "already in a trade": 15
+        "already in a trade": 16
       }
     }
   },
   "setup": {
-    "last_close": 1.1023999452590942,
-    "last_candle_utc": "2026-12-25T02:35:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 1.103) - continuation if a candle closes below 1.102",
+    "last_close": 1.103600025177002,
+    "last_candle_utc": "2026-12-25T09:00:01Z",
+    "long": "pullback reached (extreme 1.103) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-25T02:35:00Z",
-  "updated_utc": "2026-12-25T02:37:58Z",
+  "last_candle_utc": "2026-12-25T09:00:01Z",
+  "updated_utc": "2026-12-25T09:32:21Z",
   "stats": {
     "filtered": {
       "closed": 1,
       "open": 0,
       "skipped": {
-        "desk said stand down": 24,
+        "desk said stand down": 25,
         "already in a trade": 3,
         "against the desk's call": 4
       },
@@ -376,7 +376,7 @@
       "closed": 16,
       "open": 1,
       "skipped": {
-        "already in a trade": 15
+        "already in a trade": 16
       },
       "win_rate": 25.0,
       "avg_r": -0.231,

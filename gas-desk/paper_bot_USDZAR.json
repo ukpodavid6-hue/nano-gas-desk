@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798157842,
+  "last_bar_ts": 1798189231,
   "symbol": "USDZAR=X",
   "interval": "5m",
   "market": "USDZAR",
@@ -538,14 +538,14 @@
     }
   },
   "setup": {
-    "last_close": 17.73349952697754,
-    "last_candle_utc": "2026-12-25T00:17:22Z",
+    "last_close": 17.733699798583984,
+    "last_candle_utc": "2026-12-25T09:00:31Z",
     "long": "indication at 17.725 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-25T00:17:22Z",
-  "updated_utc": "2026-12-25T02:37:58Z",
+  "last_candle_utc": "2026-12-25T09:00:31Z",
+  "updated_utc": "2026-12-25T09:32:21Z",
   "stats": {
     "filtered": {
       "closed": 9,

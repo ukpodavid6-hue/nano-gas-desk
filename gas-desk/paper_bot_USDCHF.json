@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798166100,
+  "last_bar_ts": 1798185532,
   "symbol": "USDCHF=X",
   "interval": "5m",
   "market": "USDCHF",
@@ -46,7 +46,7 @@
       ],
       "skipped": {
         "desk said stand down": 30,
-        "against the desk's call": 6,
+        "against the desk's call": 7,
         "already in a trade": 2
       }
     },
@@ -357,6 +357,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.83
+        },
+        {
+          "id": 18,
+          "side": "short",
+          "signal_utc": "2026-12-25T07:55:00Z",
+          "signal_price": 0.8611,
+          "stop": 0.8635,
+          "target": 0.8563,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 0.8611000180244446,
+          "entry_utc": "2026-12-25T07:58:52Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -365,21 +378,32 @@
     }
   },
   "setup": {
-    "last_close": 0.8626499772071838,
-    "last_candle_utc": "2026-12-25T02:35:00Z",
+    "last_close": 0.8611000180244446,
+    "last_candle_utc": "2026-12-25T07:58:52Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 0.863) - continuation if a candle closes below 0.862",
-    "idea": null
+    "short": "indication at 0.862 - waiting for the pullback",
+    "idea": {
+      "side": "short",
+      "entry": 0.8611000180244446,
+      "stop": 0.8634867790729992,
+      "target": 0.8563264959273353,
+      "signal_utc": "2026-12-25T07:55:00Z",
+      "desk_call": "long",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 2.76,
+      "micro": "micro lot (1,000 USD)"
+    }
   },
-  "last_candle_utc": "2026-12-25T02:35:00Z",
-  "updated_utc": "2026-12-25T02:37:58Z",
+  "last_candle_utc": "2026-12-25T07:58:52Z",
+  "updated_utc": "2026-12-25T09:32:21Z",
   "stats": {
     "filtered": {
       "closed": 2,
       "open": 0,
       "skipped": {
         "desk said stand down": 30,
-        "against the desk's call": 6,
+        "against the desk's call": 7,
         "already in a trade": 2
       },
       "win_rate": 50.0,
@@ -401,7 +425,7 @@
     },
     "all": {
       "closed": 17,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 23
       },
