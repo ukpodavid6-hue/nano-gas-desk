@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798149596,
+  "last_bar_ts": 1798166100,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -47,7 +47,7 @@
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 2,
-        "against the desk's call": 3
+        "against the desk's call": 4
       }
     },
     "all": {
@@ -501,6 +501,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.38
+        },
+        {
+          "id": 26,
+          "side": "short",
+          "signal_utc": "2026-12-25T02:30:00Z",
+          "signal_price": 161.862,
+          "stop": 161.9555,
+          "target": 161.6751,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 161.89100646972656,
+          "entry_utc": "2026-12-25T02:35:00Z",
+          "bars": 1
         }
       ],
       "skipped": {
@@ -509,14 +522,25 @@
     }
   },
   "setup": {
-    "last_close": 161.95399475097656,
-    "last_candle_utc": "2026-12-24T21:59:56Z",
-    "long": "pullback reached (extreme 161.872) - waiting for a small swing to form",
+    "last_close": 161.8679962158203,
+    "last_candle_utc": "2026-12-25T02:35:00Z",
+    "long": "pullback reached (extreme 161.830) - continuation if a candle closes above 161.923",
     "short": "waiting for a bearish indication",
-    "idea": null
+    "idea": {
+      "side": "short",
+      "entry": 161.86199951171875,
+      "stop": 161.95545470413734,
+      "target": 161.67508912688157,
+      "signal_utc": "2026-12-25T02:30:00Z",
+      "desk_call": "long",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 0.58,
+      "micro": "micro lot (1,000 USD)"
+    }
   },
-  "last_candle_utc": "2026-12-24T21:59:56Z",
-  "updated_utc": "2026-12-24T22:13:51Z",
+  "last_candle_utc": "2026-12-25T02:35:00Z",
+  "updated_utc": "2026-12-25T02:37:58Z",
   "stats": {
     "filtered": {
       "closed": 2,
@@ -524,7 +548,7 @@
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 2,
-        "against the desk's call": 3
+        "against the desk's call": 4
       },
       "win_rate": 50.0,
       "avg_r": 0.42,
@@ -545,7 +569,7 @@
     },
     "all": {
       "closed": 25,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 9
       },

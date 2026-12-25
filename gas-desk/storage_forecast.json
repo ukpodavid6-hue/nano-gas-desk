@@ -1,5 +1,5 @@
 {
-  "made_utc": "2026-12-24T10:57:01Z",
+  "made_utc": "2026-12-25T02:37:58Z",
   "model": {
     "a": 183.8464,
     "b": -1.799,
@@ -36,18 +36,18 @@
     },
     {
       "week_ending": "2026-12-25",
-      "forecast": -77.0,
+      "forecast": -75.8,
       "error": 20.9,
       "actual": null,
-      "made_utc": "2026-12-24T10:57:01Z"
+      "made_utc": "2026-12-25T02:37:58Z"
     }
   ],
   "next": {
     "week_ending": "2026-12-25",
     "release_utc": "2026-12-31T15:30:00Z",
-    "forecast_bcf": -77.0,
+    "forecast_bcf": -75.8,
     "error_bcf": 20.9,
-    "hdd": 144.7,
+    "hdd": 144.0,
     "cdd": 0.3,
     "forecast_days": 2
   },

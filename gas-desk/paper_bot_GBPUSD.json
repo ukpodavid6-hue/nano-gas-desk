@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798150200,
+  "last_bar_ts": 1798166100,
   "symbol": "GBPUSD=X",
   "interval": "5m",
   "market": "GBPUSD",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 45
+        "desk said stand down": 46
       }
     },
     "all": {
@@ -507,10 +507,28 @@
           "stop": 1.2788,
           "target": 1.2819,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 1.2798033952713013,
           "entry_utc": "2026-12-24T22:10:00Z",
-          "bars": 1
+          "bars": 2,
+          "exit": 1.2788,
+          "exit_utc": "2026-12-25T00:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -1.0
+        },
+        {
+          "id": 29,
+          "side": "short",
+          "signal_utc": "2026-12-25T00:00:00Z",
+          "signal_price": 1.2784,
+          "stop": 1.2799,
+          "target": 1.2756,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 1.278592586517334,
+          "entry_utc": "2026-12-25T00:05:00Z",
+          "bars": 31
         }
       ],
       "skipped": {
@@ -519,45 +537,34 @@
     }
   },
   "setup": {
-    "last_close": 1.2798033952713013,
-    "last_candle_utc": "2026-12-24T22:10:00Z",
-    "long": "pullback reached (extreme 1.280) - waiting for a small swing to form",
-    "short": "pullback reached (extreme 1.280) - continuation if a candle closes below 1.279",
-    "idea": {
-      "side": "long",
-      "entry": 1.2798033952713013,
-      "stop": 1.2787628200013954,
-      "target": 1.281884545811113,
-      "signal_utc": "2026-12-24T22:05:00Z",
-      "desk_call": "none",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 1.04,
-      "micro": "micro lot (1,000 GBP)"
-    }
+    "last_close": 1.2780532836914062,
+    "last_candle_utc": "2026-12-25T02:35:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 1.279) - waiting for a small swing to form",
+    "idea": null
   },
-  "last_candle_utc": "2026-12-24T22:10:00Z",
-  "updated_utc": "2026-12-24T22:13:51Z",
+  "last_candle_utc": "2026-12-25T02:35:00Z",
+  "updated_utc": "2026-12-25T02:37:58Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 45
+        "desk said stand down": 46
       }
     },
     "all": {
-      "closed": 27,
+      "closed": 28,
       "open": 1,
       "skipped": {
         "already in a trade": 17
       },
-      "win_rate": 22.2,
-      "avg_r": -0.327,
-      "total_r": -8.84,
+      "win_rate": 21.4,
+      "avg_r": -0.351,
+      "total_r": -9.84,
       "max_dd_r": 12.8,
-      "profit_factor": 0.6,
-      "usd_per_micro": -15.52,
+      "profit_factor": 0.57,
+      "usd_per_micro": -16.52,
       "curve": [
         [
           "2026-12-10T00:15:00Z",
@@ -666,6 +673,10 @@
         [
           "2026-12-24T14:55:00Z",
           -8.84
+        ],
+        [
+          "2026-12-25T00:00:00Z",
+          -9.84
         ]
       ]
     }
