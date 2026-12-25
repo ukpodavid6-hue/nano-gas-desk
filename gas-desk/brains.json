@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T09:32:21Z",
+  "updated_utc": "2026-12-25T16:52:15Z",
   "markets": {
     "CL": {
       "name": "Crude oil (WTI)",
@@ -16,7 +16,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 8.3% below its 50-day average, which is falling"
+          "text": "downtrend: price 8.4% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -33,14 +33,14 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "GC": {
       "name": "Gold",
       "symbol": "GC=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Real rates",
@@ -49,13 +49,13 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.6% in 2 weeks: a headwind for gold"
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 6.2% below its 50-day average, which is falling"
+          "text": "downtrend: price 5.3% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -72,7 +72,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "EURUSD": {
       "name": "EUR/USD",
@@ -109,7 +109,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "NQ": {
       "name": "Nasdaq 100",
@@ -131,7 +131,7 @@
         {
           "name": "Trend",
           "score": 0,
-          "text": "no clear trend (price +1.3% vs its 50-day average)"
+          "text": "no clear trend (price +1.9% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -148,24 +148,24 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZC": {
       "name": "Corn",
       "symbol": "ZC=F",
       "sector": "Grains",
-      "bias": "none",
-      "score": -1,
+      "bias": "short",
+      "score": -2,
       "drivers": [
         {
           "name": "Weather",
           "score": -1,
-          "text": "Argentina pampas next 2 weeks: rain 251% of normal, -2.4 C (wet: good for crops)"
+          "text": "Argentina pampas next 2 weeks: rain 166% of normal, -2.5 C (wet: good for crops)"
         },
         {
           "name": "Trend",
-          "score": 0,
-          "text": "no clear trend (price +0.1% vs its 50-day average)"
+          "score": -1,
+          "text": "downtrend: price 0.0% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -182,7 +182,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZS": {
       "name": "Soybeans",
@@ -194,12 +194,12 @@
         {
           "name": "Weather",
           "score": 0,
-          "text": "Brazil soy belt next 2 weeks: rain 68% of normal, +3.2 C (heat stress); Argentina pampas next 2 weeks: rain 251% of normal, -2.4 C (wet: good for crops)"
+          "text": "Brazil soy belt next 2 weeks: rain 62% of normal, +3.2 C (heat stress); Argentina pampas next 2 weeks: rain 166% of normal, -2.5 C (wet: good for crops)"
         },
         {
           "name": "Trend",
           "score": 0,
-          "text": "no clear trend (price +3.4% vs its 50-day average)"
+          "text": "no clear trend (price +3.0% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -216,7 +216,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZW": {
       "name": "Wheat (Chicago)",
@@ -233,7 +233,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 5.5% below its 50-day average, which is falling"
+          "text": "downtrend: price 5.6% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -250,7 +250,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "BZ": {
       "name": "Brent crude",
@@ -267,7 +267,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 7.2% below its 50-day average, which is falling"
+          "text": "downtrend: price 6.7% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -284,7 +284,7 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "HO": {
       "name": "Heating oil (diesel)",
@@ -301,7 +301,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 18.7% below its 50-day average, which is falling"
+          "text": "downtrend: price 21.1% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -318,7 +318,7 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "RB": {
       "name": "Gasoline (RBOB)",
@@ -335,7 +335,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 8.4% below its 50-day average, which is falling"
+          "text": "downtrend: price 10.1% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -352,14 +352,14 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "SI": {
       "name": "Silver",
       "symbol": "SI=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Real rates",
@@ -368,13 +368,13 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.6% in 2 weeks: a headwind for silver"
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 13.5% below its 50-day average, which is falling"
+          "text": "downtrend: price 11.0% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -393,19 +393,19 @@
       "unit": "$/oz",
       "decimals": 3,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "HG": {
       "name": "Copper",
       "symbol": "HG=F",
       "sector": "Metals",
       "bias": "none",
-      "score": -1,
+      "score": 0,
       "drivers": [
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.6% in 2 weeks: a headwind for copper"
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
         },
         {
           "name": "Fear",
@@ -415,7 +415,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 8.7% below its 50-day average, which is falling"
+          "text": "downtrend: price 7.6% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -432,14 +432,14 @@
       "unit": "$/lb",
       "decimals": 4,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "PL": {
       "name": "Platinum",
       "symbol": "PL=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Real rates",
@@ -448,13 +448,13 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.6% in 2 weeks: a headwind for platinum"
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 5.6% below its 50-day average, which is falling"
+          "text": "downtrend: price 2.9% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -471,24 +471,24 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "PA": {
       "name": "Palladium",
       "symbol": "PA=F",
       "sector": "Metals",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.6% in 2 weeks: a headwind for palladium"
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 6.1% below its 50-day average, which is falling"
+          "text": "downtrend: price 4.4% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -507,7 +507,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "KE": {
       "name": "Wheat (Kansas City)",
@@ -524,7 +524,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 5.2% below its 50-day average, which is falling"
+          "text": "downtrend: price 5.8% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -541,7 +541,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZM": {
       "name": "Soybean meal",
@@ -553,12 +553,12 @@
         {
           "name": "Weather",
           "score": 0,
-          "text": "Brazil soy belt next 2 weeks: rain 68% of normal, +3.2 C (heat stress); Argentina pampas next 2 weeks: rain 251% of normal, -2.4 C (wet: good for crops)"
+          "text": "Brazil soy belt next 2 weeks: rain 62% of normal, +3.2 C (heat stress); Argentina pampas next 2 weeks: rain 166% of normal, -2.5 C (wet: good for crops)"
         },
         {
           "name": "Trend",
           "score": 0,
-          "text": "no clear trend (price +0.4% vs its 50-day average)"
+          "text": "no clear trend (price +0.3% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -575,7 +575,7 @@
       "unit": "$/short ton",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZL": {
       "name": "Soybean oil",
@@ -587,12 +587,12 @@
         {
           "name": "Weather",
           "score": 0,
-          "text": "Brazil soy belt next 2 weeks: rain 68% of normal, +3.2 C (heat stress); Argentina pampas next 2 weeks: rain 251% of normal, -2.4 C (wet: good for crops)"
+          "text": "Brazil soy belt next 2 weeks: rain 62% of normal, +3.2 C (heat stress); Argentina pampas next 2 weeks: rain 166% of normal, -2.5 C (wet: good for crops)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 6.0% below its 50-day average, which is falling"
+          "text": "downtrend: price 5.6% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -609,7 +609,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "KC": {
       "name": "Coffee",
@@ -621,12 +621,12 @@
         {
           "name": "Weather",
           "score": 2,
-          "text": "Brazil coffee belt next 2 weeks: rain 29% of normal, +5.1 C (dry: crop stress) (heat stress)"
+          "text": "Brazil coffee belt next 2 weeks: rain 29% of normal, +5.0 C (dry: crop stress) (heat stress)"
         },
         {
           "name": "Trend",
           "score": 0,
-          "text": "no clear trend (price +3.8% vs its 50-day average)"
+          "text": "no clear trend (price +3.0% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -643,7 +643,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "SB": {
       "name": "Sugar",
@@ -655,12 +655,12 @@
         {
           "name": "Weather",
           "score": 2,
-          "text": "Brazil cane belt next 2 weeks: rain 39% of normal, +6.3 C (dry: crop stress) (heat stress)"
+          "text": "Brazil cane belt next 2 weeks: rain 41% of normal, +6.2 C (dry: crop stress) (heat stress)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 4.6% below its 50-day average, which is falling"
+          "text": "downtrend: price 5.2% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -677,7 +677,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "CC": {
       "name": "Cocoa",
@@ -712,7 +712,7 @@
       "unit": "$/tonne",
       "decimals": 0,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "CT": {
       "name": "Cotton",
@@ -729,7 +729,7 @@
         {
           "name": "Trend",
           "score": 1,
-          "text": "uptrend: price 8.6% above its 50-day average, which is rising"
+          "text": "uptrend: price 6.9% above its 50-day average, which is rising"
         },
         {
           "name": "Funds",
@@ -748,19 +748,19 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "LE": {
       "name": "Live cattle",
       "symbol": "LE=F",
       "sector": "Livestock",
       "bias": "none",
-      "score": -1,
+      "score": 0,
       "drivers": [
         {
           "name": "Trend",
-          "score": -1,
-          "text": "downtrend: price 1.0% below its 50-day average, which is falling"
+          "score": 0,
+          "text": "no clear trend (price +0.4% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -769,9 +769,7 @@
           "cot_index": 12.2
         }
       ],
-      "warnings": [
-        "Funds already crowded short: take profits quicker, size smaller"
-      ],
+      "warnings": [],
       "micro": {
         "name": "LE (40,000 lb)",
         "usd_per_point": 400.0
@@ -779,7 +777,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 2,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "GF": {
       "name": "Feeder cattle",
@@ -791,12 +789,12 @@
         {
           "name": "Feed cost",
           "score": 0,
-          "text": "corn (feed) steady (+3.0% in a month)"
+          "text": "corn (feed) steady (+1.4% in a month)"
         },
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 2.5% below its 50-day average, which is falling"
+          "text": "downtrend: price 1.1% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -813,7 +811,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "HE": {
       "name": "Lean hogs",
@@ -825,12 +823,12 @@
         {
           "name": "Feed cost",
           "score": 0,
-          "text": "corn (feed) steady (+3.0% in a month)"
+          "text": "corn (feed) steady (+1.4% in a month)"
         },
         {
           "name": "Trend",
           "score": 0,
-          "text": "no clear trend (price +4.3% vs its 50-day average)"
+          "text": "no clear trend (price +2.9% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -847,7 +845,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ES": {
       "name": "S&P 500",
@@ -869,7 +867,7 @@
         {
           "name": "Trend",
           "score": 0,
-          "text": "no clear trend (price +0.1% vs its 50-day average)"
+          "text": "no clear trend (price +0.9% vs its 50-day average)"
         },
         {
           "name": "Funds",
@@ -886,7 +884,7 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "YM": {
       "name": "Dow Jones",
@@ -908,7 +906,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 1.2% below its 50-day average, which is falling"
+          "text": "downtrend: price 0.4% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -925,7 +923,7 @@
       "unit": "index points",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "RTY": {
       "name": "Russell 2000",
@@ -947,7 +945,7 @@
         {
           "name": "Trend",
           "score": -1,
-          "text": "downtrend: price 1.4% below its 50-day average, which is falling"
+          "text": "downtrend: price 1.0% below its 50-day average, which is falling"
         },
         {
           "name": "Funds",
@@ -964,7 +962,7 @@
       "unit": "index points",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZB": {
       "name": "30-year T-bond",
@@ -1008,7 +1006,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZN": {
       "name": "10-year T-note",
@@ -1052,7 +1050,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZF": {
       "name": "5-year T-note",
@@ -1096,7 +1094,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "ZT": {
       "name": "2-year T-note",
@@ -1140,14 +1138,14 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "BTC": {
       "name": "Bitcoin (CME)",
       "symbol": "BTC=F",
       "sector": "Crypto",
       "bias": "none",
-      "score": -1,
+      "score": 0,
       "drivers": [
         {
           "name": "Fear",
@@ -1156,8 +1154,8 @@
         },
         {
           "name": "Dollar",
-          "score": -1,
-          "text": "US dollar up 1.6% in 2 weeks: a headwind for bitcoin (cme)"
+          "score": 0,
+          "text": "US dollar steady (+0.4% in 2 weeks)"
         },
         {
           "name": "Trend",
@@ -1179,7 +1177,7 @@
       "unit": "$",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "GBPUSD": {
       "name": "GBP/USD",
@@ -1211,7 +1209,7 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "USDJPY": {
       "name": "USD/JPY",
@@ -1246,7 +1244,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "AUDUSD": {
       "name": "AUD/USD",
@@ -1263,7 +1261,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "copper +0.9% in a month (no big move)"
+          "text": "copper +2.3% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1286,7 +1284,7 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "USDCAD": {
       "name": "USD/CAD",
@@ -1308,7 +1306,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "crude oil -0.9% in a month (no big move)"
+          "text": "crude oil -3.3% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1331,7 +1329,7 @@
       "decimals": 5,
       "clues": 5,
       "usd_per_point": 696.0541,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "USDCHF": {
       "name": "USD/CHF",
@@ -1366,7 +1364,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.5083,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "NZDUSD": {
       "name": "NZD/USD",
@@ -1401,7 +1399,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "EURGBP": {
       "name": "EUR/GBP",
@@ -1431,7 +1429,7 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1275.0223,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "EURJPY": {
       "name": "EUR/JPY",
@@ -1466,7 +1464,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "GBPJPY": {
       "name": "GBP/JPY",
@@ -1501,7 +1499,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "AUDJPY": {
       "name": "AUD/JPY",
@@ -1518,7 +1516,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "copper +0.9% in a month (no big move)"
+          "text": "copper +2.3% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1541,7 +1539,7 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "EURCHF": {
       "name": "EUR/CHF",
@@ -1576,7 +1574,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.5083,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "EURAUD": {
       "name": "EUR/AUD",
@@ -1593,7 +1591,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "copper +0.9% in a month (no big move)"
+          "text": "copper +2.3% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1616,7 +1614,7 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 650.3134,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "GBPCHF": {
       "name": "GBP/CHF",
@@ -1651,7 +1649,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.5083,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "CADJPY": {
       "name": "CAD/JPY",
@@ -1668,7 +1666,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "crude oil -0.9% in a month (no big move)"
+          "text": "crude oil -3.3% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1691,7 +1689,7 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "USDZAR": {
       "name": "USD/ZAR",
@@ -1708,7 +1706,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "gold +1.6% in a month (no big move)"
+          "text": "gold +3.1% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1731,7 +1729,7 @@
       "decimals": 4,
       "clues": 4,
       "usd_per_point": 56.243,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "USDMXN": {
       "name": "USD/MXN",
@@ -1766,7 +1764,7 @@
       "decimals": 4,
       "clues": 3,
       "usd_per_point": 50.2197,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     },
     "USDNGN": {
       "name": "USD/NGN",
@@ -1783,7 +1781,7 @@
         {
           "name": "Commodities",
           "score": 0,
-          "text": "crude oil -0.9% in a month (no big move)"
+          "text": "crude oil -3.3% in a month (no big move)"
         },
         {
           "name": "Trend",
@@ -1800,7 +1798,7 @@
       "decimals": 2,
       "clues": 3,
       "usd_per_point": 0.7153,
-      "updated_utc": "2026-12-25T09:32:21Z"
+      "updated_utc": "2026-12-25T16:52:15Z"
     }
   }
 }

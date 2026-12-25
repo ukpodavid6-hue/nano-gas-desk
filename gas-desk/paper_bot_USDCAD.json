@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798189231,
+  "last_bar_ts": 1798214431,
   "symbol": "USDCAD=X",
   "interval": "5m",
   "market": "USDCAD",
@@ -672,13 +672,13 @@
   },
   "setup": {
     "last_close": 1.4341000318527222,
-    "last_candle_utc": "2026-12-25T09:00:31Z",
+    "last_candle_utc": "2026-12-25T16:00:31Z",
     "long": "pullback reached (extreme 1.434) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-25T09:00:31Z",
-  "updated_utc": "2026-12-25T09:32:21Z",
+  "last_candle_utc": "2026-12-25T16:00:31Z",
+  "updated_utc": "2026-12-25T16:52:15Z",
   "stats": {
     "filtered": {
       "closed": 11,
