@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T02:22:03Z",
+  "updated_utc": "2026-12-26T09:07:17Z",
   "markets": {
     "CL": {
       "name": "Crude oil (WTI)",
@@ -33,7 +33,7 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "GC": {
       "name": "Gold",
@@ -72,7 +72,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "EURUSD": {
       "name": "EUR/USD",
@@ -109,7 +109,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "NQ": {
       "name": "Nasdaq 100",
@@ -148,19 +148,19 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZC": {
       "name": "Corn",
       "symbol": "ZC=F",
       "sector": "Grains",
-      "bias": "short",
-      "score": -2,
+      "bias": "none",
+      "score": -1,
       "drivers": [
         {
           "name": "Weather",
-          "score": -1,
-          "text": "Argentina pampas next 2 weeks: rain 403% of normal, -2.1 C (wet: good for crops)"
+          "score": 0,
+          "text": "Argentina pampas next 2 weeks: rain 138% of normal, -2.2 C"
         },
         {
           "name": "Trend",
@@ -182,19 +182,19 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZS": {
       "name": "Soybeans",
       "symbol": "ZS=F",
       "sector": "Grains",
       "bias": "none",
-      "score": 1,
+      "score": 0,
       "drivers": [
         {
           "name": "Weather",
-          "score": 1,
-          "text": "Brazil soy belt next 2 weeks: rain 57% of normal, +3.5 C (dry: crop stress) (heat stress); Argentina pampas next 2 weeks: rain 403% of normal, -2.1 C (wet: good for crops)"
+          "score": 0,
+          "text": "Brazil soy belt next 2 weeks: rain 89% of normal, +2.3 C; Argentina pampas next 2 weeks: rain 138% of normal, -2.2 C"
         },
         {
           "name": "Trend",
@@ -216,7 +216,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZW": {
       "name": "Wheat (Chicago)",
@@ -250,7 +250,7 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "BZ": {
       "name": "Brent crude",
@@ -284,7 +284,7 @@
       "unit": "$/barrel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "HO": {
       "name": "Heating oil (diesel)",
@@ -318,7 +318,7 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "RB": {
       "name": "Gasoline (RBOB)",
@@ -352,7 +352,7 @@
       "unit": "$/gallon",
       "decimals": 4,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "SI": {
       "name": "Silver",
@@ -393,7 +393,7 @@
       "unit": "$/oz",
       "decimals": 3,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "HG": {
       "name": "Copper",
@@ -432,7 +432,7 @@
       "unit": "$/lb",
       "decimals": 4,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "PL": {
       "name": "Platinum",
@@ -471,7 +471,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "PA": {
       "name": "Palladium",
@@ -507,7 +507,7 @@
       "unit": "$/oz",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "KE": {
       "name": "Wheat (Kansas City)",
@@ -541,19 +541,19 @@
       "unit": "cents/bushel",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZM": {
       "name": "Soybean meal",
       "symbol": "ZM=F",
       "sector": "Grains",
       "bias": "none",
-      "score": 1,
+      "score": 0,
       "drivers": [
         {
           "name": "Weather",
-          "score": 1,
-          "text": "Brazil soy belt next 2 weeks: rain 57% of normal, +3.5 C (dry: crop stress) (heat stress); Argentina pampas next 2 weeks: rain 403% of normal, -2.1 C (wet: good for crops)"
+          "score": 0,
+          "text": "Brazil soy belt next 2 weeks: rain 89% of normal, +2.3 C; Argentina pampas next 2 weeks: rain 138% of normal, -2.2 C"
         },
         {
           "name": "Trend",
@@ -575,19 +575,19 @@
       "unit": "$/short ton",
       "decimals": 1,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZL": {
       "name": "Soybean oil",
       "symbol": "ZL=F",
       "sector": "Grains",
       "bias": "none",
-      "score": 0,
+      "score": -1,
       "drivers": [
         {
           "name": "Weather",
-          "score": 1,
-          "text": "Brazil soy belt next 2 weeks: rain 57% of normal, +3.5 C (dry: crop stress) (heat stress); Argentina pampas next 2 weeks: rain 403% of normal, -2.1 C (wet: good for crops)"
+          "score": 0,
+          "text": "Brazil soy belt next 2 weeks: rain 89% of normal, +2.3 C; Argentina pampas next 2 weeks: rain 138% of normal, -2.2 C"
         },
         {
           "name": "Trend",
@@ -609,7 +609,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "KC": {
       "name": "Coffee",
@@ -621,7 +621,7 @@
         {
           "name": "Weather",
           "score": 2,
-          "text": "Brazil coffee belt next 2 weeks: rain 14% of normal, +5.4 C (dry: crop stress) (heat stress)"
+          "text": "Brazil coffee belt next 2 weeks: rain 44% of normal, +3.9 C (dry: crop stress) (heat stress)"
         },
         {
           "name": "Trend",
@@ -643,19 +643,19 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "SB": {
       "name": "Sugar",
       "symbol": "SB=F",
       "sector": "Softs",
       "bias": "none",
-      "score": 1,
+      "score": 0,
       "drivers": [
         {
           "name": "Weather",
-          "score": 2,
-          "text": "Brazil cane belt next 2 weeks: rain 37% of normal, +6.9 C (dry: crop stress) (heat stress)"
+          "score": 1,
+          "text": "Brazil cane belt next 2 weeks: rain 68% of normal, +5.0 C (heat stress)"
         },
         {
           "name": "Trend",
@@ -677,7 +677,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "CC": {
       "name": "Cocoa",
@@ -712,7 +712,7 @@
       "unit": "$/tonne",
       "decimals": 0,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "CT": {
       "name": "Cotton",
@@ -748,7 +748,7 @@
       "unit": "cents/lb",
       "decimals": 2,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "LE": {
       "name": "Live cattle",
@@ -777,7 +777,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 2,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "GF": {
       "name": "Feeder cattle",
@@ -811,7 +811,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "HE": {
       "name": "Lean hogs",
@@ -845,7 +845,7 @@
       "unit": "cents/lb",
       "decimals": 3,
       "clues": 3,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ES": {
       "name": "S&P 500",
@@ -884,7 +884,7 @@
       "unit": "index points",
       "decimals": 2,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "YM": {
       "name": "Dow Jones",
@@ -923,7 +923,7 @@
       "unit": "index points",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "RTY": {
       "name": "Russell 2000",
@@ -962,7 +962,7 @@
       "unit": "index points",
       "decimals": 1,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZB": {
       "name": "30-year T-bond",
@@ -1006,7 +1006,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZN": {
       "name": "10-year T-note",
@@ -1050,7 +1050,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZF": {
       "name": "5-year T-note",
@@ -1094,7 +1094,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "ZT": {
       "name": "2-year T-note",
@@ -1138,7 +1138,7 @@
       "unit": "points",
       "decimals": 3,
       "clues": 5,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "BTC": {
       "name": "Bitcoin (CME)",
@@ -1177,7 +1177,7 @@
       "unit": "$",
       "decimals": 0,
       "clues": 4,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "GBPUSD": {
       "name": "GBP/USD",
@@ -1209,7 +1209,7 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "USDJPY": {
       "name": "USD/JPY",
@@ -1244,7 +1244,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "AUDUSD": {
       "name": "AUD/USD",
@@ -1284,7 +1284,7 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "USDCAD": {
       "name": "USD/CAD",
@@ -1329,7 +1329,7 @@
       "decimals": 5,
       "clues": 5,
       "usd_per_point": 696.0541,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "USDCHF": {
       "name": "USD/CHF",
@@ -1364,7 +1364,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.5083,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "NZDUSD": {
       "name": "NZD/USD",
@@ -1399,7 +1399,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1000.0,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "EURGBP": {
       "name": "EUR/GBP",
@@ -1429,7 +1429,7 @@
       "decimals": 5,
       "clues": 2,
       "usd_per_point": 1275.0223,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "EURJPY": {
       "name": "EUR/JPY",
@@ -1464,7 +1464,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "GBPJPY": {
       "name": "GBP/JPY",
@@ -1499,7 +1499,7 @@
       "decimals": 3,
       "clues": 3,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "AUDJPY": {
       "name": "AUD/JPY",
@@ -1539,7 +1539,7 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "EURCHF": {
       "name": "EUR/CHF",
@@ -1574,7 +1574,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.5083,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "EURAUD": {
       "name": "EUR/AUD",
@@ -1614,7 +1614,7 @@
       "decimals": 5,
       "clues": 4,
       "usd_per_point": 650.3134,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "GBPCHF": {
       "name": "GBP/CHF",
@@ -1649,7 +1649,7 @@
       "decimals": 5,
       "clues": 3,
       "usd_per_point": 1155.5083,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "CADJPY": {
       "name": "CAD/JPY",
@@ -1689,7 +1689,7 @@
       "decimals": 3,
       "clues": 4,
       "usd_per_point": 6.1801,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "USDZAR": {
       "name": "USD/ZAR",
@@ -1729,7 +1729,7 @@
       "decimals": 4,
       "clues": 4,
       "usd_per_point": 56.243,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "USDMXN": {
       "name": "USD/MXN",
@@ -1764,7 +1764,7 @@
       "decimals": 4,
       "clues": 3,
       "usd_per_point": 50.2197,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     },
     "USDNGN": {
       "name": "USD/NGN",
@@ -1798,7 +1798,7 @@
       "decimals": 2,
       "clues": 3,
       "usd_per_point": 0.7153,
-      "updated_utc": "2026-12-26T02:22:03Z"
+      "updated_utc": "2026-12-26T09:07:17Z"
     }
   }
 }
