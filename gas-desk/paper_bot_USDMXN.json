@@ -402,13 +402,13 @@
   },
   "setup": {
     "last_close": 19.8439998626709,
-    "last_candle_utc": "2026-12-25T13:00:01Z",
+    "last_candle_utc": "2026-12-25T13:00:00Z",
     "long": "pullback reached (extreme 19.844) - continuation if a candle closes above 19.860",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-25T13:00:01Z",
-  "updated_utc": "2026-12-25T21:57:50Z",
+  "last_candle_utc": "2026-12-25T13:00:00Z",
+  "updated_utc": "2026-12-26T02:22:03Z",
   "stats": {
     "filtered": {
       "closed": 2,
