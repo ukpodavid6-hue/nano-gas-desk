@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-26T10:21:21Z",
+  "run_utc": "2026-12-27T10:31:44Z",
   "tested": 552,
   "failed": 1,
   "failed_list": [
@@ -8,8 +8,8 @@
       "why": "HTTP 422 from https://query1.finance.yahoo.com/v8/finance/chart/VYLR"
     }
   ],
-  "passed": 46,
-  "luck_passed": 44,
+  "passed": 45,
+  "luck_passed": 43,
   "rules": {
     "swing": 10,
     "minor": 3,
@@ -1871,16 +1871,16 @@
       "last_price": 110.4
     },
     {
-      "trades": 95,
-      "win_rate": 38.9,
-      "avg_r": 0.158,
-      "total_r": 15.04,
+      "trades": 94,
+      "win_rate": 39.4,
+      "avg_r": 0.162,
+      "total_r": 15.2,
       "pf": 1.27,
       "max_dd": 8.82,
       "disc": {
-        "n": 64,
-        "avg": -0.01,
-        "total": -0.65
+        "n": 63,
+        "avg": -0.008,
+        "total": -0.49
       },
       "conf": {
         "n": 31,
@@ -1889,24 +1889,24 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
+      "split_utc": "2026-12-01T13:20:00Z",
       "symbol": "HO=F",
       "name": "Heating oil",
       "group": "futures",
-      "candles": 12802,
+      "candles": 12542,
       "last_price": 3.167799949645996
     },
     {
-      "trades": 21,
-      "win_rate": 61.9,
-      "avg_r": 0.836,
-      "total_r": 17.55,
-      "pf": 3.5,
+      "trades": 20,
+      "win_rate": 65.0,
+      "avg_r": 0.927,
+      "total_r": 18.55,
+      "pf": 4.08,
       "max_dd": 2.0,
       "disc": {
-        "n": 14,
-        "avg": 1.004,
-        "total": 14.05
+        "n": 13,
+        "avg": 1.158,
+        "total": 15.05
       },
       "conf": {
         "n": 7,
@@ -1915,12 +1915,12 @@
       },
       "pass": true,
       "luck_pass": false,
-      "split_utc": "2026-12-01T08:30:00Z",
+      "split_utc": "2026-12-01T16:33:19Z",
       "symbol": "LE=F",
       "name": "Live cattle",
       "group": "futures",
-      "candles": 2713,
-      "last_price": 226.72500610351562
+      "candles": 2659,
+      "last_price": 226.6999969482422
     },
     {
       "trades": 31,
@@ -2677,6 +2677,32 @@
       "last_price": 328.8
     },
     {
+      "trades": 65,
+      "win_rate": 40.0,
+      "avg_r": 0.21,
+      "total_r": 13.67,
+      "pf": 1.36,
+      "max_dd": 10.3,
+      "disc": {
+        "n": 42,
+        "avg": 0.123,
+        "total": 5.19
+      },
+      "conf": {
+        "n": 23,
+        "avg": 0.369,
+        "total": 8.48
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:23:19Z",
+      "symbol": "ZS=F",
+      "name": "Soybeans",
+      "group": "futures",
+      "candles": 9947,
+      "last_price": 1276.0
+    },
+    {
       "trades": 43,
       "win_rate": 34.9,
       "avg_r": -0.262,
@@ -3171,6 +3197,32 @@
       "last_price": 40.84
     },
     {
+      "trades": 98,
+      "win_rate": 34.7,
+      "avg_r": 0.042,
+      "total_r": 4.15,
+      "pf": 1.06,
+      "max_dd": 11.99,
+      "disc": {
+        "n": 66,
+        "avg": -0.091,
+        "total": -5.99
+      },
+      "conf": {
+        "n": 32,
+        "avg": 0.317,
+        "total": 10.13
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "group": "futures",
+      "candles": 13102,
+      "last_price": 3646.10009765625
+    },
+    {
       "trades": 39,
       "win_rate": 43.6,
       "avg_r": 0.198,
@@ -3351,32 +3403,6 @@
       "group": "stock",
       "candles": 6140,
       "last_price": 365.54
-    },
-    {
-      "trades": 68,
-      "win_rate": 39.7,
-      "avg_r": 0.198,
-      "total_r": 13.48,
-      "pf": 1.33,
-      "max_dd": 10.3,
-      "disc": {
-        "n": 44,
-        "avg": 0.139,
-        "total": 6.1
-      },
-      "conf": {
-        "n": 24,
-        "avg": 0.307,
-        "total": 7.38
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "ZS=F",
-      "name": "Soybeans",
-      "group": "futures",
-      "candles": 10157,
-      "last_price": 1276.5
     },
     {
       "trades": 33,
@@ -3665,32 +3691,6 @@
       "last_price": 332.41
     },
     {
-      "trades": 98,
-      "win_rate": 40.8,
-      "avg_r": 0.128,
-      "total_r": 12.52,
-      "pf": 1.21,
-      "max_dd": 7.93,
-      "disc": {
-        "n": 61,
-        "avg": 0.027,
-        "total": 1.66
-      },
-      "conf": {
-        "n": 37,
-        "avg": 0.293,
-        "total": 10.86
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "RB=F",
-      "name": "Gasoline",
-      "group": "futures",
-      "candles": 12744,
-      "last_price": 2.4214999675750732
-    },
-    {
       "trades": 75,
       "win_rate": 38.7,
       "avg_r": 0.114,
@@ -3821,32 +3821,6 @@
       "last_price": 345.53
     },
     {
-      "trades": 102,
-      "win_rate": 34.3,
-      "avg_r": 0.031,
-      "total_r": 3.15,
-      "pf": 1.05,
-      "max_dd": 11.99,
-      "disc": {
-        "n": 69,
-        "avg": -0.087,
-        "total": -5.99
-      },
-      "conf": {
-        "n": 33,
-        "avg": 0.277,
-        "total": 9.13
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "GC=F",
-      "name": "Gold",
-      "group": "futures",
-      "candles": 13378,
-      "last_price": 3646.10009765625
-    },
-    {
       "trades": 42,
       "win_rate": 33.3,
       "avg_r": -0.225,
@@ -3871,32 +3845,6 @@
       "group": "stock",
       "candles": 4882,
       "last_price": 151.87
-    },
-    {
-      "trades": 98,
-      "win_rate": 39.8,
-      "avg_r": 0.301,
-      "total_r": 29.48,
-      "pf": 1.49,
-      "max_dd": 9.0,
-      "disc": {
-        "n": 66,
-        "avg": 0.315,
-        "total": 20.81
-      },
-      "conf": {
-        "n": 32,
-        "avg": 0.271,
-        "total": 8.67
-      },
-      "pass": true,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "BZ=F",
-      "name": "Brent crude",
-      "group": "futures",
-      "candles": 12808,
-      "last_price": 87.77999877929688
     },
     {
       "trades": 36,
@@ -4027,6 +3975,32 @@
       "group": "stock",
       "candles": 5520,
       "last_price": 110.0
+    },
+    {
+      "trades": 96,
+      "win_rate": 40.6,
+      "avg_r": 0.12,
+      "total_r": 11.57,
+      "pf": 1.2,
+      "max_dd": 7.93,
+      "disc": {
+        "n": 60,
+        "avg": 0.044,
+        "total": 2.65
+      },
+      "conf": {
+        "n": 36,
+        "avg": 0.248,
+        "total": 8.91
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "RB=F",
+      "name": "Gasoline",
+      "group": "futures",
+      "candles": 12476,
+      "last_price": 2.4214999675750732
     },
     {
       "trades": 107,
@@ -4211,32 +4185,6 @@
       "last_price": 154.88
     },
     {
-      "trades": 65,
-      "win_rate": 44.6,
-      "avg_r": 0.322,
-      "total_r": 20.92,
-      "pf": 1.59,
-      "max_dd": 5.13,
-      "disc": {
-        "n": 42,
-        "avg": 0.377,
-        "total": 15.84
-      },
-      "conf": {
-        "n": 23,
-        "avg": 0.221,
-        "total": 5.08
-      },
-      "pass": true,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "ZL=F",
-      "name": "Soybean oil",
-      "group": "futures",
-      "candles": 10158,
-      "last_price": 58.619998931884766
-    },
-    {
       "trades": 57,
       "win_rate": 33.3,
       "avg_r": -0.164,
@@ -4261,6 +4209,32 @@
       "group": "stock",
       "candles": 8994,
       "last_price": 12.74
+    },
+    {
+      "trades": 93,
+      "win_rate": 40.9,
+      "avg_r": 0.195,
+      "total_r": 18.14,
+      "pf": 1.32,
+      "max_dd": 9.0,
+      "disc": {
+        "n": 62,
+        "avg": 0.187,
+        "total": 11.59
+      },
+      "conf": {
+        "n": 31,
+        "avg": 0.211,
+        "total": 6.54
+      },
+      "pass": true,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "BZ=F",
+      "name": "Brent crude",
+      "group": "futures",
+      "candles": 12542,
+      "last_price": 87.77999877929688
     },
     {
       "trades": 67,
@@ -4391,32 +4365,6 @@
       "group": "stock",
       "candles": 5217,
       "last_price": 94.3
-    },
-    {
-      "trades": 43,
-      "win_rate": 34.9,
-      "avg_r": -0.029,
-      "total_r": -1.24,
-      "pf": 0.96,
-      "max_dd": 9.61,
-      "disc": {
-        "n": 26,
-        "avg": -0.163,
-        "total": -4.24
-      },
-      "conf": {
-        "n": 17,
-        "avg": 0.176,
-        "total": 2.99
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T06:45:00Z",
-      "symbol": "KC=F",
-      "name": "Coffee",
-      "group": "futures",
-      "candles": 5114,
-      "last_price": 293.1499938964844
     },
     {
       "trades": 40,
@@ -4653,6 +4601,32 @@
       "last_price": 24.57
     },
     {
+      "trades": 64,
+      "win_rate": 43.8,
+      "avg_r": 0.292,
+      "total_r": 18.68,
+      "pf": 1.53,
+      "max_dd": 5.13,
+      "disc": {
+        "n": 42,
+        "avg": 0.364,
+        "total": 15.28
+      },
+      "conf": {
+        "n": 22,
+        "avg": 0.155,
+        "total": 3.41
+      },
+      "pass": true,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:23:17Z",
+      "symbol": "ZL=F",
+      "name": "Soybean oil",
+      "group": "futures",
+      "candles": 9948,
+      "last_price": 58.599998474121094
+    },
+    {
       "trades": 40,
       "win_rate": 42.5,
       "avg_r": 0.271,
@@ -4807,32 +4781,6 @@
       "group": "stock",
       "candles": 4973,
       "last_price": 132.31
-    },
-    {
-      "trades": 82,
-      "win_rate": 40.2,
-      "avg_r": 0.156,
-      "total_r": 12.81,
-      "pf": 1.26,
-      "max_dd": 7.22,
-      "disc": {
-        "n": 51,
-        "avg": 0.163,
-        "total": 8.33
-      },
-      "conf": {
-        "n": 31,
-        "avg": 0.145,
-        "total": 4.49
-      },
-      "pass": true,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "SI=F",
-      "name": "Silver",
-      "group": "futures",
-      "candles": 13375,
-      "last_price": 42.685001373291016
     },
     {
       "trades": 34,
@@ -5147,6 +5095,32 @@
       "last_price": 91.6106
     },
     {
+      "trades": 81,
+      "win_rate": 40.7,
+      "avg_r": 0.175,
+      "total_r": 14.15,
+      "pf": 1.3,
+      "max_dd": 7.22,
+      "disc": {
+        "n": 52,
+        "avg": 0.207,
+        "total": 10.77
+      },
+      "conf": {
+        "n": 29,
+        "avg": 0.116,
+        "total": 3.38
+      },
+      "pass": true,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "SI=F",
+      "name": "Silver",
+      "group": "futures",
+      "candles": 13099,
+      "last_price": 42.685001373291016
+    },
+    {
       "trades": 41,
       "win_rate": 39.0,
       "avg_r": 0.003,
@@ -5171,32 +5145,6 @@
       "group": "stock",
       "candles": 5329,
       "last_price": 187.19
-    },
-    {
-      "trades": 110,
-      "win_rate": 40.0,
-      "avg_r": 0.159,
-      "total_r": 17.5,
-      "pf": 1.26,
-      "max_dd": 9.53,
-      "disc": {
-        "n": 69,
-        "avg": 0.185,
-        "total": 12.77
-      },
-      "conf": {
-        "n": 41,
-        "avg": 0.115,
-        "total": 4.73
-      },
-      "pass": true,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "CL=F",
-      "name": "Crude oil WTI",
-      "group": "futures",
-      "candles": 13385,
-      "last_price": 80.58000183105469
     },
     {
       "trades": 109,
@@ -5381,16 +5329,16 @@
       "last_price": 163.79
     },
     {
-      "trades": 42,
-      "win_rate": 38.1,
-      "avg_r": 0.102,
-      "total_r": 4.29,
-      "pf": 1.15,
+      "trades": 41,
+      "win_rate": 36.6,
+      "avg_r": 0.057,
+      "total_r": 2.33,
+      "pf": 1.08,
       "max_dd": 7.66,
       "disc": {
-        "n": 28,
-        "avg": 0.107,
-        "total": 3.0
+        "n": 27,
+        "avg": 0.039,
+        "total": 1.04
       },
       "conf": {
         "n": 14,
@@ -5399,38 +5347,38 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T06:55:00Z",
+      "split_utc": "2026-12-01T14:58:16Z",
       "symbol": "CC=F",
       "name": "Cocoa",
       "group": "futures",
-      "candles": 4967,
-      "last_price": 5692.0
+      "candles": 4863,
+      "last_price": 5776.0
     },
     {
-      "trades": 58,
-      "win_rate": 29.3,
-      "avg_r": -0.187,
-      "total_r": -10.84,
-      "pf": 0.74,
-      "max_dd": 17.12,
+      "trades": 88,
+      "win_rate": 36.4,
+      "avg_r": 0.012,
+      "total_r": 1.02,
+      "pf": 1.02,
+      "max_dd": 9.96,
       "disc": {
-        "n": 38,
-        "avg": -0.333,
-        "total": -12.66
+        "n": 54,
+        "avg": -0.038,
+        "total": -2.06
       },
       "conf": {
-        "n": 20,
+        "n": 34,
         "avg": 0.091,
-        "total": 1.82
+        "total": 3.08
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "ZC=F",
-      "name": "Corn",
+      "split_utc": "2026-12-01T13:21:40Z",
+      "symbol": "ES=F",
+      "name": "S&P 500 e-mini",
       "group": "futures",
-      "candles": 10071,
-      "last_price": 445.75
+      "candles": 13070,
+      "last_price": 7493.5
     },
     {
       "trades": 40,
@@ -5823,30 +5771,30 @@
       "last_price": 1349.17
     },
     {
-      "trades": 89,
-      "win_rate": 34.8,
-      "avg_r": -0.033,
-      "total_r": -2.98,
-      "pf": 0.95,
-      "max_dd": 12.96,
+      "trades": 43,
+      "win_rate": 34.9,
+      "avg_r": -0.029,
+      "total_r": -1.24,
+      "pf": 0.96,
+      "max_dd": 9.61,
       "disc": {
-        "n": 54,
-        "avg": -0.094,
-        "total": -5.06
+        "n": 27,
+        "avg": -0.08,
+        "total": -2.16
       },
       "conf": {
-        "n": 35,
-        "avg": 0.059,
-        "total": 2.08
+        "n": 16,
+        "avg": 0.057,
+        "total": 0.92
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:21:40Z",
-      "symbol": "ES=F",
-      "name": "S&P 500 e-mini",
+      "split_utc": "2026-12-01T14:48:13Z",
+      "symbol": "KC=F",
+      "name": "Coffee",
       "group": "futures",
-      "candles": 13345,
-      "last_price": 7493.5
+      "candles": 5004,
+      "last_price": 285.0
     },
     {
       "trades": 41,
@@ -6031,16 +5979,16 @@
       "last_price": 74.14
     },
     {
-      "trades": 95,
-      "win_rate": 33.7,
-      "avg_r": 0.002,
-      "total_r": 0.14,
-      "pf": 1.0,
+      "trades": 93,
+      "win_rate": 34.4,
+      "avg_r": 0.023,
+      "total_r": 2.14,
+      "pf": 1.04,
       "max_dd": 13.13,
       "disc": {
-        "n": 64,
-        "avg": -0.014,
-        "total": -0.91
+        "n": 62,
+        "avg": 0.018,
+        "total": 1.09
       },
       "conf": {
         "n": 31,
@@ -6049,11 +5997,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
+      "split_utc": "2026-12-01T13:20:00Z",
       "symbol": "PA=F",
       "name": "Palladium",
       "group": "futures",
-      "candles": 12545,
+      "candles": 12301,
       "last_price": 927.5
     },
     {
@@ -6213,32 +6161,6 @@
       "last_price": 266.58
     },
     {
-      "trades": 105,
-      "win_rate": 39.0,
-      "avg_r": 0.154,
-      "total_r": 16.22,
-      "pf": 1.25,
-      "max_dd": 10.06,
-      "disc": {
-        "n": 66,
-        "avg": 0.231,
-        "total": 15.23
-      },
-      "conf": {
-        "n": 39,
-        "avg": 0.025,
-        "total": 0.99
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "NG=F",
-      "name": "Natural gas",
-      "group": "futures",
-      "candles": 13364,
-      "last_price": 3.121000051498413
-    },
-    {
       "trades": 38,
       "win_rate": 36.8,
       "avg_r": 0.036,
@@ -6291,32 +6213,6 @@
       "last_price": 215.4499969482422
     },
     {
-      "trades": 93,
-      "win_rate": 34.4,
-      "avg_r": 0.004,
-      "total_r": 0.37,
-      "pf": 1.01,
-      "max_dd": 14.14,
-      "disc": {
-        "n": 61,
-        "avg": -0.005,
-        "total": -0.33
-      },
-      "conf": {
-        "n": 32,
-        "avg": 0.022,
-        "total": 0.7
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "ZB=F",
-      "name": "30-year bond",
-      "group": "futures",
-      "candles": 13326,
-      "last_price": 105.71875
-    },
-    {
       "trades": 64,
       "win_rate": 32.8,
       "avg_r": -0.18,
@@ -6341,6 +6237,32 @@
       "group": "stock",
       "candles": 7308,
       "last_price": 37.14
+    },
+    {
+      "trades": 108,
+      "win_rate": 40.7,
+      "avg_r": 0.181,
+      "total_r": 19.5,
+      "pf": 1.3,
+      "max_dd": 9.53,
+      "disc": {
+        "n": 69,
+        "avg": 0.273,
+        "total": 18.82
+      },
+      "conf": {
+        "n": 39,
+        "avg": 0.017,
+        "total": 0.67
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "CL=F",
+      "name": "Crude oil WTI",
+      "group": "futures",
+      "candles": 13109,
+      "last_price": 80.58000183105469
     },
     {
       "trades": 36,
@@ -6395,6 +6317,32 @@
       "last_price": 202.75
     },
     {
+      "trades": 90,
+      "win_rate": 32.2,
+      "avg_r": -0.069,
+      "total_r": -6.18,
+      "pf": 0.9,
+      "max_dd": 16.17,
+      "disc": {
+        "n": 61,
+        "avg": -0.106,
+        "total": -6.49
+      },
+      "conf": {
+        "n": 29,
+        "avg": 0.011,
+        "total": 0.32
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "PL=F",
+      "name": "Platinum",
+      "group": "futures",
+      "candles": 13063,
+      "last_price": 1375.5
+    },
+    {
       "trades": 37,
       "win_rate": 32.4,
       "avg_r": -0.174,
@@ -6419,32 +6367,6 @@
       "group": "stock",
       "candles": 4932,
       "last_price": 160.0
-    },
-    {
-      "trades": 92,
-      "win_rate": 31.5,
-      "avg_r": -0.078,
-      "total_r": -7.18,
-      "pf": 0.88,
-      "max_dd": 14.26,
-      "disc": {
-        "n": 59,
-        "avg": -0.126,
-        "total": -7.46
-      },
-      "conf": {
-        "n": 33,
-        "avg": 0.008,
-        "total": 0.27
-      },
-      "pass": false,
-      "luck_pass": true,
-      "split_utc": "2026-12-01T05:21:40Z",
-      "symbol": "NQ=F",
-      "name": "Nasdaq 100 e-mini",
-      "group": "futures",
-      "candles": 13343,
-      "last_price": 28267.25
     },
     {
       "trades": 32,
@@ -6473,16 +6395,16 @@
       "last_price": 25.14
     },
     {
-      "trades": 26,
-      "win_rate": 46.2,
-      "avg_r": 0.284,
-      "total_r": 7.38,
-      "pf": 1.45,
-      "max_dd": 5.52,
+      "trades": 25,
+      "win_rate": 48.0,
+      "avg_r": 0.335,
+      "total_r": 8.38,
+      "pf": 1.55,
+      "max_dd": 5.0,
       "disc": {
-        "n": 16,
-        "avg": 0.458,
-        "total": 7.33
+        "n": 15,
+        "avg": 0.555,
+        "total": 8.33
       },
       "conf": {
         "n": 10,
@@ -6491,12 +6413,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T08:30:00Z",
+      "split_utc": "2026-12-01T16:33:18Z",
       "symbol": "GF=F",
       "name": "Feeder cattle",
       "group": "futures",
-      "candles": 2723,
-      "last_price": 325.0
+      "candles": 2669,
+      "last_price": 324.8999938964844
     },
     {
       "trades": 42,
@@ -6967,32 +6889,6 @@
       "last_price": 736.25
     },
     {
-      "trades": 91,
-      "win_rate": 33.0,
-      "avg_r": -0.045,
-      "total_r": -4.12,
-      "pf": 0.93,
-      "max_dd": 16.17,
-      "disc": {
-        "n": 61,
-        "avg": -0.056,
-        "total": -3.44
-      },
-      "conf": {
-        "n": 30,
-        "avg": -0.023,
-        "total": -0.68
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "PL=F",
-      "name": "Platinum",
-      "group": "futures",
-      "candles": 13339,
-      "last_price": 1375.5
-    },
-    {
       "trades": 37,
       "win_rate": 32.4,
       "avg_r": -0.233,
@@ -7123,16 +7019,42 @@
       "last_price": 509.35
     },
     {
-      "trades": 79,
-      "win_rate": 31.6,
-      "avg_r": -0.14,
-      "total_r": -11.04,
-      "pf": 0.8,
+      "trades": 104,
+      "win_rate": 38.5,
+      "avg_r": 0.137,
+      "total_r": 14.25,
+      "pf": 1.22,
+      "max_dd": 10.06,
+      "disc": {
+        "n": 66,
+        "avg": 0.233,
+        "total": 15.38
+      },
+      "conf": {
+        "n": 38,
+        "avg": -0.03,
+        "total": -1.12
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "NG=F",
+      "name": "Natural gas",
+      "group": "futures",
+      "candles": 13091,
+      "last_price": 3.121000051498413
+    },
+    {
+      "trades": 77,
+      "win_rate": 32.5,
+      "avg_r": -0.117,
+      "total_r": -9.04,
+      "pf": 0.83,
       "max_dd": 19.25,
       "disc": {
-        "n": 51,
-        "avg": -0.2,
-        "total": -10.2
+        "n": 49,
+        "avg": -0.167,
+        "total": -8.2
       },
       "conf": {
         "n": 28,
@@ -7141,12 +7063,64 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
+      "split_utc": "2026-12-01T13:20:00Z",
       "symbol": "ZN=F",
       "name": "10-year note",
       "group": "futures",
-      "candles": 13368,
+      "candles": 13093,
       "last_price": 105.890625
+    },
+    {
+      "trades": 56,
+      "win_rate": 30.4,
+      "avg_r": -0.158,
+      "total_r": -8.84,
+      "pf": 0.78,
+      "max_dd": 17.12,
+      "disc": {
+        "n": 37,
+        "avg": -0.221,
+        "total": -8.19
+      },
+      "conf": {
+        "n": 19,
+        "avg": -0.034,
+        "total": -0.65
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:23:19Z",
+      "symbol": "ZC=F",
+      "name": "Corn",
+      "group": "futures",
+      "candles": 9863,
+      "last_price": 446.0
+    },
+    {
+      "trades": 91,
+      "win_rate": 35.2,
+      "avg_r": 0.025,
+      "total_r": 2.3,
+      "pf": 1.04,
+      "max_dd": 14.14,
+      "disc": {
+        "n": 60,
+        "avg": 0.06,
+        "total": 3.6
+      },
+      "conf": {
+        "n": 31,
+        "avg": -0.042,
+        "total": -1.3
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "ZB=F",
+      "name": "30-year bond",
+      "group": "futures",
+      "candles": 13050,
+      "last_price": 105.71875
     },
     {
       "trades": 51,
@@ -7173,6 +7147,32 @@
       "group": "stock",
       "candles": 6430,
       "last_price": 149.77
+    },
+    {
+      "trades": 91,
+      "win_rate": 33.0,
+      "avg_r": -0.035,
+      "total_r": -3.15,
+      "pf": 0.95,
+      "max_dd": 14.26,
+      "disc": {
+        "n": 59,
+        "avg": -0.024,
+        "total": -1.43
+      },
+      "conf": {
+        "n": 32,
+        "avg": -0.054,
+        "total": -1.72
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:21:40Z",
+      "symbol": "NQ=F",
+      "name": "Nasdaq 100 e-mini",
+      "group": "futures",
+      "candles": 13068,
+      "last_price": 28267.25
     },
     {
       "trades": 44,
@@ -7253,16 +7253,16 @@
       "last_price": 954.1
     },
     {
-      "trades": 92,
+      "trades": 89,
       "win_rate": 33.7,
-      "avg_r": -0.027,
-      "total_r": -2.46,
-      "pf": 0.96,
+      "avg_r": -0.031,
+      "total_r": -2.78,
+      "pf": 0.95,
       "max_dd": 10.94,
       "disc": {
-        "n": 59,
-        "avg": -0.007,
-        "total": -0.4
+        "n": 56,
+        "avg": -0.013,
+        "total": -0.72
       },
       "conf": {
         "n": 33,
@@ -7271,11 +7271,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
+      "split_utc": "2026-12-01T13:20:00Z",
       "symbol": "ZT=F",
       "name": "2-year note",
       "group": "futures",
-      "candles": 13324,
+      "candles": 13047,
       "last_price": 101.7421875
     },
     {
@@ -7329,32 +7329,6 @@
       "group": "stock",
       "candles": 5815,
       "last_price": 50.54
-    },
-    {
-      "trades": 73,
-      "win_rate": 30.1,
-      "avg_r": -0.106,
-      "total_r": -7.76,
-      "pf": 0.85,
-      "max_dd": 16.87,
-      "disc": {
-        "n": 46,
-        "avg": -0.129,
-        "total": -5.92
-      },
-      "conf": {
-        "n": 27,
-        "avg": -0.068,
-        "total": -1.84
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:21:40Z",
-      "symbol": "ZW=F",
-      "name": "Wheat",
-      "group": "futures",
-      "candles": 10140,
-      "last_price": 550.25
     },
     {
       "trades": 35,
@@ -7799,6 +7773,32 @@
       "last_price": 107.08
     },
     {
+      "trades": 98,
+      "win_rate": 31.6,
+      "avg_r": -0.084,
+      "total_r": -8.19,
+      "pf": 0.88,
+      "max_dd": 15.44,
+      "disc": {
+        "n": 65,
+        "avg": -0.075,
+        "total": -4.87
+      },
+      "conf": {
+        "n": 33,
+        "avg": -0.101,
+        "total": -3.32
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "HG=F",
+      "name": "Copper",
+      "group": "futures",
+      "candles": 13088,
+      "last_price": 5.510499954223633
+    },
+    {
       "trades": 74,
       "win_rate": 27.0,
       "avg_r": -0.218,
@@ -7823,6 +7823,32 @@
       "group": "stock",
       "candles": 10420,
       "last_price": 465.23
+    },
+    {
+      "trades": 71,
+      "win_rate": 28.2,
+      "avg_r": -0.166,
+      "total_r": -11.76,
+      "pf": 0.77,
+      "max_dd": 16.87,
+      "disc": {
+        "n": 46,
+        "avg": -0.2,
+        "total": -9.19
+      },
+      "conf": {
+        "n": 25,
+        "avg": -0.103,
+        "total": -2.57
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:23:19Z",
+      "symbol": "ZW=F",
+      "name": "Wheat",
+      "group": "futures",
+      "candles": 9931,
+      "last_price": 549.75
     },
     {
       "trades": 39,
@@ -8005,32 +8031,6 @@
       "group": "stock",
       "candles": 5444,
       "last_price": 48.7
-    },
-    {
-      "trades": 100,
-      "win_rate": 31.0,
-      "avg_r": -0.102,
-      "total_r": -10.19,
-      "pf": 0.86,
-      "max_dd": 15.44,
-      "disc": {
-        "n": 66,
-        "avg": -0.089,
-        "total": -5.87
-      },
-      "conf": {
-        "n": 34,
-        "avg": -0.127,
-        "total": -4.32
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "HG=F",
-      "name": "Copper",
-      "group": "futures",
-      "candles": 13361,
-      "last_price": 5.510499954223633
     },
     {
       "trades": 42,
@@ -8683,16 +8683,16 @@
       "last_price": 198.0500030517578
     },
     {
-      "trades": 93,
-      "win_rate": 33.3,
-      "avg_r": 0.012,
-      "total_r": 1.13,
-      "pf": 1.02,
+      "trades": 91,
+      "win_rate": 34.1,
+      "avg_r": 0.034,
+      "total_r": 3.13,
+      "pf": 1.05,
       "max_dd": 11.39,
       "disc": {
-        "n": 56,
-        "avg": 0.126,
-        "total": 7.03
+        "n": 54,
+        "avg": 0.167,
+        "total": 9.03
       },
       "conf": {
         "n": 37,
@@ -8701,11 +8701,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
+      "split_utc": "2026-12-01T13:20:00Z",
       "symbol": "ZF=F",
       "name": "5-year note",
       "group": "futures",
-      "candles": 13358,
+      "candles": 13083,
       "last_price": 104.2421875
     },
     {
@@ -8935,12 +8935,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T07:06:40Z",
+      "split_utc": "2026-12-01T15:09:59Z",
       "symbol": "CT=F",
       "name": "Cotton",
       "group": "futures",
-      "candles": 2489,
-      "last_price": 88.19000244140625
+      "candles": 2487,
+      "last_price": 88.27999877929688
     },
     {
       "trades": 33,
@@ -9019,6 +9019,32 @@
       "group": "stock",
       "candles": 5088,
       "last_price": 174.74
+    },
+    {
+      "trades": 82,
+      "win_rate": 29.3,
+      "avg_r": -0.181,
+      "total_r": -14.86,
+      "pf": 0.74,
+      "max_dd": 17.82,
+      "disc": {
+        "n": 52,
+        "avg": -0.179,
+        "total": -9.29
+      },
+      "conf": {
+        "n": 30,
+        "avg": -0.185,
+        "total": -5.56
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:21:40Z",
+      "symbol": "RTY=F",
+      "name": "Russell 2000",
+      "group": "futures",
+      "candles": 13063,
+      "last_price": 2720.39990234375
     },
     {
       "trades": 42,
@@ -9123,32 +9149,6 @@
       "group": "stock",
       "candles": 5142,
       "last_price": 515.469970703125
-    },
-    {
-      "trades": 106,
-      "win_rate": 32.1,
-      "avg_r": -0.117,
-      "total_r": -12.35,
-      "pf": 0.84,
-      "max_dd": 16.61,
-      "disc": {
-        "n": 68,
-        "avg": -0.074,
-        "total": -5.05
-      },
-      "conf": {
-        "n": 38,
-        "avg": -0.192,
-        "total": -7.31
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:23:20Z",
-      "symbol": "BTC=F",
-      "name": "Bitcoin (CME)",
-      "group": "futures",
-      "candles": 14311,
-      "last_price": 49555.0
     },
     {
       "trades": 61,
@@ -9515,6 +9515,32 @@
       "last_price": 174.9499969482422
     },
     {
+      "trades": 82,
+      "win_rate": 20.7,
+      "avg_r": -0.41,
+      "total_r": -33.59,
+      "pf": 0.49,
+      "max_dd": 35.63,
+      "disc": {
+        "n": 47,
+        "avg": -0.545,
+        "total": -25.6
+      },
+      "conf": {
+        "n": 35,
+        "avg": -0.229,
+        "total": -8.0
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:20:00Z",
+      "symbol": "YM=F",
+      "name": "Dow e-mini",
+      "group": "futures",
+      "candles": 13100,
+      "last_price": 50874.0
+    },
+    {
       "trades": 41,
       "win_rate": 24.4,
       "avg_r": -0.345,
@@ -9643,32 +9669,6 @@
       "group": "stock",
       "candles": 5630,
       "last_price": 103.3
-    },
-    {
-      "trades": 84,
-      "win_rate": 29.8,
-      "avg_r": -0.166,
-      "total_r": -13.96,
-      "pf": 0.76,
-      "max_dd": 17.82,
-      "disc": {
-        "n": 52,
-        "avg": -0.123,
-        "total": -6.39
-      },
-      "conf": {
-        "n": 32,
-        "avg": -0.236,
-        "total": -7.56
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:21:40Z",
-      "symbol": "RTY=F",
-      "name": "Russell 2000",
-      "group": "futures",
-      "candles": 13338,
-      "last_price": 2720.39990234375
     },
     {
       "trades": 46,
@@ -9981,32 +9981,6 @@
       "group": "stock",
       "candles": 5023,
       "last_price": 1433.16
-    },
-    {
-      "trades": 83,
-      "win_rate": 21.7,
-      "avg_r": -0.382,
-      "total_r": -31.68,
-      "pf": 0.52,
-      "max_dd": 35.63,
-      "disc": {
-        "n": 47,
-        "avg": -0.483,
-        "total": -22.68
-      },
-      "conf": {
-        "n": 36,
-        "avg": -0.25,
-        "total": -9.0
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
-      "symbol": "YM=F",
-      "name": "Dow e-mini",
-      "group": "futures",
-      "candles": 13376,
-      "last_price": 50874.0
     },
     {
       "trades": 69,
@@ -10451,6 +10425,32 @@
       "last_price": 192.57000732421875
     },
     {
+      "trades": 104,
+      "win_rate": 32.7,
+      "avg_r": -0.098,
+      "total_r": -10.24,
+      "pf": 0.86,
+      "max_dd": 16.61,
+      "disc": {
+        "n": 69,
+        "avg": 0.003,
+        "total": 0.17
+      },
+      "conf": {
+        "n": 35,
+        "avg": -0.297,
+        "total": -10.41
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-03T08:08:59Z",
+      "symbol": "BTC=F",
+      "name": "Bitcoin (CME)",
+      "group": "futures",
+      "candles": 14051,
+      "last_price": 49910.0
+    },
+    {
       "trades": 71,
       "win_rate": 39.4,
       "avg_r": 0.008,
@@ -10547,11 +10547,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-11-28T07:55:00Z",
+      "split_utc": "2026-11-28T23:44:20Z",
       "symbol": "USDNGN=X",
       "name": "USD/NGN",
       "group": "forex",
-      "candles": 2052,
+      "candles": 2053,
       "last_price": 1394.949951171875
     },
     {
@@ -10815,32 +10815,6 @@
       "last_price": 41.661
     },
     {
-      "trades": 43,
-      "win_rate": 34.9,
-      "avg_r": -0.214,
-      "total_r": -9.18,
-      "pf": 0.76,
-      "max_dd": 11.89,
-      "disc": {
-        "n": 26,
-        "avg": -0.131,
-        "total": -3.42
-      },
-      "conf": {
-        "n": 17,
-        "avg": -0.339,
-        "total": -5.77
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T06:26:40Z",
-      "symbol": "SB=F",
-      "name": "Sugar",
-      "group": "futures",
-      "candles": 5447,
-      "last_price": 17.5
-    },
-    {
       "trades": 37,
       "win_rate": 18.9,
       "avg_r": -0.73,
@@ -11049,42 +11023,16 @@
       "last_price": 1.2796396017074585
     },
     {
-      "trades": 65,
-      "win_rate": 29.2,
-      "avg_r": -0.185,
-      "total_r": -12.0,
-      "pf": 0.74,
-      "max_dd": 13.65,
-      "disc": {
-        "n": 40,
-        "avg": -0.074,
-        "total": -2.94
-      },
-      "conf": {
-        "n": 25,
-        "avg": -0.362,
-        "total": -9.06
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-01T05:21:40Z",
-      "symbol": "KE=F",
-      "name": "KC wheat",
-      "group": "futures",
-      "candles": 9526,
-      "last_price": 591.0
-    },
-    {
-      "trades": 67,
-      "win_rate": 32.8,
-      "avg_r": 0.034,
-      "total_r": 2.28,
-      "pf": 1.05,
+      "trades": 66,
+      "win_rate": 31.8,
+      "avg_r": -0.0,
+      "total_r": -0.03,
+      "pf": 1.0,
       "max_dd": 12.71,
       "disc": {
-        "n": 42,
-        "avg": 0.27,
-        "total": 11.33
+        "n": 41,
+        "avg": 0.22,
+        "total": 9.02
       },
       "conf": {
         "n": 25,
@@ -11093,12 +11041,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T05:20:00Z",
+      "split_utc": "2026-12-01T13:23:18Z",
       "symbol": "ZM=F",
       "name": "Soybean meal",
       "group": "futures",
-      "candles": 10063,
-      "last_price": 345.79998779296875
+      "candles": 9853,
+      "last_price": 346.20001220703125
     },
     {
       "trades": 62,
@@ -11249,12 +11197,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-11-28T16:20:00Z",
+      "split_utc": "2026-11-28T23:39:20Z",
       "symbol": "USDMXN=X",
       "name": "USD/MXN",
       "group": "forex",
-      "candles": 16407,
-      "last_price": 19.8439998626709
+      "candles": 16408,
+      "last_price": 19.850000381469727
     },
     {
       "trades": 78,
@@ -12064,6 +12012,32 @@
     },
     {
       "trades": 41,
+      "win_rate": 36.6,
+      "avg_r": -0.166,
+      "total_r": -6.82,
+      "pf": 0.81,
+      "max_dd": 11.13,
+      "disc": {
+        "n": 25,
+        "avg": 0.045,
+        "total": 1.13
+      },
+      "conf": {
+        "n": 16,
+        "avg": -0.497,
+        "total": -7.96
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T14:29:58Z",
+      "symbol": "SB=F",
+      "name": "Sugar",
+      "group": "futures",
+      "candles": 5334,
+      "last_price": 17.479999542236328
+    },
+    {
+      "trades": 41,
       "win_rate": 29.3,
       "avg_r": -0.192,
       "total_r": -7.88,
@@ -12115,16 +12089,16 @@
       "last_price": 732.73
     },
     {
-      "trades": 17,
-      "win_rate": 41.2,
-      "avg_r": 0.338,
-      "total_r": 5.75,
-      "pf": 1.65,
+      "trades": 16,
+      "win_rate": 43.8,
+      "avg_r": 0.422,
+      "total_r": 6.75,
+      "pf": 1.86,
       "max_dd": 3.16,
       "disc": {
-        "n": 14,
-        "avg": 0.52,
-        "total": 7.28
+        "n": 13,
+        "avg": 0.637,
+        "total": 8.28
       },
       "conf": {
         "n": 3,
@@ -12133,12 +12107,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-01T08:30:00Z",
+      "split_utc": "2026-12-01T16:33:18Z",
       "symbol": "HE=F",
       "name": "Lean hogs",
       "group": "futures",
-      "candles": 2699,
-      "last_price": 58.95000076293945
+      "candles": 2645,
+      "last_price": 59.0
     },
     {
       "trades": 36,
@@ -12243,6 +12217,32 @@
       "group": "stock",
       "candles": 5175,
       "last_price": 20.64
+    },
+    {
+      "trades": 65,
+      "win_rate": 29.2,
+      "avg_r": -0.182,
+      "total_r": -11.84,
+      "pf": 0.75,
+      "max_dd": 13.65,
+      "disc": {
+        "n": 42,
+        "avg": 0.004,
+        "total": 0.16
+      },
+      "conf": {
+        "n": 23,
+        "avg": -0.522,
+        "total": -12.0
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-01T13:23:18Z",
+      "symbol": "KE=F",
+      "name": "KC wheat",
+      "group": "futures",
+      "candles": 9345,
+      "last_price": 591.5
     },
     {
       "trades": 37,
