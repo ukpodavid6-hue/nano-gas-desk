@@ -2,40 +2,29 @@
   "last_ok": {
     "scan": "2026-12-26T10:21:21Z",
     "normals": "2026-12-09T20:37:49Z",
-    "weather": "2026-12-26T19:44:16Z",
+    "weather": "2026-12-27T02:35:51Z",
     "storage": "2026-12-26T23:05:27Z",
     "positioning": "2026-12-26T23:05:27Z",
-    "storage_forecast": "2026-12-26T09:07:17Z",
-    "news": "2026-12-26T23:05:27Z",
-    "brains": "2026-12-26T23:05:27Z",
-    "brief": "2026-12-26T23:05:27Z",
-    "icc": "2026-12-26T23:05:27Z",
-    "paper_bot": "2026-12-26T23:05:27Z",
+    "storage_forecast": "2026-12-27T02:35:51Z",
+    "news": "2026-12-27T02:35:51Z",
+    "brains": "2026-12-27T02:35:51Z",
+    "brief": "2026-12-27T02:35:51Z",
+    "icc": "2026-12-27T02:35:51Z",
+    "paper_bot": "2026-12-27T02:35:51Z",
     "backtest": "2026-12-26T15:42:35Z",
-    "warroom": "2026-12-26T23:05:27Z"
+    "warroom": "2026-12-27T02:35:51Z"
   },
-  "errors": {
-    "weather": {
-      "at": "2026-12-26T23:05:27Z",
-      "error": "no weather data came back"
-    },
-    "storage_forecast": {
-      "at": "2026-12-26T23:05:27Z",
-      "error": "HTTP 429 from https://api.open-meteo.com/v1/forecast"
-    }
-  },
+  "errors": {},
   "robot_errors": {},
-  "last_run_utc": "2026-12-26T23:05:27Z",
+  "last_run_utc": "2026-12-27T02:35:51Z",
   "log": [
-    "weather          FAILED: no weather data came back",
-    "storage          ok (0.3s)",
-    "positioning      ok (3.5s)",
-    "storage_forecast FAILED: HTTP 429 from https://api.open-meteo.com/v1/forecast",
-    "news             ok (1.2s)",
-    "brains           ok (39.7s)",
+    "weather          ok (0.4s)",
+    "storage_forecast ok (0.4s)",
+    "news             ok (1.4s)",
+    "brains           ok (29.0s)",
     "brief            ok (0.0s)",
-    "icc              ok (0.2s)",
-    "paper_bot        ok (3.7s)",
+    "icc              ok (0.3s)",
+    "paper_bot        ok (6.9s)",
     "warroom          ok (0.0s)"
   ]
 }
