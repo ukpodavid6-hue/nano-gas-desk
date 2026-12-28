@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798445100,
+  "last_bar_ts": 1798484400,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -78,6 +78,19 @@
           "how": "target",
           "r": 1.902,
           "usd_per_micro": 2.5
+        },
+        {
+          "id": 5,
+          "side": "long",
+          "signal_utc": "2026-12-28T16:10:00Z",
+          "signal_price": 162.608,
+          "stop": 162.4822,
+          "target": 162.8596,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 162.5989990234375,
+          "entry_utc": "2026-12-28T16:15:00Z",
+          "bars": 34
         }
       ],
       "skipped": {
@@ -591,6 +604,19 @@
           "how": "target",
           "r": 1.902,
           "usd_per_micro": 2.5
+        },
+        {
+          "id": 29,
+          "side": "long",
+          "signal_utc": "2026-12-28T16:10:00Z",
+          "signal_price": 162.608,
+          "stop": 162.4822,
+          "target": 162.8596,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 162.5989990234375,
+          "entry_utc": "2026-12-28T16:15:00Z",
+          "bars": 34
         }
       ],
       "skipped": {
@@ -599,18 +625,18 @@
     }
   },
   "setup": {
-    "last_close": 162.79200744628906,
-    "last_candle_utc": "2026-12-28T08:05:00Z",
-    "long": "indication at 162.485 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 162.6490020751953,
+    "last_candle_utc": "2026-12-28T19:00:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 162.732) - continuation if a candle closes below 162.645",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T08:05:00Z",
-  "updated_utc": "2026-12-28T08:08:53Z",
+  "last_candle_utc": "2026-12-28T19:00:00Z",
+  "updated_utc": "2026-12-28T19:03:16Z",
   "stats": {
     "filtered": {
       "closed": 4,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 2,
@@ -643,7 +669,7 @@
     },
     "all": {
       "closed": 28,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 10
       },

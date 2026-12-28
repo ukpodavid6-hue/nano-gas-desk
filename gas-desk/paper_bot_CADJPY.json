@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798445100,
+  "last_bar_ts": 1798484400,
   "symbol": "CADJPY=X",
   "interval": "5m",
   "market": "CADJPY",
@@ -83,7 +83,7 @@
       "skipped": {
         "desk said stand down": 35,
         "already in a trade": 2,
-        "against the desk's call": 3
+        "against the desk's call": 4
       }
     },
     "all": {
@@ -501,6 +501,19 @@
           "how": "target",
           "r": 2.0,
           "usd_per_micro": 2.82
+        },
+        {
+          "id": 24,
+          "side": "short",
+          "signal_utc": "2026-12-28T14:35:00Z",
+          "signal_price": 113.255,
+          "stop": 113.4167,
+          "target": 112.9316,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 113.25499725341797,
+          "entry_utc": "2026-12-28T14:40:00Z",
+          "bars": 53
         }
       ],
       "skipped": {
@@ -509,14 +522,14 @@
     }
   },
   "setup": {
-    "last_close": 113.33999633789062,
-    "last_candle_utc": "2026-12-28T08:05:00Z",
-    "long": "indication at 113.063 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 113.24700164794922,
+    "last_candle_utc": "2026-12-28T19:00:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 113.253) - continuation if a candle closes below 113.184",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T08:05:00Z",
-  "updated_utc": "2026-12-28T08:08:53Z",
+  "last_candle_utc": "2026-12-28T19:00:00Z",
+  "updated_utc": "2026-12-28T19:03:16Z",
   "stats": {
     "filtered": {
       "closed": 4,
@@ -524,7 +537,7 @@
       "skipped": {
         "desk said stand down": 35,
         "already in a trade": 2,
-        "against the desk's call": 3
+        "against the desk's call": 4
       },
       "win_rate": 25.0,
       "avg_r": -0.242,
@@ -553,7 +566,7 @@
     },
     "all": {
       "closed": 23,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 21
       },

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798135197,
+  "last_bar_ts": 1798480798,
   "symbol": "SB=F",
   "interval": "5m",
   "market": "SB",
@@ -273,10 +273,15 @@
           "stop": 17.6362,
           "target": 17.3176,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 17.540000915527344,
           "entry_utc": "2026-12-24T17:20:00Z",
-          "bars": 10
+          "bars": 12,
+          "exit": 17.3176,
+          "exit_utc": "2026-12-28T13:05:00Z",
+          "how": "target",
+          "r": 2.312,
+          "usd_per_micro": 249.09
         }
       ],
       "skipped": {
@@ -285,14 +290,14 @@
     }
   },
   "setup": {
-    "last_close": 17.479999542236328,
-    "last_candle_utc": "2026-12-24T17:59:57Z",
+    "last_close": 17.09000015258789,
+    "last_candle_utc": "2026-12-28T17:59:58Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 17.170) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2026-12-24T17:59:57Z",
-  "updated_utc": "2026-12-28T08:08:53Z",
+  "last_candle_utc": "2026-12-28T17:59:58Z",
+  "updated_utc": "2026-12-28T19:03:16Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -302,17 +307,17 @@
       }
     },
     "all": {
-      "closed": 14,
-      "open": 1,
+      "closed": 15,
+      "open": 0,
       "skipped": {
         "already in a trade": 3
       },
-      "win_rate": 14.3,
-      "avg_r": -0.894,
-      "total_r": -12.51,
+      "win_rate": 20.0,
+      "avg_r": -0.68,
+      "total_r": -10.2,
       "max_dd_r": 12.51,
-      "profit_factor": 0.23,
-      "usd_per_micro": -1919.46,
+      "profit_factor": 0.37,
+      "usd_per_micro": -1670.37,
       "curve": [
         [
           "2026-12-10T12:10:00Z",
@@ -369,6 +374,10 @@
         [
           "2026-12-24T14:30:00Z",
           -12.514
+        ],
+        [
+          "2026-12-28T13:05:00Z",
+          -10.202
         ]
       ]
     }

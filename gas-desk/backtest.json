@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-27T16:39:11Z",
+  "run_utc": "2026-12-28T19:03:16Z",
   "symbol": "NG=F",
   "interval": "5m",
   "params": {
@@ -15,36 +15,36 @@
   },
   "results": {
     "Both sides": {
-      "trades": 104,
-      "win_rate": 38.5,
-      "avg_r": 0.137,
-      "total_r": 14.25,
-      "profit_factor": 1.22,
+      "trades": 105,
+      "win_rate": 40.0,
+      "avg_r": 0.18,
+      "total_r": 18.95,
+      "profit_factor": 1.29,
       "max_drawdown_r": 10.06,
-      "targets": 40,
-      "stops": 63,
+      "targets": 42,
+      "stops": 62,
       "timeouts": 1
     },
     "Longs only": {
-      "trades": 62,
-      "win_rate": 35.5,
-      "avg_r": 0.026,
-      "total_r": 1.59,
-      "profit_factor": 1.04,
-      "max_drawdown_r": 8.57,
+      "trades": 61,
+      "win_rate": 36.1,
+      "avg_r": 0.068,
+      "total_r": 4.16,
+      "profit_factor": 1.1,
+      "max_drawdown_r": 8.0,
       "targets": 22,
-      "stops": 39,
+      "stops": 38,
       "timeouts": 1
     },
     "Shorts only": {
       "trades": 63,
-      "win_rate": 41.3,
-      "avg_r": 0.23,
-      "total_r": 14.52,
-      "profit_factor": 1.39,
+      "win_rate": 42.9,
+      "avg_r": 0.273,
+      "total_r": 17.21,
+      "profit_factor": 1.48,
       "max_drawdown_r": 8.58,
-      "targets": 25,
-      "stops": 37,
+      "targets": 26,
+      "stops": 36,
       "timeouts": 1
     }
   }

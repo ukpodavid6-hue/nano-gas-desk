@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798445100,
+  "last_bar_ts": 1798484400,
   "symbol": "USDCAD=X",
   "interval": "5m",
   "market": "USDCAD",
@@ -208,7 +208,7 @@
       ],
       "skipped": {
         "already in a trade": 5,
-        "desk said stand down": 23,
+        "desk said stand down": 25,
         "against the desk's call": 2
       }
     },
@@ -675,30 +675,41 @@
           "status": "open",
           "entry": 1.4347000122070312,
           "entry_utc": "2026-12-28T01:15:00Z",
-          "bars": 83
+          "bars": 214
         }
       ],
       "skipped": {
-        "already in a trade": 15
+        "already in a trade": 17
       }
     }
   },
   "setup": {
-    "last_close": 1.4362800121307373,
-    "last_candle_utc": "2026-12-28T08:05:00Z",
-    "long": "indication at 1.436 - waiting for the pullback",
+    "last_close": 1.4357999563217163,
+    "last_candle_utc": "2026-12-28T19:00:00Z",
+    "long": "pullback reached (extreme 1.436) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
-    "idea": null
+    "idea": {
+      "side": "short",
+      "entry": 1.4362000226974487,
+      "stop": 1.4375040938696306,
+      "target": 1.433591880353085,
+      "signal_utc": "2026-12-28T18:55:00Z",
+      "desk_call": "none",
+      "agrees": false,
+      "near_event": false,
+      "risk_per_micro_usd": 0.91,
+      "micro": "micro lot (1,000 USD)"
+    }
   },
-  "last_candle_utc": "2026-12-28T08:05:00Z",
-  "updated_utc": "2026-12-28T08:08:53Z",
+  "last_candle_utc": "2026-12-28T19:00:00Z",
+  "updated_utc": "2026-12-28T19:03:16Z",
   "stats": {
     "filtered": {
       "closed": 11,
       "open": 0,
       "skipped": {
         "already in a trade": 5,
-        "desk said stand down": 23,
+        "desk said stand down": 25,
         "against the desk's call": 2
       },
       "win_rate": 18.2,
@@ -758,7 +769,7 @@
       "closed": 25,
       "open": 1,
       "skipped": {
-        "already in a trade": 15
+        "already in a trade": 17
       },
       "win_rate": 24.0,
       "avg_r": -0.275,
