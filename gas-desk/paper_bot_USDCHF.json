@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798185532,
+  "last_bar_ts": 1798419900,
   "symbol": "USDCHF=X",
   "interval": "5m",
   "market": "USDCHF",
@@ -46,7 +46,7 @@
       ],
       "skipped": {
         "desk said stand down": 30,
-        "against the desk's call": 7,
+        "against the desk's call": 8,
         "already in a trade": 2
       }
     },
@@ -369,41 +369,30 @@
           "status": "open",
           "entry": 0.8611000180244446,
           "entry_utc": "2026-12-25T07:58:52Z",
-          "bars": 1
+          "bars": 15
         }
       ],
       "skipped": {
-        "already in a trade": 23
+        "already in a trade": 24
       }
     }
   },
   "setup": {
-    "last_close": 0.8611000180244446,
-    "last_candle_utc": "2026-12-25T07:55:00Z",
+    "last_close": 0.8618800044059753,
+    "last_candle_utc": "2026-12-28T01:05:00Z",
     "long": "waiting for a bullish indication",
-    "short": "indication at 0.862 - waiting for the pullback",
-    "idea": {
-      "side": "short",
-      "entry": 0.8611000180244446,
-      "stop": 0.8634867790729992,
-      "target": 0.8563264959273353,
-      "signal_utc": "2026-12-25T07:55:00Z",
-      "desk_call": "long",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 2.76,
-      "micro": "micro lot (1,000 USD)"
-    }
+    "short": "waiting for a bearish indication",
+    "idea": null
   },
-  "last_candle_utc": "2026-12-25T07:55:00Z",
-  "updated_utc": "2026-12-27T21:03:03Z",
+  "last_candle_utc": "2026-12-28T01:05:00Z",
+  "updated_utc": "2026-12-28T01:07:47Z",
   "stats": {
     "filtered": {
       "closed": 2,
       "open": 0,
       "skipped": {
         "desk said stand down": 30,
-        "against the desk's call": 7,
+        "against the desk's call": 8,
         "already in a trade": 2
       },
       "win_rate": 50.0,
@@ -427,7 +416,7 @@
       "closed": 17,
       "open": 1,
       "skipped": {
-        "already in a trade": 23
+        "already in a trade": 24
       },
       "win_rate": 41.2,
       "avg_r": 0.164,

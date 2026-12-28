@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798243140,
+  "last_bar_ts": 1798419900,
   "symbol": "EURAUD=X",
   "interval": "5m",
   "market": "EURAUD",
@@ -477,7 +477,7 @@
           "status": "open",
           "entry": 1.6416300535202026,
           "entry_utc": "2026-12-24T15:55:00Z",
-          "bars": 221
+          "bars": 235
         }
       ],
       "skipped": {
@@ -486,14 +486,14 @@
     }
   },
   "setup": {
-    "last_close": 1.639490008354187,
-    "last_candle_utc": "2026-12-25T22:25:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "indication at 1.640 - waiting for the pullback",
+    "last_close": 1.642199993133545,
+    "last_candle_utc": "2026-12-28T01:05:00Z",
+    "long": "pullback reached (extreme 1.642) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-25T22:25:00Z",
-  "updated_utc": "2026-12-27T21:03:03Z",
+  "last_candle_utc": "2026-12-28T01:05:00Z",
+  "updated_utc": "2026-12-28T01:07:47Z",
   "stats": {
     "filtered": {
       "closed": 10,

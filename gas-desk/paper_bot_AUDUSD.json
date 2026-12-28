@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798243140,
+  "last_bar_ts": 1798419900,
   "symbol": "AUDUSD=X",
   "interval": "5m",
   "market": "AUDUSD",
@@ -617,14 +617,14 @@
     }
   },
   "setup": {
-    "last_close": 0.6525711417198181,
-    "last_candle_utc": "2026-12-25T23:25:00Z",
-    "long": "indication at 0.652 - waiting for the pullback",
-    "short": "waiting for a bearish indication",
+    "last_close": 0.6518055200576782,
+    "last_candle_utc": "2026-12-28T01:05:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 0.652) - continuation if a candle closes below 0.651",
     "idea": null
   },
-  "last_candle_utc": "2026-12-25T23:25:00Z",
-  "updated_utc": "2026-12-27T21:03:03Z",
+  "last_candle_utc": "2026-12-28T01:05:00Z",
+  "updated_utc": "2026-12-28T01:07:47Z",
   "stats": {
     "filtered": {
       "closed": 10,

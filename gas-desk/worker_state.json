@@ -2,28 +2,29 @@
   "last_ok": {
     "scan": "2026-12-27T10:31:44Z",
     "normals": "2026-12-09T20:37:49Z",
-    "weather": "2026-12-27T21:03:03Z",
-    "storage": "2026-12-27T16:39:11Z",
+    "weather": "2026-12-28T01:07:47Z",
+    "storage": "2026-12-28T01:07:47Z",
     "positioning": "2026-12-27T16:39:11Z",
     "storage_forecast": "2026-12-27T16:39:11Z",
-    "news": "2026-12-27T21:03:03Z",
-    "brains": "2026-12-27T21:03:03Z",
-    "brief": "2026-12-27T21:03:03Z",
-    "icc": "2026-12-27T21:03:03Z",
-    "paper_bot": "2026-12-27T21:03:03Z",
+    "news": "2026-12-28T01:07:47Z",
+    "brains": "2026-12-28T01:07:47Z",
+    "brief": "2026-12-28T01:07:47Z",
+    "icc": "2026-12-28T01:07:47Z",
+    "paper_bot": "2026-12-28T01:07:47Z",
     "backtest": "2026-12-27T16:39:11Z",
-    "warroom": "2026-12-27T21:03:03Z"
+    "warroom": "2026-12-28T01:07:47Z"
   },
   "errors": {},
   "robot_errors": {},
-  "last_run_utc": "2026-12-27T21:03:03Z",
+  "last_run_utc": "2026-12-28T01:07:47Z",
   "log": [
-    "weather          ok (0.1s)",
-    "news             ok (1.0s)",
-    "brains           ok (25.7s)",
+    "weather          ok (0.2s)",
+    "storage          ok (0.3s)",
+    "news             ok (1.2s)",
+    "brains           ok (102.0s)",
     "brief            ok (0.0s)",
     "icc              ok (0.2s)",
-    "paper_bot        ok (4.1s)",
+    "paper_bot        ok (3.6s)",
     "warroom          ok (0.0s)"
   ]
 }
