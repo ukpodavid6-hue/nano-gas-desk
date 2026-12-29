@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798484400,
+  "last_bar_ts": 1798510800,
   "symbol": "AUDUSD=X",
   "interval": "5m",
   "market": "AUDUSD",
@@ -191,7 +191,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 9,
-        "desk said stand down": 29
+        "desk said stand down": 31
       }
     },
     "all": {
@@ -657,23 +657,23 @@
           "status": "open",
           "entry": 0.6507874727249146,
           "entry_utc": "2026-12-28T15:05:00Z",
-          "bars": 48
+          "bars": 136
         }
       ],
       "skipped": {
-        "already in a trade": 26
+        "already in a trade": 28
       }
     }
   },
   "setup": {
-    "last_close": 0.6509145498275757,
-    "last_candle_utc": "2026-12-28T19:00:00Z",
-    "long": "waiting for a bullish indication",
+    "last_close": 0.6512112617492676,
+    "last_candle_utc": "2026-12-29T02:20:00Z",
+    "long": "pullback reached (extreme 0.651) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T19:00:00Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-29T02:20:00Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 10,
@@ -681,7 +681,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 9,
-        "desk said stand down": 29
+        "desk said stand down": 31
       },
       "win_rate": 50.0,
       "avg_r": 0.484,
@@ -736,7 +736,7 @@
       "closed": 25,
       "open": 1,
       "skipped": {
-        "already in a trade": 26
+        "already in a trade": 28
       },
       "win_rate": 40.0,
       "avg_r": 0.112,

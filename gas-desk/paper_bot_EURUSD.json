@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1798484400,
+  "last_bar_ts": 1798510800,
   "symbol": "EURUSD=X",
   "interval": "5m",
   "market": "EURUSD",
@@ -198,13 +198,13 @@
           "status": "open",
           "entry": 1.0686043500900269,
           "entry_utc": "2026-12-28T11:00:00Z",
-          "bars": 97
+          "bars": 185
         }
       ],
       "skipped": {
         "against the desk's call": 8,
         "desk said stand down": 20,
-        "already in a trade": 3
+        "already in a trade": 4
       }
     },
     "all": {
@@ -670,23 +670,23 @@
           "status": "open",
           "entry": 1.0686043500900269,
           "entry_utc": "2026-12-28T11:00:00Z",
-          "bars": 97
+          "bars": 185
         }
       ],
       "skipped": {
-        "already in a trade": 16
+        "already in a trade": 17
       }
     }
   },
   "setup": {
-    "last_close": 1.067121982574463,
-    "last_candle_utc": "2026-12-28T19:00:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 1.067) - continuation if a candle closes below 1.067",
+    "last_close": 1.0675777196884155,
+    "last_candle_utc": "2026-12-29T02:20:00Z",
+    "long": "pullback reached (extreme 1.067) - waiting for a small swing to form",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T19:00:00Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-29T02:20:00Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 10,
@@ -694,7 +694,7 @@
       "skipped": {
         "against the desk's call": 8,
         "desk said stand down": 20,
-        "already in a trade": 3
+        "already in a trade": 4
       },
       "win_rate": 30.0,
       "avg_r": -0.188,
@@ -749,7 +749,7 @@
       "closed": 25,
       "open": 1,
       "skipped": {
-        "already in a trade": 16
+        "already in a trade": 17
       },
       "win_rate": 28.0,
       "avg_r": -0.154,

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1798484032,
+  "last_bar_ts": 1798510518,
   "symbol": "ZC=F",
   "interval": "5m",
   "market": "ZC",
@@ -108,7 +108,7 @@
           "status": "open",
           "entry": 438.0,
           "entry_utc": "2026-12-28T14:35:00Z",
-          "bars": 53
+          "bars": 75
         }
       ],
       "skipped": {
@@ -328,7 +328,7 @@
           "status": "open",
           "entry": 438.0,
           "entry_utc": "2026-12-28T14:35:00Z",
-          "bars": 53
+          "bars": 75
         }
       ],
       "skipped": {
@@ -337,14 +337,14 @@
     }
   },
   "setup": {
-    "last_close": 438.5,
-    "last_candle_utc": "2026-12-28T18:53:52Z",
+    "last_close": 438.75,
+    "last_candle_utc": "2026-12-29T02:15:18Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 439.250) - continuation if a candle closes below 437.750",
+    "short": "pullback reached (extreme 439.250) - continuation if a candle closes below 438.500",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T18:53:52Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-29T02:15:18Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 5,

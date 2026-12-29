@@ -15,14 +15,14 @@
     }
   },
   "setup": {
-    "last_close": 226.375,
-    "last_candle_utc": "2026-12-28T18:54:03Z",
+    "last_close": 226.3249969482422,
+    "last_candle_utc": "2026-12-28T19:04:54Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T18:54:03Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-28T19:04:54Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 0,

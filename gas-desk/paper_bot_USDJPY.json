@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798484400,
+  "last_bar_ts": 1798511100,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -90,12 +90,12 @@
           "status": "open",
           "entry": 162.5989990234375,
           "entry_utc": "2026-12-28T16:15:00Z",
-          "bars": 34
+          "bars": 123
         }
       ],
       "skipped": {
         "desk said stand down": 27,
-        "already in a trade": 2,
+        "already in a trade": 4,
         "against the desk's call": 5
       }
     },
@@ -616,30 +616,30 @@
           "status": "open",
           "entry": 162.5989990234375,
           "entry_utc": "2026-12-28T16:15:00Z",
-          "bars": 34
+          "bars": 123
         }
       ],
       "skipped": {
-        "already in a trade": 10
+        "already in a trade": 12
       }
     }
   },
   "setup": {
-    "last_close": 162.6490020751953,
-    "last_candle_utc": "2026-12-28T19:00:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 162.732) - continuation if a candle closes below 162.645",
+    "last_close": 162.70899963378906,
+    "last_candle_utc": "2026-12-29T02:25:00Z",
+    "long": "pullback reached (extreme 162.702) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 162.733) - continuation if a candle closes below 162.612",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T19:00:00Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-29T02:25:00Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 4,
       "open": 1,
       "skipped": {
         "desk said stand down": 27,
-        "already in a trade": 2,
+        "already in a trade": 4,
         "against the desk's call": 5
       },
       "win_rate": 50.0,
@@ -671,7 +671,7 @@
       "closed": 28,
       "open": 1,
       "skipped": {
-        "already in a trade": 10
+        "already in a trade": 12
       },
       "win_rate": 21.4,
       "avg_r": -0.358,

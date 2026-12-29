@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798484033,
+  "last_bar_ts": 1798510159,
   "symbol": "KE=F",
   "interval": "5m",
   "market": "KE",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 31
+        "desk said stand down": 32
       }
     },
     "all": {
@@ -258,36 +258,36 @@
           "status": "open",
           "entry": 581.0,
           "entry_utc": "2026-12-28T14:35:00Z",
-          "bars": 53
+          "bars": 73
         }
       ],
       "skipped": {
-        "already in a trade": 17
+        "already in a trade": 18
       }
     }
   },
   "setup": {
-    "last_close": 581.25,
-    "last_candle_utc": "2026-12-28T18:53:53Z",
+    "last_close": 580.5,
+    "last_candle_utc": "2026-12-29T02:09:19Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 582.500) - continuation if a candle closes below 579.250",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-28T18:53:53Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-29T02:09:19Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 31
+        "desk said stand down": 32
       }
     },
     "all": {
       "closed": 13,
       "open": 1,
       "skipped": {
-        "already in a trade": 17
+        "already in a trade": 18
       },
       "win_rate": 15.4,
       "avg_r": -0.581,

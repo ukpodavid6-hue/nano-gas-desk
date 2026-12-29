@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798484040,
+  "last_bar_ts": 1798510540,
   "symbol": "BTC=F",
   "interval": "5m",
   "market": "BTC",
@@ -335,7 +335,7 @@
       "skipped": {
         "already in a trade": 10,
         "against the desk's call": 13,
-        "desk said stand down": 8
+        "desk said stand down": 9
       }
     },
     "all": {
@@ -870,10 +870,33 @@
           "stop": 48879.8577,
           "target": 48190.2846,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 48650.0,
           "entry_utc": "2026-12-28T18:54:00Z",
-          "bars": 1
+          "bars": 15,
+          "exit": 48879.8577,
+          "exit_utc": "2026-12-28T20:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -22.99
+        },
+        {
+          "id": 31,
+          "side": "long",
+          "signal_utc": "2026-12-29T01:10:00Z",
+          "signal_price": 49320.0,
+          "stop": 49004.8451,
+          "target": 49950.3097,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 49370.0,
+          "entry_utc": "2026-12-29T01:15:00Z",
+          "bars": 10,
+          "exit": 49004.8451,
+          "exit_utc": "2026-12-29T02:05:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -36.52
         }
       ],
       "skipped": {
@@ -882,25 +905,14 @@
     }
   },
   "setup": {
-    "last_close": 48650.0,
-    "last_candle_utc": "2026-12-28T18:54:00Z",
+    "last_close": 48950.0,
+    "last_candle_utc": "2026-12-29T02:15:40Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
-    "idea": {
-      "side": "short",
-      "entry": 48650.0,
-      "stop": 48879.85771447543,
-      "target": 48190.28457104914,
-      "signal_utc": "2026-12-28T18:50:00Z",
-      "desk_call": "none",
-      "agrees": false,
-      "near_event": false,
-      "risk_per_micro_usd": 22.99,
-      "micro": "MBT micro (0.1 BTC)"
-    }
+    "short": "indication at 49030.000 - waiting for the pullback",
+    "idea": null
   },
-  "last_candle_utc": "2026-12-28T18:54:00Z",
-  "updated_utc": "2026-12-28T19:03:16Z",
+  "last_candle_utc": "2026-12-29T02:15:40Z",
+  "updated_utc": "2026-12-29T02:25:09Z",
   "stats": {
     "filtered": {
       "closed": 18,
@@ -908,7 +920,7 @@
       "skipped": {
         "already in a trade": 10,
         "against the desk's call": 13,
-        "desk said stand down": 8
+        "desk said stand down": 9
       },
       "win_rate": 44.4,
       "avg_r": 0.29,
@@ -992,17 +1004,17 @@
       ]
     },
     "all": {
-      "closed": 29,
-      "open": 1,
+      "closed": 31,
+      "open": 0,
       "skipped": {
         "already in a trade": 19
       },
-      "win_rate": 31.0,
-      "avg_r": -0.249,
-      "total_r": -7.21,
-      "max_dd_r": 13.46,
-      "profit_factor": 0.68,
-      "usd_per_micro": -230.61,
+      "win_rate": 29.0,
+      "avg_r": -0.297,
+      "total_r": -9.21,
+      "max_dd_r": 15.44,
+      "profit_factor": 0.62,
+      "usd_per_micro": -290.12,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -1119,6 +1131,14 @@
         [
           "2026-12-28T16:25:00Z",
           -7.211
+        ],
+        [
+          "2026-12-28T20:00:00Z",
+          -8.211
+        ],
+        [
+          "2026-12-29T02:05:00Z",
+          -9.211
         ]
       ]
     }
