@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798566247,
+  "last_bar_ts": 1798568998,
   "symbol": "KC=F",
   "interval": "5m",
   "market": "KC",
@@ -333,7 +333,7 @@
           "status": "open",
           "entry": 287.0,
           "entry_utc": "2026-12-28T15:05:00Z",
-          "bars": 115
+          "bars": 125
         }
       ],
       "skipped": {
@@ -342,14 +342,14 @@
     }
   },
   "setup": {
-    "last_close": 282.0,
-    "last_candle_utc": "2026-12-29T17:44:07Z",
+    "last_close": 282.04998779296875,
+    "last_candle_utc": "2026-12-29T18:29:58Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T17:44:07Z",
-  "updated_utc": "2026-12-29T18:03:43Z",
+  "last_candle_utc": "2026-12-29T18:29:58Z",
+  "updated_utc": "2026-12-29T23:41:36Z",
   "stats": {
     "filtered": {
       "closed": 5,

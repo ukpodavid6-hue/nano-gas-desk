@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798567200,
+  "last_bar_ts": 1798587600,
   "symbol": "EURAUD=X",
   "interval": "5m",
   "market": "EURAUD",
@@ -191,7 +191,7 @@
       "skipped": {
         "already in a trade": 6,
         "against the desk's call": 4,
-        "desk said stand down": 18
+        "desk said stand down": 19
       }
     },
     "all": {
@@ -573,6 +573,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1.83
+        },
+        {
+          "id": 22,
+          "side": "short",
+          "signal_utc": "2026-12-29T21:55:00Z",
+          "signal_price": 1.6342,
+          "stop": 1.6368,
+          "target": 1.6289,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 1.6342300176620483,
+          "entry_utc": "2026-12-29T22:00:00Z",
+          "bars": 21
         }
       ],
       "skipped": {
@@ -581,14 +594,14 @@
     }
   },
   "setup": {
-    "last_close": 1.6353399753570557,
-    "last_candle_utc": "2026-12-29T18:00:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "indication at 1.637 - waiting for the pullback",
+    "last_close": 1.6363099813461304,
+    "last_candle_utc": "2026-12-29T23:40:00Z",
+    "long": "indication at 1.636 - waiting for the pullback",
+    "short": "pullback reached (extreme 1.636) - continuation if a candle closes below 1.635",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T18:00:00Z",
-  "updated_utc": "2026-12-29T18:03:43Z",
+  "last_candle_utc": "2026-12-29T23:40:00Z",
+  "updated_utc": "2026-12-29T23:41:36Z",
   "stats": {
     "filtered": {
       "closed": 10,
@@ -596,7 +609,7 @@
       "skipped": {
         "already in a trade": 6,
         "against the desk's call": 4,
-        "desk said stand down": 18
+        "desk said stand down": 19
       },
       "win_rate": 30.0,
       "avg_r": -0.073,
@@ -649,7 +662,7 @@
     },
     "all": {
       "closed": 21,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 17
       },

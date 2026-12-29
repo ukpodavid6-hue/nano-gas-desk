@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798567200,
+  "last_bar_ts": 1798587600,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -96,12 +96,30 @@
           "how": "time",
           "r": 0.36,
           "usd_per_micro": 0.26
+        },
+        {
+          "id": 6,
+          "side": "long",
+          "signal_utc": "2026-12-29T21:45:00Z",
+          "signal_price": 162.764,
+          "stop": 162.7016,
+          "target": 162.8889,
+          "desk_call": "long",
+          "status": "closed",
+          "entry": 162.75599670410156,
+          "entry_utc": "2026-12-29T21:50:00Z",
+          "bars": 2,
+          "exit": 162.7016,
+          "exit_utc": "2026-12-29T21:55:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.34
         }
       ],
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 7,
-        "against the desk's call": 5
+        "against the desk's call": 6
       }
     },
     "all": {
@@ -627,6 +645,37 @@
           "how": "time",
           "r": 0.36,
           "usd_per_micro": 0.26
+        },
+        {
+          "id": 30,
+          "side": "long",
+          "signal_utc": "2026-12-29T21:45:00Z",
+          "signal_price": 162.764,
+          "stop": 162.7016,
+          "target": 162.8889,
+          "desk_call": "long",
+          "status": "closed",
+          "entry": 162.75599670410156,
+          "entry_utc": "2026-12-29T21:50:00Z",
+          "bars": 2,
+          "exit": 162.7016,
+          "exit_utc": "2026-12-29T21:55:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.34
+        },
+        {
+          "id": 31,
+          "side": "short",
+          "signal_utc": "2026-12-29T22:00:00Z",
+          "signal_price": 162.618,
+          "stop": 162.777,
+          "target": 162.3,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 162.61599731445312,
+          "entry_utc": "2026-12-29T22:05:00Z",
+          "bars": 20
         }
       ],
       "skipped": {
@@ -635,29 +684,29 @@
     }
   },
   "setup": {
-    "last_close": 162.70700073242188,
-    "last_candle_utc": "2026-12-29T18:00:00Z",
+    "last_close": 162.71200561523438,
+    "last_candle_utc": "2026-12-29T23:40:00Z",
     "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 162.744) - continuation if a candle closes below 162.678",
+    "short": "pullback reached (extreme 162.751) - continuation if a candle closes below 162.671",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T18:00:00Z",
-  "updated_utc": "2026-12-29T18:03:43Z",
+  "last_candle_utc": "2026-12-29T23:40:00Z",
+  "updated_utc": "2026-12-29T23:41:36Z",
   "stats": {
     "filtered": {
-      "closed": 5,
+      "closed": 6,
       "open": 0,
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 7,
-        "against the desk's call": 5
+        "against the desk's call": 6
       },
-      "win_rate": 60.0,
-      "avg_r": 0.421,
-      "total_r": 2.1,
+      "win_rate": 50.0,
+      "avg_r": 0.184,
+      "total_r": 1.1,
       "max_dd_r": 1.0,
-      "profit_factor": 2.05,
-      "usd_per_micro": 2.34,
+      "profit_factor": 1.37,
+      "usd_per_micro": 2.0,
       "curve": [
         [
           "2026-12-23T00:15:00Z",
@@ -678,21 +727,25 @@
         [
           "2026-12-29T16:10:00Z",
           2.103
+        ],
+        [
+          "2026-12-29T21:55:00Z",
+          1.103
         ]
       ]
     },
     "all": {
-      "closed": 29,
-      "open": 0,
+      "closed": 30,
+      "open": 1,
       "skipped": {
         "already in a trade": 15
       },
-      "win_rate": 24.1,
-      "avg_r": -0.333,
-      "total_r": -9.66,
+      "win_rate": 23.3,
+      "avg_r": -0.355,
+      "total_r": -10.66,
       "max_dd_r": 11.92,
-      "profit_factor": 0.56,
-      "usd_per_micro": -7.3,
+      "profit_factor": 0.54,
+      "usd_per_micro": -7.64,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -809,6 +862,10 @@
         [
           "2026-12-29T16:10:00Z",
           -9.656
+        ],
+        [
+          "2026-12-29T21:55:00Z",
+          -10.656
         ]
       ]
     }

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798566851,
+  "last_bar_ts": 1798587115,
   "symbol": "RTY=F",
   "interval": "5m",
   "market": "RTY",
@@ -436,10 +436,15 @@
           "stop": 2701.1688,
           "target": 2717.7623,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 2706.800048828125,
           "entry_utc": "2026-12-29T17:25:00Z",
-          "bars": 7
+          "bars": 9,
+          "exit": 2701.1688,
+          "exit_utc": "2026-12-29T18:00:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -28.16
         }
       ],
       "skipped": {
@@ -448,14 +453,14 @@
     }
   },
   "setup": {
-    "last_close": 2702.89990234375,
-    "last_candle_utc": "2026-12-29T17:54:11Z",
+    "last_close": 2704.800048828125,
+    "last_candle_utc": "2026-12-29T23:31:55Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 2706.400) - continuation if a candle closes below 2703.700",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T17:54:11Z",
-  "updated_utc": "2026-12-29T18:03:43Z",
+  "last_candle_utc": "2026-12-29T23:31:55Z",
+  "updated_utc": "2026-12-29T23:41:36Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -466,17 +471,17 @@
       }
     },
     "all": {
-      "closed": 23,
-      "open": 1,
+      "closed": 24,
+      "open": 0,
       "skipped": {
         "already in a trade": 18
       },
-      "win_rate": 34.8,
-      "avg_r": -0.105,
-      "total_r": -2.4,
+      "win_rate": 33.3,
+      "avg_r": -0.142,
+      "total_r": -3.4,
       "max_dd_r": 10.31,
-      "profit_factor": 0.85,
-      "usd_per_micro": 49.02,
+      "profit_factor": 0.8,
+      "usd_per_micro": 20.86,
       "curve": [
         [
           "2026-12-10T13:30:00Z",
@@ -569,6 +574,10 @@
         [
           "2026-12-29T08:45:00Z",
           -2.405
+        ],
+        [
+          "2026-12-29T18:00:00Z",
+          -3.405
         ]
       ]
     }
