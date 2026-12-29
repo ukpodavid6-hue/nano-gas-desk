@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1798510528,
+  "last_bar_ts": 1798538009,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -302,15 +302,20 @@
           "stop": 2.7731,
           "target": 2.7308,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 2.759999990463257,
           "entry_utc": "2026-12-29T00:25:00Z",
-          "bars": 24
+          "bars": 45,
+          "exit": 2.7308,
+          "exit_utc": "2026-12-29T04:00:00Z",
+          "how": "target",
+          "r": 2.229,
+          "usd_per_micro": 29.2
         }
       ],
       "skipped": {
         "against the desk's call": 12,
-        "desk said stand down": 12,
+        "desk said stand down": 13,
         "already in a trade": 6
       }
     },
@@ -900,10 +905,33 @@
           "stop": 2.7731,
           "target": 2.7308,
           "desk_call": "short",
-          "status": "open",
+          "status": "closed",
           "entry": 2.759999990463257,
           "entry_utc": "2026-12-29T00:25:00Z",
-          "bars": 24
+          "bars": 45,
+          "exit": 2.7308,
+          "exit_utc": "2026-12-29T04:00:00Z",
+          "how": "target",
+          "r": 2.229,
+          "usd_per_micro": 29.2
+        },
+        {
+          "id": 34,
+          "side": "short",
+          "signal_utc": "2026-12-29T05:55:00Z",
+          "signal_price": 2.743,
+          "stop": 2.7561,
+          "target": 2.7169,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 2.743000030517578,
+          "entry_utc": "2026-12-29T06:00:00Z",
+          "bars": 14,
+          "exit": 2.7561,
+          "exit_utc": "2026-12-29T07:05:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -13.1
         }
       ],
       "skipped": {
@@ -911,22 +939,22 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-29T02:15:28Z",
+  "last_candle_utc": "2026-12-29T09:53:29Z",
   "stats": {
     "filtered": {
-      "closed": 16,
-      "open": 1,
+      "closed": 17,
+      "open": 0,
       "skipped": {
         "against the desk's call": 12,
-        "desk said stand down": 12,
+        "desk said stand down": 13,
         "already in a trade": 6
       },
-      "win_rate": 43.8,
-      "avg_r": 0.297,
-      "total_r": 4.76,
+      "win_rate": 47.1,
+      "avg_r": 0.411,
+      "total_r": 6.99,
       "max_dd_r": 3.04,
-      "profit_factor": 1.53,
-      "usd_per_micro": 72.3,
+      "profit_factor": 1.78,
+      "usd_per_micro": 101.5,
       "curve": [
         [
           "2026-12-10T03:30:00Z",
@@ -991,21 +1019,25 @@
         [
           "2026-12-24T01:40:00Z",
           4.759
+        ],
+        [
+          "2026-12-29T04:00:00Z",
+          6.988
         ]
       ]
     },
     "all": {
-      "closed": 32,
-      "open": 1,
+      "closed": 34,
+      "open": 0,
       "skipped": {
         "already in a trade": 14
       },
-      "win_rate": 34.4,
-      "avg_r": 0.028,
-      "total_r": 0.9,
+      "win_rate": 35.3,
+      "avg_r": 0.063,
+      "total_r": 2.13,
       "max_dd_r": 6.75,
-      "profit_factor": 1.04,
-      "usd_per_micro": -224.3,
+      "profit_factor": 1.1,
+      "usd_per_micro": -208.2,
       "curve": [
         [
           "2026-12-10T03:30:00Z",
@@ -1134,16 +1166,24 @@
         [
           "2026-12-28T21:20:00Z",
           0.898
+        ],
+        [
+          "2026-12-29T04:00:00Z",
+          3.127
+        ],
+        [
+          "2026-12-29T07:05:00Z",
+          2.127
         ]
       ]
     }
   },
   "setup": {
-    "last_close": 2.747999906539917,
-    "last_candle_utc": "2026-12-29T02:15:28Z",
-    "long": "pullback reached (extreme 2.740) - continuation if a candle closes above 2.755",
+    "last_close": 2.7669999599456787,
+    "last_candle_utc": "2026-12-29T09:53:29Z",
+    "long": "pullback reached (extreme 2.765) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "updated_utc": "2026-12-29T02:25:09Z"
+  "updated_utc": "2026-12-29T10:03:16Z"
 }

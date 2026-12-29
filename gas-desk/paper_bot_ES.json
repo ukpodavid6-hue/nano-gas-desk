@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798510559,
+  "last_bar_ts": 1798538015,
   "symbol": "ES=F",
   "interval": "5m",
   "market": "ES",
@@ -171,7 +171,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 18,
+        "desk said stand down": 19,
         "against the desk's call": 8,
         "already in a trade": 1
       }
@@ -591,6 +591,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -88.41
+        },
+        {
+          "id": 24,
+          "side": "long",
+          "signal_utc": "2026-12-29T02:25:00Z",
+          "signal_price": 7477.75,
+          "stop": 7466.3532,
+          "target": 7500.5437,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 7478.0,
+          "entry_utc": "2026-12-29T02:30:00Z",
+          "bars": 89
         }
       ],
       "skipped": {
@@ -599,20 +612,20 @@
     }
   },
   "setup": {
-    "last_close": 7472.75,
-    "last_candle_utc": "2026-12-29T02:15:59Z",
-    "long": "pullback reached (extreme 7467.000) - continuation if a candle closes above 7476.250",
-    "short": "pullback reached (extreme 7476.250) - continuation if a candle closes below 7469.500",
+    "last_close": 7469.5,
+    "last_candle_utc": "2026-12-29T09:53:35Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 7480.750 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T02:15:59Z",
-  "updated_utc": "2026-12-29T02:25:09Z",
+  "last_candle_utc": "2026-12-29T09:53:35Z",
+  "updated_utc": "2026-12-29T10:03:16Z",
   "stats": {
     "filtered": {
       "closed": 9,
       "open": 0,
       "skipped": {
-        "desk said stand down": 18,
+        "desk said stand down": 19,
         "against the desk's call": 8,
         "already in a trade": 1
       },
@@ -663,7 +676,7 @@
     },
     "all": {
       "closed": 23,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 13
       },
