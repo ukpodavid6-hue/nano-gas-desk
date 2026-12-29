@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798538400,
+  "last_bar_ts": 1798567200,
   "symbol": "GBPJPY=X",
   "interval": "5m",
   "market": "GBPJPY",
@@ -8,7 +8,7 @@
     "filtered": {
       "trades": [],
       "skipped": {
-        "desk said stand down": 40,
+        "desk said stand down": 42,
         "against the desk's call": 1
       }
     },
@@ -481,6 +481,42 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -1.42
+        },
+        {
+          "id": 27,
+          "side": "long",
+          "signal_utc": "2026-12-29T11:30:00Z",
+          "signal_price": 208.211,
+          "stop": 207.9636,
+          "target": 208.7059,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 208.21099853515625,
+          "entry_utc": "2026-12-29T11:35:00Z",
+          "bars": 24,
+          "exit": 207.9636,
+          "exit_utc": "2026-12-29T13:30:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -1.53
+        },
+        {
+          "id": 28,
+          "side": "long",
+          "signal_utc": "2026-12-29T14:30:00Z",
+          "signal_price": 208.21,
+          "stop": 207.9439,
+          "target": 208.7422,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 208.21600341796875,
+          "entry_utc": "2026-12-29T14:35:00Z",
+          "bars": 5,
+          "exit": 207.9439,
+          "exit_utc": "2026-12-29T14:55:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -1.68
         }
       ],
       "skipped": {
@@ -489,35 +525,35 @@
     }
   },
   "setup": {
-    "last_close": 208.05299377441406,
-    "last_candle_utc": "2026-12-29T10:00:00Z",
-    "long": "pullback reached (extreme 208.031) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
+    "last_close": 207.1300048828125,
+    "last_candle_utc": "2026-12-29T18:00:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 207.222 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T10:00:00Z",
-  "updated_utc": "2026-12-29T10:03:16Z",
+  "last_candle_utc": "2026-12-29T18:00:00Z",
+  "updated_utc": "2026-12-29T18:03:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
       "open": 0,
       "skipped": {
-        "desk said stand down": 40,
+        "desk said stand down": 42,
         "against the desk's call": 1
       }
     },
     "all": {
-      "closed": 26,
+      "closed": 28,
       "open": 0,
       "skipped": {
         "already in a trade": 15
       },
-      "win_rate": 30.8,
-      "avg_r": -0.083,
-      "total_r": -2.17,
-      "max_dd_r": 6.02,
-      "profit_factor": 0.88,
-      "usd_per_micro": -5.12,
+      "win_rate": 28.6,
+      "avg_r": -0.149,
+      "total_r": -4.17,
+      "max_dd_r": 6.11,
+      "profit_factor": 0.79,
+      "usd_per_micro": -8.33,
       "curve": [
         [
           "2026-12-11T14:55:00Z",
@@ -622,6 +658,14 @@
         [
           "2026-12-29T07:55:00Z",
           -2.171
+        ],
+        [
+          "2026-12-29T13:30:00Z",
+          -3.171
+        ],
+        [
+          "2026-12-29T14:55:00Z",
+          -4.171
         ]
       ]
     }

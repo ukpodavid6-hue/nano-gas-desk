@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:32:47Z",
-  "last_bar_ts": 1798537982,
+  "last_bar_ts": 1798566848,
   "symbol": "ZW=F",
   "interval": "5m",
   "market": "ZW",
@@ -291,10 +291,15 @@
           "stop": 546.6384,
           "target": 536.4731,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 543.5,
           "entry_utc": "2026-12-28T10:40:00Z",
-          "bars": 200
+          "bars": 233,
+          "exit": 546.75,
+          "exit_utc": "2026-12-29T12:35:00Z",
+          "how": "stop",
+          "r": -1.036,
+          "usd_per_micro": -32.5
         }
       ],
       "skipped": {
@@ -303,14 +308,14 @@
     }
   },
   "setup": {
-    "last_close": 543.0,
-    "last_candle_utc": "2026-12-29T09:53:02Z",
-    "long": "indication at 541.500 - waiting for the pullback",
+    "last_close": 546.75,
+    "last_candle_utc": "2026-12-29T17:54:08Z",
+    "long": "pullback reached (extreme 546.250) - continuation if a candle closes above 550.250",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-29T09:53:02Z",
-  "updated_utc": "2026-12-29T10:03:16Z",
+  "last_candle_utc": "2026-12-29T17:54:08Z",
+  "updated_utc": "2026-12-29T18:03:43Z",
   "stats": {
     "filtered": {
       "closed": 0,
@@ -320,17 +325,17 @@
       }
     },
     "all": {
-      "closed": 15,
-      "open": 1,
+      "closed": 16,
+      "open": 0,
       "skipped": {
         "already in a trade": 15
       },
-      "win_rate": 13.3,
-      "avg_r": -0.562,
-      "total_r": -8.43,
-      "max_dd_r": 8.43,
-      "profit_factor": 0.3,
-      "usd_per_micro": -243.57,
+      "win_rate": 12.5,
+      "avg_r": -0.592,
+      "total_r": -9.46,
+      "max_dd_r": 9.46,
+      "profit_factor": 0.28,
+      "usd_per_micro": -276.07,
       "curve": [
         [
           "2026-12-10T06:35:00Z",
@@ -391,6 +396,10 @@
         [
           "2026-12-28T01:00:00Z",
           -8.429
+        ],
+        [
+          "2026-12-29T12:35:00Z",
+          -9.465
         ]
       ]
     }

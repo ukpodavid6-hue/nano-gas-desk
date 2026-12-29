@@ -343,5 +343,10 @@
     "generated_utc": "2026-12-29T10:03:16Z",
     "bias": "long",
     "score": 2
+  },
+  {
+    "generated_utc": "2026-12-29T18:03:43Z",
+    "bias": "short",
+    "score": -3
   }
 ]
