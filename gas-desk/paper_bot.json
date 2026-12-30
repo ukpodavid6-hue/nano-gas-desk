@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T20:33:27Z",
-  "last_bar_ts": 1798601711,
+  "last_bar_ts": 1798629082,
   "symbol": "NG=F",
   "interval": "5m",
   "ledgers": {
@@ -351,7 +351,7 @@
       ],
       "skipped": {
         "against the desk's call": 12,
-        "desk said stand down": 13,
+        "desk said stand down": 15,
         "already in a trade": 6
       }
     },
@@ -1004,6 +1004,37 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -18.7
+        },
+        {
+          "id": 37,
+          "side": "long",
+          "signal_utc": "2026-12-30T04:00:00Z",
+          "signal_price": 2.802,
+          "stop": 2.7803,
+          "target": 2.8453,
+          "desk_call": "none",
+          "status": "closed",
+          "entry": 2.8010001182556152,
+          "entry_utc": "2026-12-30T04:05:00Z",
+          "bars": 19,
+          "exit": 2.7803,
+          "exit_utc": "2026-12-30T05:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -20.7
+        },
+        {
+          "id": 38,
+          "side": "long",
+          "signal_utc": "2026-12-30T10:55:00Z",
+          "signal_price": 2.74,
+          "stop": 2.7276,
+          "target": 2.7648,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 2.739000082015991,
+          "entry_utc": "2026-12-30T11:00:00Z",
+          "bars": 4
         }
       ],
       "skipped": {
@@ -1011,14 +1042,14 @@
       }
     }
   },
-  "last_candle_utc": "2026-12-30T03:35:11Z",
+  "last_candle_utc": "2026-12-30T11:11:22Z",
   "stats": {
     "filtered": {
       "closed": 19,
       "open": 0,
       "skipped": {
         "against the desk's call": 12,
-        "desk said stand down": 13,
+        "desk said stand down": 15,
         "already in a trade": 6
       },
       "win_rate": 42.1,
@@ -1107,17 +1138,17 @@
       ]
     },
     "all": {
-      "closed": 36,
-      "open": 0,
+      "closed": 37,
+      "open": 1,
       "skipped": {
         "already in a trade": 14
       },
-      "win_rate": 33.3,
-      "avg_r": 0.004,
-      "total_r": 0.13,
+      "win_rate": 32.4,
+      "avg_r": -0.024,
+      "total_r": -0.87,
       "max_dd_r": 6.75,
-      "profit_factor": 1.01,
-      "usd_per_micro": -249.3,
+      "profit_factor": 0.97,
+      "usd_per_micro": -270.0,
       "curve": [
         [
           "2026-12-10T03:30:00Z",
@@ -1262,16 +1293,20 @@
         [
           "2026-12-29T18:45:00Z",
           0.127
+        ],
+        [
+          "2026-12-30T05:35:00Z",
+          -0.873
         ]
       ]
     }
   },
   "setup": {
-    "last_close": 2.7929999828338623,
-    "last_candle_utc": "2026-12-30T03:35:11Z",
-    "long": "pullback reached (extreme 2.781) - continuation if a candle closes above 2.796",
-    "short": "waiting for a bearish indication",
+    "last_close": 2.736999988555908,
+    "last_candle_utc": "2026-12-30T11:11:22Z",
+    "long": "waiting for a bullish indication",
+    "short": "indication at 2.787 - waiting for the pullback",
     "idea": null
   },
-  "updated_utc": "2026-12-30T03:45:23Z"
+  "updated_utc": "2026-12-30T11:20:48Z"
 }

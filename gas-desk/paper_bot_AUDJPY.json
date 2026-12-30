@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798602000,
+  "last_bar_ts": 1798629600,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -798,10 +798,15 @@
           "stop": 105.5441,
           "target": 106.0238,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 105.7030029296875,
           "entry_utc": "2026-12-30T00:30:00Z",
-          "bars": 39
+          "bars": 50,
+          "exit": 105.5441,
+          "exit_utc": "2026-12-30T04:35:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.98
         }
       ],
       "skipped": {
@@ -810,14 +815,14 @@
     }
   },
   "setup": {
-    "last_close": 105.72899627685547,
-    "last_candle_utc": "2026-12-30T03:40:00Z",
+    "last_close": 105.28399658203125,
+    "last_candle_utc": "2026-12-30T11:20:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 105.389) - continuation if a candle closes below 105.238",
     "idea": null
   },
-  "last_candle_utc": "2026-12-30T03:40:00Z",
-  "updated_utc": "2026-12-30T03:45:23Z",
+  "last_candle_utc": "2026-12-30T11:20:00Z",
+  "updated_utc": "2026-12-30T11:20:48Z",
   "stats": {
     "filtered": {
       "closed": 12,
@@ -885,17 +890,17 @@
       ]
     },
     "all": {
-      "closed": 31,
-      "open": 1,
+      "closed": 32,
+      "open": 0,
       "skipped": {
         "already in a trade": 24
       },
-      "win_rate": 19.4,
-      "avg_r": -0.45,
-      "total_r": -13.94,
-      "max_dd_r": 16.88,
-      "profit_factor": 0.44,
-      "usd_per_micro": -16.93,
+      "win_rate": 18.8,
+      "avg_r": -0.467,
+      "total_r": -14.94,
+      "max_dd_r": 17.88,
+      "profit_factor": 0.43,
+      "usd_per_micro": -17.91,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -1020,6 +1025,10 @@
         [
           "2026-12-29T22:00:00Z",
           -13.939
+        ],
+        [
+          "2026-12-30T04:35:00Z",
+          -14.939
         ]
       ]
     }

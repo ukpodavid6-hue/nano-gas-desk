@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798602000,
+  "last_bar_ts": 1798629600,
   "symbol": "EURAUD=X",
   "interval": "5m",
   "market": "EURAUD",
@@ -191,7 +191,7 @@
       "skipped": {
         "already in a trade": 6,
         "against the desk's call": 4,
-        "desk said stand down": 20
+        "desk said stand down": 22
       }
     },
     "all": {
@@ -603,23 +603,23 @@
           "status": "open",
           "entry": 1.6354999542236328,
           "entry_utc": "2026-12-30T02:45:00Z",
-          "bars": 12
+          "bars": 104
         }
       ],
       "skipped": {
-        "already in a trade": 17
+        "already in a trade": 19
       }
     }
   },
   "setup": {
-    "last_close": 1.6351399421691895,
-    "last_candle_utc": "2026-12-30T03:40:00Z",
+    "last_close": 1.6370699405670166,
+    "last_candle_utc": "2026-12-30T11:20:00Z",
     "long": "waiting for a bullish indication",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-30T03:40:00Z",
-  "updated_utc": "2026-12-30T03:45:23Z",
+  "last_candle_utc": "2026-12-30T11:20:00Z",
+  "updated_utc": "2026-12-30T11:20:48Z",
   "stats": {
     "filtered": {
       "closed": 10,
@@ -627,7 +627,7 @@
       "skipped": {
         "already in a trade": 6,
         "against the desk's call": 4,
-        "desk said stand down": 20
+        "desk said stand down": 22
       },
       "win_rate": 30.0,
       "avg_r": -0.073,
@@ -682,7 +682,7 @@
       "closed": 22,
       "open": 1,
       "skipped": {
-        "already in a trade": 17
+        "already in a trade": 19
       },
       "win_rate": 31.8,
       "avg_r": -0.175,
