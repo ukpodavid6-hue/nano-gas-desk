@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798728900,
+  "last_bar_ts": 1798752000,
   "symbol": "USDZAR=X",
   "interval": "5m",
   "market": "USDZAR",
@@ -173,7 +173,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 14,
-        "desk said stand down": 22
+        "desk said stand down": 25
       }
     },
     "all": {
@@ -602,22 +602,35 @@
           "how": "target",
           "r": 2.002,
           "usd_per_micro": 5.83
+        },
+        {
+          "id": 25,
+          "side": "long",
+          "signal_utc": "2026-12-31T16:30:00Z",
+          "signal_price": 18.0488,
+          "stop": 17.975,
+          "target": 18.1962,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 18.048900604248047,
+          "entry_utc": "2026-12-31T16:35:00Z",
+          "bars": 58
         }
       ],
       "skipped": {
-        "already in a trade": 25
+        "already in a trade": 27
       }
     }
   },
   "setup": {
-    "last_close": 17.99566078186035,
-    "last_candle_utc": "2026-12-31T14:55:00Z",
-    "long": "pullback reached (extreme 17.980) - continuation if a candle closes above 18.035",
-    "short": "pullback reached (extreme 18.004) - waiting for a small swing to form",
+    "last_close": 18.035200119018555,
+    "last_candle_utc": "2026-12-31T21:20:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T14:55:00Z",
-  "updated_utc": "2026-12-31T14:55:23Z",
+  "last_candle_utc": "2026-12-31T21:20:00Z",
+  "updated_utc": "2026-12-31T21:24:38Z",
   "stats": {
     "filtered": {
       "closed": 9,
@@ -625,7 +638,7 @@
       "skipped": {
         "against the desk's call": 4,
         "already in a trade": 14,
-        "desk said stand down": 22
+        "desk said stand down": 25
       },
       "win_rate": 22.2,
       "avg_r": -0.287,
@@ -674,9 +687,9 @@
     },
     "all": {
       "closed": 23,
-      "open": 0,
+      "open": 1,
       "skipped": {
-        "already in a trade": 25
+        "already in a trade": 27
       },
       "win_rate": 30.4,
       "avg_r": -0.208,

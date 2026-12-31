@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798728900,
+  "last_bar_ts": 1798752000,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -150,6 +150,19 @@
           "how": "target",
           "r": 2.207,
           "usd_per_micro": 1.58
+        },
+        {
+          "id": 9,
+          "side": "long",
+          "signal_utc": "2026-12-31T18:20:00Z",
+          "signal_price": 162.89,
+          "stop": 162.7785,
+          "target": 163.1131,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 162.88299560546875,
+          "entry_utc": "2026-12-31T18:25:00Z",
+          "bars": 36
         }
       ],
       "skipped": {
@@ -771,6 +784,19 @@
           "how": "target",
           "r": 2.207,
           "usd_per_micro": 1.58
+        },
+        {
+          "id": 35,
+          "side": "long",
+          "signal_utc": "2026-12-31T18:20:00Z",
+          "signal_price": 162.89,
+          "stop": 162.7785,
+          "target": 163.1131,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 162.88299560546875,
+          "entry_utc": "2026-12-31T18:25:00Z",
+          "bars": 36
         }
       ],
       "skipped": {
@@ -779,18 +805,18 @@
     }
   },
   "setup": {
-    "last_close": 162.7740020751953,
-    "last_candle_utc": "2026-12-31T14:55:00Z",
-    "long": "indication at 162.567 - waiting for the pullback",
+    "last_close": 162.96299743652344,
+    "last_candle_utc": "2026-12-31T21:20:00Z",
+    "long": "indication at 162.903 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T14:55:00Z",
-  "updated_utc": "2026-12-31T14:55:23Z",
+  "last_candle_utc": "2026-12-31T21:20:00Z",
+  "updated_utc": "2026-12-31T21:24:38Z",
   "stats": {
     "filtered": {
       "closed": 8,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 7,
@@ -839,7 +865,7 @@
     },
     "all": {
       "closed": 34,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 17
       },
