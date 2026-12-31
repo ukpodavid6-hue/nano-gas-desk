@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798656000,
+  "last_bar_ts": 1798675500,
   "symbol": "NZDUSD=X",
   "interval": "5m",
   "market": "NZDUSD",
@@ -45,7 +45,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 44,
+        "desk said stand down": 45,
         "against the desk's call": 3
       }
     },
@@ -680,6 +680,19 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.6
+        },
+        {
+          "id": 36,
+          "side": "short",
+          "signal_utc": "2026-12-30T19:20:00Z",
+          "signal_price": 0.5352,
+          "stop": 0.5356,
+          "target": 0.5343,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 0.5350455045700073,
+          "entry_utc": "2026-12-30T19:25:00Z",
+          "bars": 47
         }
       ],
       "skipped": {
@@ -688,20 +701,20 @@
     }
   },
   "setup": {
-    "last_close": 0.5354465842247009,
-    "last_candle_utc": "2026-12-30T18:40:00Z",
-    "long": "waiting for a bullish indication",
-    "short": "pullback reached (extreme 0.536) - continuation if a candle closes below 0.535",
+    "last_close": 0.5347593426704407,
+    "last_candle_utc": "2026-12-31T00:05:00Z",
+    "long": "pullback reached (extreme 0.535) - waiting for a small swing to form",
+    "short": "pullback reached (extreme 0.535) - continuation if a candle closes below 0.535",
     "idea": null
   },
-  "last_candle_utc": "2026-12-30T18:40:00Z",
-  "updated_utc": "2026-12-30T18:43:33Z",
+  "last_candle_utc": "2026-12-31T00:05:00Z",
+  "updated_utc": "2026-12-31T00:07:16Z",
   "stats": {
     "filtered": {
       "closed": 2,
       "open": 0,
       "skipped": {
-        "desk said stand down": 44,
+        "desk said stand down": 45,
         "against the desk's call": 3
       },
       "win_rate": 0.0,
@@ -723,7 +736,7 @@
     },
     "all": {
       "closed": 35,
-      "open": 0,
+      "open": 1,
       "skipped": {
         "already in a trade": 14
       },

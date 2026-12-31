@@ -2,17 +2,17 @@
   "last_ok": {
     "scan": "2026-12-30T10:57:28Z",
     "normals": "2026-12-09T20:37:49Z",
-    "weather": "2026-12-30T18:43:33Z",
+    "weather": "2026-12-31T00:07:16Z",
     "storage": "2026-12-30T18:43:33Z",
-    "positioning": "2026-12-30T11:20:48Z",
-    "storage_forecast": "2026-12-30T11:20:48Z",
-    "news": "2026-12-30T18:43:33Z",
-    "brains": "2026-12-30T18:43:33Z",
-    "brief": "2026-12-30T18:43:33Z",
-    "icc": "2026-12-30T18:43:33Z",
-    "paper_bot": "2026-12-30T18:43:33Z",
-    "backtest": "2026-12-29T23:41:36Z",
-    "warroom": "2026-12-30T18:43:33Z"
+    "positioning": "2026-12-31T00:07:16Z",
+    "storage_forecast": "2026-12-31T00:07:16Z",
+    "news": "2026-12-31T00:07:16Z",
+    "brains": "2026-12-31T00:07:16Z",
+    "brief": "2026-12-31T00:07:16Z",
+    "icc": "2026-12-31T00:07:16Z",
+    "paper_bot": "2026-12-31T00:07:16Z",
+    "backtest": "2026-12-31T00:07:16Z",
+    "warroom": "2026-12-31T00:07:16Z"
   },
   "errors": {},
   "robot_errors": {
@@ -44,17 +44,20 @@
     "ZN": "only 0 candles for ZN=F 5m: too few",
     "ZF": "only 0 candles for ZF=F 5m: too few",
     "ZT": "only 0 candles for ZT=F 5m: too few",
-    "BTC": "only 0 candles for BTC=F 5m: too few"
+    "BTC": "only 0 candles for BTC=F 5m: too few",
+    "USDNGN": "only 62 candles for USDNGN=X 5m: too few"
   },
-  "last_run_utc": "2026-12-30T18:43:33Z",
+  "last_run_utc": "2026-12-31T00:07:16Z",
   "log": [
-    "weather          ok (0.1s)",
-    "storage          ok (0.0s)",
-    "news             ok (1.3s)",
-    "brains           ok (21.0s)",
+    "weather          ok (0.3s)",
+    "positioning      ok (5.5s)",
+    "storage_forecast ok (61.9s)",
+    "news             ok (1.4s)",
+    "brains           ok (24.9s)",
     "brief            ok (0.0s)",
     "icc              ok (0.2s)",
-    "paper_bot        ok (3.8s)",
+    "paper_bot        ok (4.2s)",
+    "backtest         ok (0.2s)",
     "warroom          ok (0.0s)"
   ]
 }

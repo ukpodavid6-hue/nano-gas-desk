@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798656000,
+  "last_bar_ts": 1798675500,
   "symbol": "AUDJPY=X",
   "interval": "5m",
   "market": "AUDJPY",
@@ -227,7 +227,7 @@
       "skipped": {
         "against the desk's call": 7,
         "already in a trade": 6,
-        "desk said stand down": 35
+        "desk said stand down": 36
       }
     },
     "all": {
@@ -816,26 +816,31 @@
           "stop": 105.3969,
           "target": 104.9053,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 105.23500061035156,
           "entry_utc": "2026-12-30T11:40:00Z",
-          "bars": 85
+          "bars": 125,
+          "exit": 104.9053,
+          "exit_utc": "2026-12-30T22:00:00Z",
+          "how": "target",
+          "r": 2.036,
+          "usd_per_micro": 2.03
         }
       ],
       "skipped": {
-        "already in a trade": 27
+        "already in a trade": 28
       }
     }
   },
   "setup": {
     "last_close": 105.08899688720703,
-    "last_candle_utc": "2026-12-30T18:40:00Z",
+    "last_candle_utc": "2026-12-31T00:05:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 105.176) - continuation if a candle closes below 105.009",
     "idea": null
   },
-  "last_candle_utc": "2026-12-30T18:40:00Z",
-  "updated_utc": "2026-12-30T18:43:33Z",
+  "last_candle_utc": "2026-12-31T00:05:00Z",
+  "updated_utc": "2026-12-31T00:07:16Z",
   "stats": {
     "filtered": {
       "closed": 12,
@@ -843,7 +848,7 @@
       "skipped": {
         "against the desk's call": 7,
         "already in a trade": 6,
-        "desk said stand down": 35
+        "desk said stand down": 36
       },
       "win_rate": 41.7,
       "avg_r": 0.252,
@@ -903,17 +908,17 @@
       ]
     },
     "all": {
-      "closed": 32,
-      "open": 1,
+      "closed": 33,
+      "open": 0,
       "skipped": {
-        "already in a trade": 27
+        "already in a trade": 28
       },
-      "win_rate": 18.8,
-      "avg_r": -0.467,
-      "total_r": -14.94,
+      "win_rate": 21.2,
+      "avg_r": -0.391,
+      "total_r": -12.9,
       "max_dd_r": 17.88,
-      "profit_factor": 0.43,
-      "usd_per_micro": -17.91,
+      "profit_factor": 0.5,
+      "usd_per_micro": -15.88,
       "curve": [
         [
           "2026-12-10T01:35:00Z",
@@ -1042,6 +1047,10 @@
         [
           "2026-12-30T04:35:00Z",
           -14.939
+        ],
+        [
+          "2026-12-30T22:00:00Z",
+          -12.903
         ]
       ]
     }
