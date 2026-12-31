@@ -2,19 +2,24 @@
   "last_ok": {
     "scan": "2026-12-31T11:17:57Z",
     "normals": "2026-12-09T20:37:49Z",
-    "weather": "2026-12-31T06:25:43Z",
+    "weather": "2026-12-31T14:55:23Z",
     "storage": "2026-12-31T06:25:43Z",
-    "positioning": "2026-12-31T00:07:16Z",
-    "storage_forecast": "2026-12-31T00:07:16Z",
-    "news": "2026-12-31T06:25:43Z",
-    "brains": "2026-12-31T06:25:43Z",
-    "brief": "2026-12-31T06:25:43Z",
-    "icc": "2026-12-31T06:25:43Z",
-    "paper_bot": "2026-12-31T06:25:43Z",
+    "positioning": "2026-12-31T14:55:23Z",
+    "storage_forecast": "2026-12-31T14:55:23Z",
+    "news": "2026-12-31T14:55:23Z",
+    "brains": "2026-12-31T14:55:23Z",
+    "brief": "2026-12-31T14:55:23Z",
+    "icc": "2026-12-31T14:55:23Z",
+    "paper_bot": "2026-12-31T14:55:23Z",
     "backtest": "2026-12-31T00:07:16Z",
-    "warroom": "2026-12-31T06:25:43Z"
+    "warroom": "2026-12-31T14:55:23Z"
   },
-  "errors": {},
+  "errors": {
+    "storage": {
+      "at": "2026-12-31T14:55:23Z",
+      "error": "HTTP 403 from https://ir.eia.gov/ngs/wngsr.json"
+    }
+  },
   "robot_errors": {
     "NG": "only 0 candles for NG=F 5m: too few",
     "CL": "only 0 candles for CL=F 5m: too few",
@@ -45,17 +50,19 @@
     "ZF": "only 0 candles for ZF=F 5m: too few",
     "ZT": "only 0 candles for ZT=F 5m: too few",
     "BTC": "only 0 candles for BTC=F 5m: too few",
-    "USDNGN": "only 65 candles for USDNGN=X 5m: too few"
+    "USDNGN": "only 67 candles for USDNGN=X 5m: too few"
   },
-  "last_run_utc": "2026-12-31T06:25:43Z",
+  "last_run_utc": "2026-12-31T14:55:23Z",
   "log": [
-    "weather          ok (0.2s)",
-    "storage          ok (0.4s)",
+    "weather          ok (0.5s)",
+    "storage          FAILED: HTTP 403 from https://ir.eia.gov/ngs/wngsr.json",
+    "positioning      ok (4.8s)",
+    "storage_forecast ok (62.7s)",
     "news             ok (1.3s)",
-    "brains           ok (18.8s)",
+    "brains           ok (30.9s)",
     "brief            ok (0.0s)",
-    "icc              ok (0.2s)",
-    "paper_bot        ok (3.5s)",
+    "icc              ok (0.4s)",
+    "paper_bot        ok (11.7s)",
     "warroom          ok (0.0s)"
   ]
 }

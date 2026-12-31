@@ -1,10 +1,10 @@
 {
-  "made_utc": "2026-12-31T00:07:16Z",
+  "made_utc": "2026-12-31T14:55:23Z",
   "model": {
-    "a": 183.8464,
-    "b": -1.799,
-    "c": -1.6535,
-    "rmse": 20.9211,
+    "a": 184.0379,
+    "b": -1.7995,
+    "c": -1.656,
+    "rmse": 20.7772,
     "weeks": 156,
     "first": "2023-12-29",
     "last": "2026-12-18"
@@ -36,17 +36,17 @@
     },
     {
       "week_ending": "2026-12-25",
-      "forecast": -74.4,
-      "error": 20.9,
+      "forecast": -74.3,
+      "error": 20.8,
       "actual": null,
-      "made_utc": "2026-12-31T00:07:16Z"
+      "made_utc": "2026-12-31T14:55:23Z"
     }
   ],
   "next": {
     "week_ending": "2026-12-25",
     "release_utc": "2026-12-31T15:30:00Z",
-    "forecast_bcf": -74.4,
-    "error_bcf": 20.9,
+    "forecast_bcf": -74.3,
+    "error_bcf": 20.8,
     "hdd": 143.3,
     "cdd": 0.3,
     "forecast_days": 0

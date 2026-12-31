@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798698000,
+  "last_bar_ts": 1798728600,
   "symbol": "NZDUSD=X",
   "interval": "5m",
   "market": "NZDUSD",
@@ -45,7 +45,7 @@
         }
       ],
       "skipped": {
-        "desk said stand down": 48,
+        "desk said stand down": 49,
         "against the desk's call": 3
       }
     },
@@ -707,10 +707,28 @@
           "stop": 0.5345,
           "target": 0.5364,
           "desk_call": "none",
-          "status": "open",
+          "status": "closed",
           "entry": 0.5350168347358704,
           "entry_utc": "2026-12-31T04:05:00Z",
-          "bars": 28
+          "bars": 29,
+          "exit": 0.5344449877738953,
+          "exit_utc": "2026-12-31T06:25:00Z",
+          "how": "stop",
+          "r": -1.106,
+          "usd_per_micro": -0.57
+        },
+        {
+          "id": 38,
+          "side": "short",
+          "signal_utc": "2026-12-31T12:15:00Z",
+          "signal_price": 0.534,
+          "stop": 0.5348,
+          "target": 0.5324,
+          "desk_call": "none",
+          "status": "open",
+          "entry": 0.5341309905052185,
+          "entry_utc": "2026-12-31T12:20:00Z",
+          "bars": 31
         }
       ],
       "skipped": {
@@ -719,20 +737,20 @@
     }
   },
   "setup": {
-    "last_close": 0.5346450209617615,
-    "last_candle_utc": "2026-12-31T06:20:00Z",
+    "last_close": 0.5338457822799683,
+    "last_candle_utc": "2026-12-31T14:50:00Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "pullback reached (extreme 0.534) - continuation if a candle closes below 0.534",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T06:20:00Z",
-  "updated_utc": "2026-12-31T06:25:43Z",
+  "last_candle_utc": "2026-12-31T14:50:00Z",
+  "updated_utc": "2026-12-31T14:55:23Z",
   "stats": {
     "filtered": {
       "closed": 2,
       "open": 0,
       "skipped": {
-        "desk said stand down": 48,
+        "desk said stand down": 49,
         "against the desk's call": 3
       },
       "win_rate": 0.0,
@@ -753,17 +771,17 @@
       ]
     },
     "all": {
-      "closed": 36,
+      "closed": 37,
       "open": 1,
       "skipped": {
         "already in a trade": 16
       },
-      "win_rate": 25.0,
-      "avg_r": -0.276,
-      "total_r": -9.95,
+      "win_rate": 24.3,
+      "avg_r": -0.299,
+      "total_r": -11.05,
       "max_dd_r": 13.89,
-      "profit_factor": 0.65,
-      "usd_per_micro": -2.42,
+      "profit_factor": 0.63,
+      "usd_per_micro": -2.99,
       "curve": [
         [
           "2026-12-10T00:40:00Z",
@@ -908,6 +926,10 @@
         [
           "2026-12-31T01:05:00Z",
           -9.946
+        ],
+        [
+          "2026-12-31T06:25:00Z",
+          -11.052
         ]
       ]
     }

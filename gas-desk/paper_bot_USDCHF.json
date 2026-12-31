@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798698300,
+  "last_bar_ts": 1798728900,
   "symbol": "USDCHF=X",
   "interval": "5m",
   "market": "USDCHF",
@@ -87,10 +87,28 @@
           "stop": 0.8688,
           "target": 0.8718,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 0.8698099851608276,
           "entry_utc": "2026-12-31T04:30:00Z",
-          "bars": 24
+          "bars": 40,
+          "exit": 0.8718,
+          "exit_utc": "2026-12-31T07:45:00Z",
+          "how": "target",
+          "r": 1.97,
+          "usd_per_micro": 2.29
+        },
+        {
+          "id": 6,
+          "side": "long",
+          "signal_utc": "2026-12-31T13:45:00Z",
+          "signal_price": 0.8713,
+          "stop": 0.8693,
+          "target": 0.8754,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 0.8713200092315674,
+          "entry_utc": "2026-12-31T13:50:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -523,10 +541,28 @@
           "stop": 0.8688,
           "target": 0.8718,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 0.8698099851608276,
           "entry_utc": "2026-12-31T04:30:00Z",
-          "bars": 24
+          "bars": 40,
+          "exit": 0.8718,
+          "exit_utc": "2026-12-31T07:45:00Z",
+          "how": "target",
+          "r": 1.97,
+          "usd_per_micro": 2.29
+        },
+        {
+          "id": 25,
+          "side": "long",
+          "signal_utc": "2026-12-31T13:45:00Z",
+          "signal_price": 0.8713,
+          "stop": 0.8693,
+          "target": 0.8754,
+          "desk_call": "long",
+          "status": "open",
+          "entry": 0.8713200092315674,
+          "entry_utc": "2026-12-31T13:50:00Z",
+          "bars": 14
         }
       ],
       "skipped": {
@@ -535,29 +571,29 @@
     }
   },
   "setup": {
-    "last_close": 0.8701000213623047,
-    "last_candle_utc": "2026-12-31T06:25:00Z",
-    "long": "pullback reached (extreme 0.870) - waiting for a small swing to form",
-    "short": "waiting for a bearish indication",
+    "last_close": 0.870389997959137,
+    "last_candle_utc": "2026-12-31T14:55:00Z",
+    "long": "waiting for a bullish indication",
+    "short": "pullback reached (extreme 0.872) - continuation if a candle closes below 0.870",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T06:25:00Z",
-  "updated_utc": "2026-12-31T06:25:43Z",
+  "last_candle_utc": "2026-12-31T14:55:00Z",
+  "updated_utc": "2026-12-31T14:55:23Z",
   "stats": {
     "filtered": {
-      "closed": 4,
+      "closed": 5,
       "open": 1,
       "skipped": {
         "desk said stand down": 30,
         "against the desk's call": 11,
         "already in a trade": 11
       },
-      "win_rate": 75.0,
-      "avg_r": 0.193,
-      "total_r": 0.77,
+      "win_rate": 80.0,
+      "avg_r": 0.548,
+      "total_r": 2.74,
       "max_dd_r": 1.99,
-      "profit_factor": 1.39,
-      "usd_per_micro": 1.6,
+      "profit_factor": 2.38,
+      "usd_per_micro": 3.89,
       "curve": [
         [
           "2026-12-22T22:05:00Z",
@@ -574,21 +610,25 @@
         [
           "2026-12-30T16:25:00Z",
           0.771
+        ],
+        [
+          "2026-12-31T07:45:00Z",
+          2.741
         ]
       ]
     },
     "all": {
-      "closed": 23,
+      "closed": 24,
       "open": 1,
       "skipped": {
         "already in a trade": 33
       },
-      "win_rate": 39.1,
-      "avg_r": -0.024,
-      "total_r": -0.55,
+      "win_rate": 41.7,
+      "avg_r": 0.059,
+      "total_r": 1.42,
       "max_dd_r": 7.58,
-      "profit_factor": 0.96,
-      "usd_per_micro": -6.38,
+      "profit_factor": 1.09,
+      "usd_per_micro": -4.09,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -681,6 +721,10 @@
         [
           "2026-12-31T01:25:00Z",
           -0.552
+        ],
+        [
+          "2026-12-31T07:45:00Z",
+          1.418
         ]
       ]
     }

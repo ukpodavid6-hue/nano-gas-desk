@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798698300,
+  "last_bar_ts": 1798728900,
   "symbol": "USDJPY=X",
   "interval": "5m",
   "market": "USDJPY",
@@ -132,6 +132,24 @@
           "how": "stop",
           "r": -1.0,
           "usd_per_micro": -0.89
+        },
+        {
+          "id": 8,
+          "side": "long",
+          "signal_utc": "2026-12-31T12:10:00Z",
+          "signal_price": 162.562,
+          "stop": 162.4376,
+          "target": 162.8109,
+          "desk_call": "long",
+          "status": "closed",
+          "entry": 162.5540008544922,
+          "entry_utc": "2026-12-31T12:15:00Z",
+          "bars": 32,
+          "exit": 162.8109,
+          "exit_utc": "2026-12-31T14:50:00Z",
+          "how": "target",
+          "r": 2.207,
+          "usd_per_micro": 1.58
         }
       ],
       "skipped": {
@@ -726,10 +744,33 @@
           "stop": 162.469,
           "target": 162.1839,
           "desk_call": "long",
-          "status": "open",
+          "status": "closed",
           "entry": 162.3820037841797,
           "entry_utc": "2026-12-30T18:10:00Z",
-          "bars": 139
+          "bars": 156,
+          "exit": 162.469,
+          "exit_utc": "2026-12-31T07:50:00Z",
+          "how": "stop",
+          "r": -1.0,
+          "usd_per_micro": -0.53
+        },
+        {
+          "id": 34,
+          "side": "long",
+          "signal_utc": "2026-12-31T12:10:00Z",
+          "signal_price": 162.562,
+          "stop": 162.4376,
+          "target": 162.8109,
+          "desk_call": "long",
+          "status": "closed",
+          "entry": 162.5540008544922,
+          "entry_utc": "2026-12-31T12:15:00Z",
+          "bars": 32,
+          "exit": 162.8109,
+          "exit_utc": "2026-12-31T14:50:00Z",
+          "how": "target",
+          "r": 2.207,
+          "usd_per_micro": 1.58
         }
       ],
       "skipped": {
@@ -738,29 +779,29 @@
     }
   },
   "setup": {
-    "last_close": 162.40699768066406,
-    "last_candle_utc": "2026-12-31T06:25:00Z",
-    "long": "pullback reached (extreme 162.370) - waiting for a small swing to form",
+    "last_close": 162.7740020751953,
+    "last_candle_utc": "2026-12-31T14:55:00Z",
+    "long": "indication at 162.567 - waiting for the pullback",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T06:25:00Z",
-  "updated_utc": "2026-12-31T06:25:43Z",
+  "last_candle_utc": "2026-12-31T14:55:00Z",
+  "updated_utc": "2026-12-31T14:55:23Z",
   "stats": {
     "filtered": {
-      "closed": 7,
+      "closed": 8,
       "open": 0,
       "skipped": {
         "desk said stand down": 27,
         "already in a trade": 7,
         "against the desk's call": 9
       },
-      "win_rate": 42.9,
-      "avg_r": 0.015,
-      "total_r": 0.1,
+      "win_rate": 50.0,
+      "avg_r": 0.289,
+      "total_r": 2.31,
       "max_dd_r": 2.0,
-      "profit_factor": 1.03,
-      "usd_per_micro": 1.11,
+      "profit_factor": 1.58,
+      "usd_per_micro": 2.69,
       "curve": [
         [
           "2026-12-23T00:15:00Z",
@@ -789,21 +830,25 @@
         [
           "2026-12-30T04:20:00Z",
           0.103
+        ],
+        [
+          "2026-12-31T14:50:00Z",
+          2.31
         ]
       ]
     },
     "all": {
-      "closed": 32,
-      "open": 1,
+      "closed": 34,
+      "open": 0,
       "skipped": {
         "already in a trade": 17
       },
-      "win_rate": 21.9,
-      "avg_r": -0.396,
-      "total_r": -12.66,
-      "max_dd_r": 12.66,
-      "profit_factor": 0.49,
-      "usd_per_micro": -9.52,
+      "win_rate": 23.5,
+      "avg_r": -0.337,
+      "total_r": -11.45,
+      "max_dd_r": 13.66,
+      "profit_factor": 0.56,
+      "usd_per_micro": -8.47,
       "curve": [
         [
           "2026-12-10T08:15:00Z",
@@ -932,6 +977,14 @@
         [
           "2026-12-30T04:20:00Z",
           -12.656
+        ],
+        [
+          "2026-12-31T07:50:00Z",
+          -13.656
+        ],
+        [
+          "2026-12-31T14:50:00Z",
+          -11.449
         ]
       ]
     }
