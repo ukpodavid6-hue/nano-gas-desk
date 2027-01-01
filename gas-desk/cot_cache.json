@@ -1103,5 +1103,378 @@
       "open_interest": 1533985.0,
       "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
     }
+  ],
+  "023651:2026": [
+    {
+      "date": "2026-01-06",
+      "mm_long": 195019.0,
+      "mm_short": 296403.0,
+      "open_interest": 1596169.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-01-13",
+      "mm_long": 204133.0,
+      "mm_short": 309267.0,
+      "open_interest": 1635220.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-01-20",
+      "mm_long": 193342.0,
+      "mm_short": 270443.0,
+      "open_interest": 1614025.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-01-27",
+      "mm_long": 174417.0,
+      "mm_short": 196351.0,
+      "open_interest": 1625943.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-02-03",
+      "mm_long": 170283.0,
+      "mm_short": 170330.0,
+      "open_interest": 1655983.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-02-10",
+      "mm_long": 163583.0,
+      "mm_short": 171771.0,
+      "open_interest": 1623408.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-02-17",
+      "mm_long": 163115.0,
+      "mm_short": 189880.0,
+      "open_interest": 1613556.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-02-24",
+      "mm_long": 154403.0,
+      "mm_short": 230278.0,
+      "open_interest": 1619531.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-03-03",
+      "mm_long": 167244.0,
+      "mm_short": 243496.0,
+      "open_interest": 1606292.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-03-10",
+      "mm_long": 164388.0,
+      "mm_short": 227370.0,
+      "open_interest": 1565341.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-03-17",
+      "mm_long": 172794.0,
+      "mm_short": 217422.0,
+      "open_interest": 1560291.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-03-24",
+      "mm_long": 161226.0,
+      "mm_short": 215381.0,
+      "open_interest": 1504052.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-03-31",
+      "mm_long": 149348.0,
+      "mm_short": 216964.0,
+      "open_interest": 1514508.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-04-07",
+      "mm_long": 157461.0,
+      "mm_short": 243494.0,
+      "open_interest": 1558863.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-04-14",
+      "mm_long": 167780.0,
+      "mm_short": 281875.0,
+      "open_interest": 1585240.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-04-21",
+      "mm_long": 175219.0,
+      "mm_short": 275793.0,
+      "open_interest": 1576663.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-04-28",
+      "mm_long": 180286.0,
+      "mm_short": 277531.0,
+      "open_interest": 1578600.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-05-05",
+      "mm_long": 180450.0,
+      "mm_short": 287939.0,
+      "open_interest": 1628637.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-05-12",
+      "mm_long": 181980.0,
+      "mm_short": 302045.0,
+      "open_interest": 1628279.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-05-19",
+      "mm_long": 188978.0,
+      "mm_short": 285281.0,
+      "open_interest": 1599429.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-05-26",
+      "mm_long": 180797.0,
+      "mm_short": 315223.0,
+      "open_interest": 1640082.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-06-02",
+      "mm_long": 189645.0,
+      "mm_short": 304499.0,
+      "open_interest": 1664003.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-06-09",
+      "mm_long": 190936.0,
+      "mm_short": 313553.0,
+      "open_interest": 1637740.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-06-16",
+      "mm_long": 199050.0,
+      "mm_short": 283959.0,
+      "open_interest": 1644546.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-06-23",
+      "mm_long": 202818.0,
+      "mm_short": 285540.0,
+      "open_interest": 1613059.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-06-30",
+      "mm_long": 221288.0,
+      "mm_short": 286096.0,
+      "open_interest": 1634535.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-07-07",
+      "mm_long": 238317.0,
+      "mm_short": 298612.0,
+      "open_interest": 1669775.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-07-14",
+      "mm_long": 227169.0,
+      "mm_short": 332878.0,
+      "open_interest": 1663336.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-07-21",
+      "mm_long": 233978.0,
+      "mm_short": 336734.0,
+      "open_interest": 1679435.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-07-28",
+      "mm_long": 238465.0,
+      "mm_short": 344291.0,
+      "open_interest": 1672441.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-08-04",
+      "mm_long": 228575.0,
+      "mm_short": 355508.0,
+      "open_interest": 1705908.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-08-11",
+      "mm_long": 248156.0,
+      "mm_short": 358786.0,
+      "open_interest": 1692411.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-08-18",
+      "mm_long": 265239.0,
+      "mm_short": 365319.0,
+      "open_interest": 1727378.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-08-25",
+      "mm_long": 269125.0,
+      "mm_short": 340798.0,
+      "open_interest": 1747730.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-09-01",
+      "mm_long": 258649.0,
+      "mm_short": 348130.0,
+      "open_interest": 1807497.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-09-08",
+      "mm_long": 262109.0,
+      "mm_short": 358851.0,
+      "open_interest": 1823243.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-09-15",
+      "mm_long": 264362.0,
+      "mm_short": 364567.0,
+      "open_interest": 1820003.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-09-22",
+      "mm_long": 266563.0,
+      "mm_short": 332110.0,
+      "open_interest": 1837146.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-09-29",
+      "mm_long": 220522.0,
+      "mm_short": 353321.0,
+      "open_interest": 1782129.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-10-06",
+      "mm_long": 218758.0,
+      "mm_short": 363295.0,
+      "open_interest": 1815990.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-10-13",
+      "mm_long": 227211.0,
+      "mm_short": 353692.0,
+      "open_interest": 1741163.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-10-20",
+      "mm_long": 202570.0,
+      "mm_short": 359979.0,
+      "open_interest": 1710685.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-10-27",
+      "mm_long": 198900.0,
+      "mm_short": 405217.0,
+      "open_interest": 1681043.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-11-03",
+      "mm_long": 198985.0,
+      "mm_short": 424344.0,
+      "open_interest": 1678554.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-11-10",
+      "mm_long": 188001.0,
+      "mm_short": 412464.0,
+      "open_interest": 1642671.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-11-17",
+      "mm_long": 180973.0,
+      "mm_short": 392518.0,
+      "open_interest": 1630218.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-11-24",
+      "mm_long": 172059.0,
+      "mm_short": 412359.0,
+      "open_interest": 1570129.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-12-01",
+      "mm_long": 169901.0,
+      "mm_short": 420550.0,
+      "open_interest": 1596726.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-12-08",
+      "mm_long": 161697.0,
+      "mm_short": 419175.0,
+      "open_interest": 1563022.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-12-14",
+      "mm_long": 148320.0,
+      "mm_short": 393262.0,
+      "open_interest": 1521579.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-12-16",
+      "mm_long": 148662.0,
+      "mm_short": 387347.0,
+      "open_interest": 1511518.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-12-21",
+      "mm_long": 156456.0,
+      "mm_short": 368042.0,
+      "open_interest": 1493902.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    },
+    {
+      "date": "2026-12-28",
+      "mm_long": 175951.0,
+      "mm_short": 402713.0,
+      "open_interest": 1489588.0,
+      "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
+    }
   ]
 }

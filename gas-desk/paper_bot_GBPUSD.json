@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798756184,
+  "last_bar_ts": 1798777845,
   "symbol": "GBPUSD=X",
   "interval": "5m",
   "market": "GBPUSD",
@@ -708,7 +708,7 @@
           "status": "open",
           "entry": 1.2676842212677002,
           "entry_utc": "2026-12-31T17:40:00Z",
-          "bars": 59
+          "bars": 79
         }
       ],
       "skipped": {
@@ -717,14 +717,14 @@
     }
   },
   "setup": {
-    "last_close": 1.2677162885665894,
-    "last_candle_utc": "2026-12-31T22:29:44Z",
-    "long": "pullback reached (extreme 1.268) - waiting for a small swing to form",
+    "last_close": 1.266688585281372,
+    "last_candle_utc": "2027-01-01T04:30:45Z",
+    "long": "pullback reached (extreme 1.267) - waiting for a small swing to form",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T22:29:44Z",
-  "updated_utc": "2027-01-01T02:11:16Z",
+  "last_candle_utc": "2027-01-01T04:30:45Z",
+  "updated_utc": "2027-01-01T09:49:02Z",
   "stats": {
     "filtered": {
       "closed": 0,
