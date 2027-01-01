@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798752000,
+  "last_bar_ts": 1798763506,
   "symbol": "EURGBP=X",
   "interval": "5m",
   "market": "EURGBP",
@@ -564,7 +564,7 @@
           "status": "open",
           "entry": 0.8319500088691711,
           "entry_utc": "2026-12-31T19:50:00Z",
-          "bars": 19
+          "bars": 41
         }
       ],
       "skipped": {
@@ -573,14 +573,14 @@
     }
   },
   "setup": {
-    "last_close": 0.8320199847221375,
-    "last_candle_utc": "2026-12-31T21:20:00Z",
+    "last_close": 0.8315100073814392,
+    "last_candle_utc": "2027-01-01T00:31:46Z",
     "long": "waiting for a bullish indication",
-    "short": "waiting for a bearish indication",
+    "short": "indication at 0.832 - waiting for the pullback",
     "idea": null
   },
-  "last_candle_utc": "2026-12-31T21:20:00Z",
-  "updated_utc": "2026-12-31T21:24:38Z",
+  "last_candle_utc": "2027-01-01T00:31:46Z",
+  "updated_utc": "2027-01-01T02:11:16Z",
   "stats": {
     "filtered": {
       "closed": 0,
