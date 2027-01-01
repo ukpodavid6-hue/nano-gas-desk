@@ -2,17 +2,17 @@
   "last_ok": {
     "scan": "2027-01-01T11:28:59Z",
     "normals": "2026-12-09T20:37:49Z",
-    "weather": "2027-01-01T18:14:43Z",
+    "weather": "2027-01-01T23:48:22Z",
     "storage": "2027-01-01T18:14:43Z",
-    "positioning": "2027-01-01T09:49:02Z",
-    "storage_forecast": "2027-01-01T09:49:02Z",
-    "news": "2027-01-01T18:14:43Z",
-    "brains": "2027-01-01T18:14:43Z",
-    "brief": "2027-01-01T18:14:43Z",
-    "icc": "2027-01-01T18:14:43Z",
-    "paper_bot": "2027-01-01T18:14:43Z",
+    "positioning": "2027-01-01T23:48:22Z",
+    "storage_forecast": "2027-01-01T23:48:22Z",
+    "news": "2027-01-01T23:48:22Z",
+    "brains": "2027-01-01T23:48:22Z",
+    "brief": "2027-01-01T23:48:22Z",
+    "icc": "2027-01-01T23:48:22Z",
+    "paper_bot": "2027-01-01T23:48:22Z",
     "backtest": "2027-01-01T02:11:16Z",
-    "warroom": "2027-01-01T18:14:43Z"
+    "warroom": "2027-01-01T23:48:22Z"
   },
   "errors": {},
   "robot_errors": {
@@ -47,15 +47,16 @@
     "BTC": "only 0 candles for BTC=F 5m: too few",
     "USDNGN": "only 70 candles for USDNGN=X 5m: too few"
   },
-  "last_run_utc": "2027-01-01T18:14:43Z",
+  "last_run_utc": "2027-01-01T23:48:22Z",
   "log": [
-    "weather          ok (0.4s)",
-    "storage          ok (0.3s)",
-    "news             ok (1.4s)",
-    "brains           ok (25.7s)",
+    "weather          ok (0.2s)",
+    "positioning      ok (0.1s)",
+    "storage_forecast ok (0.5s)",
+    "news             ok (1.3s)",
+    "brains           ok (17.5s)",
     "brief            ok (0.0s)",
-    "icc              ok (0.4s)",
-    "paper_bot        ok (8.7s)",
+    "icc              ok (0.2s)",
+    "paper_bot        ok (3.5s)",
     "warroom          ok (0.0s)"
   ]
 }

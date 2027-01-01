@@ -328,8 +328,8 @@
     "idea": {
       "side": "short",
       "entry": 17.010000228881836,
-      "stop": 17.146822654476853,
-      "target": 16.7363553776918,
+      "stop": 17.146822574261243,
+      "target": 16.73635553812302,
       "signal_utc": "2026-12-31T17:50:00Z",
       "desk_call": "none",
       "agrees": false,
@@ -339,7 +339,7 @@
     }
   },
   "last_candle_utc": "2026-12-31T17:55:00Z",
-  "updated_utc": "2027-01-01T18:14:43Z",
+  "updated_utc": "2027-01-01T23:48:22Z",
   "stats": {
     "filtered": {
       "closed": 0,

@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-09T22:49:52Z",
-  "last_bar_ts": 1798826408,
+  "last_bar_ts": 1798842583,
   "symbol": "GBPCHF=X",
   "interval": "5m",
   "market": "GBPCHF",
@@ -509,14 +509,14 @@
     }
   },
   "setup": {
-    "last_close": 1.1088999509811401,
-    "last_candle_utc": "2027-01-01T18:00:08Z",
+    "last_close": 1.108180046081543,
+    "last_candle_utc": "2027-01-01T22:29:43Z",
     "long": "pullback reached (extreme 1.107) - continuation if a candle closes above 1.109",
     "short": "waiting for a bearish indication",
     "idea": null
   },
-  "last_candle_utc": "2027-01-01T18:00:08Z",
-  "updated_utc": "2027-01-01T18:14:43Z",
+  "last_candle_utc": "2027-01-01T22:29:43Z",
+  "updated_utc": "2027-01-01T23:48:22Z",
   "stats": {
     "filtered": {
       "closed": 4,
