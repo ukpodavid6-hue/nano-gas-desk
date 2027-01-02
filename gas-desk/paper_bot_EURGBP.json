@@ -574,13 +574,13 @@
   },
   "setup": {
     "last_close": 0.8315200209617615,
-    "last_candle_utc": "2027-01-01T22:29:43Z",
+    "last_candle_utc": "2027-01-01T22:25:00Z",
     "long": "waiting for a bullish indication",
     "short": "pullback reached (extreme 0.832) - waiting for a small swing to form",
     "idea": null
   },
-  "last_candle_utc": "2027-01-01T22:29:43Z",
-  "updated_utc": "2027-01-01T23:48:22Z",
+  "last_candle_utc": "2027-01-01T22:25:00Z",
+  "updated_utc": "2027-01-02T06:22:02Z",
   "stats": {
     "filtered": {
       "closed": 0,
