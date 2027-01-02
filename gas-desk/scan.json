@@ -1,10 +1,10 @@
 {
-  "run_utc": "2027-01-01T11:28:59Z",
+  "run_utc": "2027-01-02T10:37:18Z",
   "tested": 553,
   "failed": 0,
   "failed_list": [],
   "passed": 48,
-  "luck_passed": 52,
+  "luck_passed": 50,
   "rules": {
     "swing": 10,
     "minor": 3,
@@ -2362,14 +2362,14 @@
     {
       "trades": 28,
       "win_rate": 46.4,
-      "avg_r": 0.413,
-      "total_r": 11.57,
-      "pf": 1.78,
+      "avg_r": 0.421,
+      "total_r": 11.8,
+      "pf": 1.8,
       "max_dd": 3.25,
       "disc": {
         "n": 20,
-        "avg": 0.389,
-        "total": 7.78
+        "avg": 0.401,
+        "total": 8.01
       },
       "conf": {
         "n": 8,
@@ -2377,12 +2377,12 @@
         "total": 3.79
       },
       "pass": true,
-      "luck_pass": true,
-      "split_utc": "2026-12-03T09:59:56Z",
+      "luck_pass": false,
+      "split_utc": "2026-12-03T18:36:36Z",
       "symbol": "ADP",
       "name": "Automatic Data Processing, Inc.",
       "group": "stock",
-      "candles": 5082,
+      "candles": 5002,
       "last_price": 317.76
     },
     {
@@ -5004,11 +5004,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:16:40Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "GBPJPY=X",
       "name": "GBP/JPY",
       "group": "forex",
-      "candles": 16653,
+      "candles": 16734,
       "last_price": 206.30499267578125
     },
     {
@@ -5653,13 +5653,13 @@
         "total": 2.94
       },
       "pass": false,
-      "luck_pass": true,
-      "split_utc": "2026-12-05T02:29:09Z",
+      "luck_pass": false,
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "EURJPY=X",
       "name": "EUR/JPY",
       "group": "forex",
-      "candles": 16733,
-      "last_price": 171.78599548339844
+      "candles": 16738,
+      "last_price": 171.5540008544922
     },
     {
       "trades": 38,
@@ -5888,11 +5888,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T02:39:50Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "EURGBP=X",
       "name": "EUR/GBP",
       "group": "forex",
-      "candles": 16580,
+      "candles": 16585,
       "last_price": 0.8315200209617615
     },
     {
@@ -6070,11 +6070,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T00:22:37Z",
+      "split_utc": "2026-12-05T00:20:00Z",
       "symbol": "USDNGN=X",
       "name": "USD/NGN",
       "group": "forex",
-      "candles": 2074,
+      "candles": 2073,
       "last_price": 1385.0
     },
     {
@@ -6148,11 +6148,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T02:10:15Z",
+      "split_utc": "2026-12-05T02:10:00Z",
       "symbol": "USDCHF=X",
       "name": "USD/CHF",
       "group": "forex",
-      "candles": 16505,
+      "candles": 16504,
       "last_price": 0.8743399977684021
     },
     {
@@ -6226,11 +6226,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:16:40Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "CADJPY=X",
       "name": "CAD/JPY",
       "group": "forex",
-      "candles": 16676,
+      "candles": 16749,
       "last_price": 112.48799896240234
     },
     {
@@ -6746,11 +6746,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:16:40Z",
+      "split_utc": "2026-12-05T15:16:40Z",
       "symbol": "AUDUSD=X",
       "name": "AUD/USD",
       "group": "forex",
-      "candles": 16827,
+      "candles": 16912,
       "last_price": 0.6477522850036621
     },
     {
@@ -8956,12 +8956,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-04T23:12:37Z",
+      "split_utc": "2026-12-05T14:16:40Z",
       "symbol": "USDZAR=X",
       "name": "USD/ZAR",
       "group": "forex",
-      "candles": 16270,
-      "last_price": 18.02549934387207
+      "candles": 16280,
+      "last_price": 18.0398006439209
     },
     {
       "trades": 44,
@@ -9034,11 +9034,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:00:20Z",
+      "split_utc": "2026-12-05T15:00:00Z",
       "symbol": "USDCAD=X",
       "name": "USD/CAD",
       "group": "forex",
-      "candles": 16564,
+      "candles": 16578,
       "last_price": 1.4464000463485718
     },
     {
@@ -9060,11 +9060,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:16:40Z",
+      "split_utc": "2026-12-05T15:16:40Z",
       "symbol": "NZDUSD=X",
       "name": "NZD/USD",
       "group": "forex",
-      "candles": 16771,
+      "candles": 16844,
       "last_price": 0.5318865776062012
     },
     {
@@ -9164,12 +9164,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:00:02Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "EURAUD=X",
       "name": "EUR/AUD",
       "group": "forex",
-      "candles": 16657,
-      "last_price": 1.627500057220459
+      "candles": 16680,
+      "last_price": 1.6273399591445923
     },
     {
       "trades": 40,
@@ -9268,12 +9268,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T02:39:50Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "EURUSD=X",
       "name": "EUR/USD",
       "group": "forex",
-      "candles": 16559,
-      "last_price": 1.0551862716674805
+      "candles": 16564,
+      "last_price": 1.0544073581695557
     },
     {
       "trades": 35,
@@ -9398,11 +9398,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T02:29:09Z",
+      "split_utc": "2026-12-05T02:26:40Z",
       "symbol": "EURCHF=X",
       "name": "EUR/CHF",
       "group": "forex",
-      "candles": 16587,
+      "candles": 16586,
       "last_price": 0.9214199781417847
     },
     {
@@ -9586,32 +9586,6 @@
       "group": "stock",
       "candles": 4731,
       "last_price": 183.42
-    },
-    {
-      "trades": 39,
-      "win_rate": 30.8,
-      "avg_r": -0.117,
-      "total_r": -4.55,
-      "pf": 0.84,
-      "max_dd": 7.66,
-      "disc": {
-        "n": 26,
-        "avg": -0.038,
-        "total": -0.98
-      },
-      "conf": {
-        "n": 13,
-        "avg": -0.274,
-        "total": -3.57
-      },
-      "pass": false,
-      "luck_pass": false,
-      "split_utc": "2026-12-07T23:11:40Z",
-      "symbol": "CC=F",
-      "name": "Cocoa",
-      "group": "futures",
-      "candles": 4928,
-      "last_price": 5167.0
     },
     {
       "trades": 46,
@@ -9996,12 +9970,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:13:20Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "GBPCHF=X",
       "name": "GBP/CHF",
       "group": "forex",
-      "candles": 16623,
-      "last_price": 1.1088999509811401
+      "candles": 16642,
+      "last_price": 1.108180046081543
     },
     {
       "trades": 44,
@@ -10334,11 +10308,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:16:40Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "AUDJPY=X",
       "name": "AUD/JPY",
       "group": "forex",
-      "candles": 16681,
+      "candles": 16760,
       "last_price": 105.38400268554688
     },
     {
@@ -10420,6 +10394,32 @@
       "last_price": 163.01
     },
     {
+      "trades": 40,
+      "win_rate": 30.0,
+      "avg_r": -0.139,
+      "total_r": -5.55,
+      "pf": 0.82,
+      "max_dd": 7.66,
+      "disc": {
+        "n": 26,
+        "avg": -0.038,
+        "total": -0.98
+      },
+      "conf": {
+        "n": 14,
+        "avg": -0.326,
+        "total": -4.57
+      },
+      "pass": false,
+      "luck_pass": false,
+      "split_utc": "2026-12-07T23:11:40Z",
+      "symbol": "CC=F",
+      "name": "Cocoa",
+      "group": "futures",
+      "candles": 4928,
+      "last_price": 5167.0
+    },
+    {
       "trades": 120,
       "win_rate": 25.8,
       "avg_r": -0.24,
@@ -10438,11 +10438,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T07:13:20Z",
+      "split_utc": "2026-12-05T14:16:40Z",
       "symbol": "USDJPY=X",
       "name": "USD/JPY",
       "group": "forex",
-      "candles": 16584,
+      "candles": 16705,
       "last_price": 162.5500030517578
     },
     {
@@ -10906,11 +10906,11 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T02:10:15Z",
+      "split_utc": "2026-12-05T02:10:00Z",
       "symbol": "USDMXN=X",
       "name": "USD/MXN",
       "group": "forex",
-      "candles": 16405,
+      "candles": 16404,
       "last_price": 20.018890380859375
     },
     {
@@ -13246,12 +13246,12 @@
       },
       "pass": false,
       "luck_pass": false,
-      "split_utc": "2026-12-05T02:40:30Z",
+      "split_utc": "2026-12-05T14:36:40Z",
       "symbol": "GBPUSD=X",
       "name": "GBP/USD",
       "group": "forex",
-      "candles": 16595,
-      "last_price": 1.266688585281372
+      "candles": 16600,
+      "last_price": 1.2677003145217896
     },
     {
       "trades": 48,
